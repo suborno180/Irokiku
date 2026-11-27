@@ -5,8 +5,11 @@ interface HomeProps {
   searchParams: Promise<{
     book?: string;
     ch?: string;
+    cat?: string;
+    type?: string;
     track?: string;
     tab?: string;
+    view?: string;
   }>;
 }
 
@@ -15,8 +18,11 @@ async function HomeContent({ searchParams }: HomeProps) {
   const initialParams: InitialUrlParams = {
     book: typeof params.book === "string" ? params.book : undefined,
     ch: typeof params.ch === "string" ? params.ch : undefined,
+    cat: typeof params.cat === "string" ? params.cat : undefined,
+    type: typeof params.type === "string" ? params.type : undefined,
     track: typeof params.track === "string" ? params.track : undefined,
     tab: typeof params.tab === "string" ? params.tab : undefined,
+    view: typeof params.view === "string" ? params.view : undefined,
   };
 
   return <IroKikuApp initialParams={initialParams} />;

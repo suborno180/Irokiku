@@ -48,9 +48,20 @@ type TrackProgressMap = Record<string, { lastSec: number; maxSec: number }>;
 export interface InitialUrlParams {
   book?: string;
   ch?: string;
+  cat?: string;
+  type?: string;
   track?: string;
   tab?: string;
+  view?: string;
 }
+
+const VALID_TYPE_FILTERS: TypeFilter[] = [
+  "all",
+  "question",
+  "practice",
+  "flagged",
+  "completed",
+];
 
 const PROGRESS_STORAGE_KEY = "irokiku_track_progress_v1";
 
@@ -119,13 +130,28 @@ export default function IroKikuApp({
   const [library, setLibrary] = useState<LibraryResponse | null>(null);
   const [loading, setLoading] = useState(true);
   const [selectedBook, setSelectedBook] = useState<string>(initialParams?.book || "ALL");
-  const [typeFilter, setTypeFilter] = useState<TypeFilter>("all");
-  const [labelFilter, setLabelFilter] = useState<string>("ALL");
+  const [typeFilter, setTypeFilter] = useState<TypeFilter>(
+    initialParams?.type && VALID_TYPE_FILTERS.includes(initialParams.type as TypeFilter)
+      ? (initialParams.type as TypeFilter)
+      : "all"
+  );
+  const [labelFilter, setLabelFilter] = useState<string>(initialParams?.cat || "ALL");
   const [searchQuery, setSearchQuery] = useState("");
   const [expandedChapters, setExpandedChapters] = useState<Record<string, boolean>>({});
+  const [activeChapterId, setActiveChapterId] = useState<string>(initialParams?.ch || "");
   const [selectedTrack, setSelectedTrack] = useState<AudioTrack | null>(null);
 
-  const [mobileView, setMobileView] = useState<MobileView>("playlist");
+  const [mobileView, setMobileView] = useState<MobileView>(
+    initialParams?.view === "playlist" ||
+      initialParams?.view === "script" ||
+      initialParams?.view === "mcq"
+      ? initialParams.view
+      : initialParams?.tab === "mcq"
+      ? "mcq"
+      : initialParams?.tab === "script"
+      ? "script"
+      : "playlist"
+  );
 
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const segmentEndRef = useRef<number | null>(null);
@@ -215,8 +241,11 @@ export default function IroKikuApp({
                 : null;
             const urlBook = urlParams?.get("book") || initialParams?.book;
             const urlCh = urlParams?.get("ch") || initialParams?.ch;
+            const urlCat = urlParams?.get("cat") || initialParams?.cat;
+            const urlType = urlParams?.get("type") || initialParams?.type;
             const urlTrack = urlParams?.get("track") || initialParams?.track;
             const urlTab = urlParams?.get("tab") || initialParams?.tab;
+            const urlView = urlParams?.get("view") || initialParams?.view;
 
             if (urlBook && (urlBook === "ALL" || data.books.includes(urlBook))) {
               setSelectedBook(urlBook);
@@ -224,9 +253,21 @@ export default function IroKikuApp({
               setSelectedBook("ALL");
             }
 
+            if (urlCat && (urlCat === "ALL" || data.labels.includes(urlCat))) {
+              setLabelFilter(urlCat);
+            }
+
+            if (urlType && VALID_TYPE_FILTERS.includes(urlType as TypeFilter)) {
+              setTypeFilter(urlType as TypeFilter);
+            }
+
             if (urlTab === "mcq" || urlTab === "script") {
               pendingUrlTabRef.current = urlTab;
               setActiveTab(urlTab);
+            }
+
+            if (urlView === "playlist" || urlView === "script" || urlView === "mcq") {
+              setMobileView(urlView);
             }
 
             let matchedChapter: ChapterPlaylist | undefined;
@@ -274,10 +315,11 @@ export default function IroKikuApp({
 
             if (matchedChapter) {
               setExpandedChapters({ [matchedChapter.id]: true });
+              setActiveChapterId(matchedChapter.id);
             }
             if (matchedTrack) {
               setSelectedTrack(matchedTrack);
-              if (urlTrack) {
+              if (!urlView && urlTrack) {
                 if (urlTab === "mcq" || urlTab === "script") {
                   setMobileView(urlTab);
                 } else {
@@ -311,7 +353,15 @@ export default function IroKikuApp({
         setLoading(false);
       }
     },
-    [initialParams?.book, initialParams?.ch, initialParams?.tab, initialParams?.track]
+    [
+      initialParams?.book,
+      initialParams?.cat,
+      initialParams?.ch,
+      initialParams?.tab,
+      initialParams?.track,
+      initialParams?.type,
+      initialParams?.view,
+    ]
   );
 
   useEffect(() => {
@@ -408,33 +458,58 @@ export default function IroKikuApp({
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [selectedTrack?.id]);
 
-  // Sync book, chapter, track, and active tab to URL query string
+  // Sync book, chapter, category/type filters, track, tab, and mobile view to URL query string in real time
   useEffect(() => {
     if (!hasInitializedFromUrlRef.current || !library || typeof window === "undefined") {
       return;
     }
     const params = new URLSearchParams();
-    if (selectedBook && selectedBook !== "ALL") {
-      params.set("book", selectedBook);
-    }
-    if (selectedTrack) {
+    params.set("book", selectedBook || "ALL");
+
+    if (activeChapterId) {
+      params.set("ch", activeChapterId);
+    } else if (selectedTrack) {
       const ch = library.chapters.find((c) =>
         c.tracks.some((t) => t.id === selectedTrack.id)
       );
       if (ch) params.set("ch", ch.id);
-      const stem = selectedTrack.filename.replace(/\.[^/.]+$/, "");
-      params.set("track", stem);
     } else {
       const firstOpenCh = Object.keys(expandedChapters).find((k) => expandedChapters[k]);
       if (firstOpenCh) params.set("ch", firstOpenCh);
     }
+
+    if (labelFilter && labelFilter !== "ALL") {
+      params.set("cat", labelFilter);
+    }
+    if (typeFilter && typeFilter !== "all") {
+      params.set("type", typeFilter);
+    }
+
+    if (selectedTrack) {
+      const stem = selectedTrack.filename.replace(/\.[^/.]+$/, "");
+      params.set("track", stem);
+    }
+
     params.set("tab", activeTab);
+    if (mobileView !== "playlist") {
+      params.set("view", mobileView);
+    }
 
     const nextSearch = `?${params.toString()}`;
     if (window.location.search !== nextSearch) {
       window.history.replaceState(null, "", `${window.location.pathname}${nextSearch}`);
     }
-  }, [library, selectedBook, selectedTrack, activeTab, expandedChapters]);
+  }, [
+    library,
+    selectedBook,
+    activeChapterId,
+    labelFilter,
+    typeFilter,
+    selectedTrack,
+    activeTab,
+    mobileView,
+    expandedChapters,
+  ]);
 
   const togglePlay = () => {
     const audio = audioRef.current;
@@ -494,6 +569,7 @@ export default function IroKikuApp({
       );
       if (nextCh) {
         setExpandedChapters((prev) => ({ ...prev, [nextCh.id]: true }));
+        setActiveChapterId(nextCh.id);
       }
     }
   };
@@ -1018,12 +1094,16 @@ export default function IroKikuApp({
                     className="rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 overflow-hidden"
                   >
                     <button
-                      onClick={() =>
-                        setExpandedChapters((prev) => ({
-                          ...prev,
-                          [ch.id]: !prev[ch.id],
-                        }))
-                      }
+                      onClick={() => {
+                        setExpandedChapters((prev) => {
+                          const nextOpen = !prev[ch.id];
+                          if (nextOpen) setActiveChapterId(ch.id);
+                          return {
+                            ...prev,
+                            [ch.id]: nextOpen,
+                          };
+                        });
+                      }}
                       className="w-full flex items-center justify-between px-3 py-2.5 bg-slate-100 dark:bg-slate-800 hover:bg-indigo-100/80 dark:hover:bg-slate-700 transition cursor-pointer"
                     >
                       <div className="flex items-center gap-2 text-left min-w-0">
@@ -1065,6 +1145,7 @@ export default function IroKikuApp({
                               key={track.id}
                               onClick={() => {
                                 setSelectedTrack(track);
+                                setActiveChapterId(ch.id);
                                 if (track.analysis?.audioType === "question") {
                                   setMobileView("mcq");
                                 } else {
