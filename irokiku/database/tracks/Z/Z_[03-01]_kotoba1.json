@@ -1,0 +1,101 @@
+{
+  "audioType": "practice",
+  "category": "vocabulary",
+  "labels": [
+    "প্র্যাকটিস",
+    "শব্দভাণ্ডার (Kotoba)",
+    "খাবার ও উপকরণ"
+  ],
+  "titleJa": "Z_[03-01]_kotoba1.mp3",
+  "titleBn": "না খাওয়া বা এলার্জিযুক্ত খাবার ও পানীয়র শব্দভাণ্ডার",
+  "summaryBn": "মাংস, মাছ, চিংড়ি, ডিম, বাদাম, ওয়াসাবি, পেঁয়াজকলি, মিরিন, দুধ, মদ ও কফি সম্পর্কিত শব্দভাণ্ডার।",
+  "script": [
+    {
+      "speaker": "ঘোষক (নারী ও পুরুষ)",
+      "japanese": "だめな食べ物、飲み物、材料",
+      "hiragana": "だめな たべもの、のみもの、ざいりょう",
+      "bengali": "যেসব খাবার, পানীয় বা উপকরণ খাওয়া যায় না",
+      "startTime": "00:00"
+    },
+    {
+      "speaker": "বক্তা (নারী)",
+      "japanese": "A: 肉、豚肉、牛肉",
+      "hiragana": "にく、ぶたにく、ぎゅうにく",
+      "bengali": "A: মাংস, শূকরের মাংস, গরুর মাংস",
+      "startTime": "00:06"
+    },
+    {
+      "speaker": "বক্তা (নারী)",
+      "japanese": "B: 魚",
+      "hiragana": "さかな",
+      "bengali": "B: মাছ",
+      "startTime": "00:16"
+    },
+    {
+      "speaker": "বক্তা (নারী)",
+      "japanese": "C: えび、かに",
+      "hiragana": "えび、かに",
+      "bengali": "C: চিংড়ি, কাঁকড়া",
+      "startTime": "00:20"
+    },
+    {
+      "speaker": "বক্তা (নারী)",
+      "japanese": "D: 卵",
+      "hiragana": "たまご",
+      "bengali": "D: ডিম",
+      "startTime": "00:26"
+    },
+    {
+      "speaker": "বক্তা (নারী)",
+      "japanese": "E: ナッツ",
+      "hiragana": "なっつ",
+      "bengali": "E: বাদাম",
+      "startTime": "00:30"
+    },
+    {
+      "speaker": "বক্তা (নারী)",
+      "japanese": "F: わさび",
+      "hiragana": "わさび",
+      "bengali": "F: ওয়াসাবি (ঝাঁঝালো সবুজ পেস্ট)",
+      "startTime": "00:34"
+    },
+    {
+      "speaker": "বক্তা (নারী)",
+      "japanese": "G: ねぎ",
+      "hiragana": "ねぎ",
+      "bengali": "G: পেঁয়াজকলি / স্প্রিং অনিয়ন",
+      "startTime": "00:38"
+    },
+    {
+      "speaker": "বক্তা (নারী)",
+      "japanese": "H: みりん",
+      "hiragana": "みりん",
+      "bengali": "H: মিরিন (মিষ্টি রাইস ওয়াইন)",
+      "startTime": "00:42"
+    },
+    {
+      "speaker": "বক্তা (নারী)",
+      "japanese": "I: 牛乳",
+      "hiragana": "ぎゅうにゅう",
+      "bengali": "I: গরুর দুধ",
+      "startTime": "00:46"
+    },
+    {
+      "speaker": "বক্তা (নারী)",
+      "japanese": "J: お酒",
+      "hiragana": "おさけ",
+      "bengali": "J: মদ / অ্যালকোহল",
+      "startTime": "00:50"
+    },
+    {
+      "speaker": "বক্তা (নারী)",
+      "japanese": "K: コーヒー",
+      "hiragana": "こーひー",
+      "bengali": "K: কফি",
+      "startTime": "00:54"
+    }
+  ],
+  "mcqs": [],
+  "analyzedAt": "2026-11-26T18:27:00+06:00",
+  "completed": true
+}

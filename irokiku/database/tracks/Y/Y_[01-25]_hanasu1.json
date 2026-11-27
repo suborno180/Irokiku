@@ -1,0 +1,45 @@
+{
+  "audioType": "practice",
+  "category": "conversation",
+  "labels": [
+    "প্র্যাকটিস",
+    "বলা (Hanasu)",
+    "কাজ ও পেশা"
+  ],
+  "titleJa": "Y_[01-25]_hanasu1.mp3",
+  "titleBn": "কাজ নিয়ে কথা বলা (১) — কারখানা",
+  "summaryBn": "কারখানায় কাজ করা এবং কাজটি খুব আনন্দের—তার কথোপকথন অনুশীলন।",
+  "script": [
+    {
+      "speaker": "男の人 (পুরুষ)",
+      "japanese": "日本では何をしていますか？",
+      "hiragana": "にほんではなにをしていますか？",
+      "bengali": "জাপানে কী করছেন?",
+      "startTime": "00:00"
+    },
+    {
+      "speaker": "女の人 (মহিলা)",
+      "japanese": "工場で働いています。",
+      "hiragana": "こうじょうではたらいています。",
+      "bengali": "কারখানায় কাজ করছি।",
+      "startTime": "00:04"
+    },
+    {
+      "speaker": "男の人 (পুরুষ)",
+      "japanese": "仕事はどうですか？",
+      "hiragana": "しごとはどうですか？",
+      "bengali": "কাজ কেমন লাগে?",
+      "startTime": "00:07"
+    },
+    {
+      "speaker": "女の人 (মহিলা)",
+      "japanese": "とても楽しいです。",
+      "hiragana": "とてもたのしいです。",
+      "bengali": "খুবই আনন্দের।",
+      "startTime": "00:09"
+    }
+  ],
+  "mcqs": [],
+  "analyzedAt": "2026-11-26T10:21:00+06:00",
+  "completed": true
+}

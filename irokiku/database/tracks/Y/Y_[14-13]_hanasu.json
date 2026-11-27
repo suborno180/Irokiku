@@ -1,0 +1,16 @@
+{
+  "audioType": "practice",
+  "category": "conversation",
+  "labels": ["প্র্যাকটিস", "বলা (Hanasu)", "অনুমতি নেওয়া"],
+  "titleJa": "Y_[14-13]_hanasu.mp3",
+  "titleBn": "পানীয় কিনতে যাওয়ার অনুমতি চাওয়ার অনুশীলন",
+  "summaryBn": "সহকর্মীর কাছ থেকে ভদ্রভাবে পানীয় কিনে আনার অনুমতি চাওয়া এবং অনুমতি পাওয়ার সংক্ষিপ্ত অনুশীলন।",
+  "script": [
+    {"speaker": "পুরুষ", "japanese": "あの、すみません。", "hiragana": "あの、すみません。", "bengali": "ইয়ে, মাফ করবেন।", "startTime": "00:00"},
+    {"speaker": "নারী", "japanese": "はい。", "hiragana": "はい。", "bengali": "হ্যাঁ।", "startTime": "00:02"},
+    {"speaker": "পুরুষ", "japanese": "飲み物を買ってきてもいいですか？", "hiragana": "のみものをかってきてもいいですか？", "bengali": "পানীয় কিনে আনতে পারি?", "startTime": "00:04"},
+    {"speaker": "নারী", "japanese": "どうぞ。", "hiragana": "どうぞ。", "bengali": "অবশ্যই (যান)।", "startTime": "00:07"}
+  ],
+  "mcqs": [],
+  "analyzedAt": "2026-11-27T07:58:00+06:00"
+}

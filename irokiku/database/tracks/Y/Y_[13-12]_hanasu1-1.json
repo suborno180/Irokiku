@@ -1,0 +1,14 @@
+{
+  "audioType": "practice",
+  "category": "conversation",
+  "labels": ["প্র্যাকটিস", "বলা (Hanasu)", "কাজের অবস্থা"],
+  "titleJa": "Y_[13-12]_hanasu1-1.mp3",
+  "titleBn": "কাজ ঠিকঠাক চলছে বলার সংক্ষিপ্ত অনুশীলন",
+  "summaryBn": "কাজ কেমন চলছে জিজ্ঞাসা করলে সব ঠিক আছে বলার অনুশীলন।",
+  "script": [
+    {"speaker": "নারী", "japanese": "1 どうですか？", "hiragana": "1 どうですか？", "bengali": "১. কেমন চলছে?", "startTime": "00:00"},
+    {"speaker": "পুরুষ", "japanese": "大丈夫です。", "hiragana": "だいじょうぶです。", "bengali": "ঠিক আছে।", "startTime": "00:02"}
+  ],
+  "mcqs": [],
+  "analyzedAt": "2026-11-27T07:48:00+06:00"
+}

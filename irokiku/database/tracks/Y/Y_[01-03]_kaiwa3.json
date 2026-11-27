@@ -1,0 +1,52 @@
+{
+  "audioType": "practice",
+  "category": "conversation",
+  "labels": [
+    "প্র্যাকটিস",
+    "কথোপকথন (Kaiwa)",
+    "অভিবাদন"
+  ],
+  "titleJa": "Y_[01-03]_kaiwa3.mp3",
+  "titleBn": "অভিবাদন ৩ (সিনিয়র-জুনিয়র)",
+  "summaryBn": "একজন সিনিয়র ক্যাজুয়াল ভাষায় কথা বলছেন এবং জুনিয়র ভদ্র ভাষায় উত্তর দিচ্ছেন।",
+  "script": [
+    {
+      "speaker": "ナレーター (বর্ণনাকারী)",
+      "japanese": "３",
+      "hiragana": "さん",
+      "bengali": "৩",
+      "startTime": "00:00"
+    },
+    {
+      "speaker": "女の人 (মহিলা)",
+      "japanese": "あ、久しぶり。",
+      "hiragana": "あ、ひさしぶり。",
+      "bengali": "আরে, অনেক দিন পর!",
+      "startTime": "00:03"
+    },
+    {
+      "speaker": "男の人 (পুরুষ)",
+      "japanese": "お久しぶりです。",
+      "hiragana": "おひさしぶりです。",
+      "bengali": "অনেক দিন পর দেখা!",
+      "startTime": "00:05"
+    },
+    {
+      "speaker": "女の人 (মহিলা)",
+      "japanese": "元気？",
+      "hiragana": "げんき？",
+      "bengali": "ভালো আছো?",
+      "startTime": "00:07"
+    },
+    {
+      "speaker": "男の人 (পুরুষ)",
+      "japanese": "はい、おかげさまで。",
+      "hiragana": "はい、おかげさまで。",
+      "bengali": "হ্যাঁ, ভালো আছি।",
+      "startTime": "00:08"
+    }
+  ],
+  "mcqs": [],
+  "analyzedAt": "2026-11-25T20:46:00+06:00",
+  "completed": true
+}

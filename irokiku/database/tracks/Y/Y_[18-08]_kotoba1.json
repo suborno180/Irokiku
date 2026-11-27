@@ -1,0 +1,79 @@
+{
+  "audioType": "practice",
+  "category": "vocabulary",
+  "labels": [
+    "প্র্যাকটিস",
+    "শব্দভাণ্ডার (Kotoba)",
+    "উপহারসামগ্রী"
+  ],
+  "titleJa": "Y_[18-08]_kotoba1.mp3",
+  "titleBn": "বিভিন্ন ধরনের উপহারের নাম (প্রেজেন্তো)",
+  "summaryBn": "ফটো ফ্রেম, ঘড়ি, নেকটাই, গহনা, রুমাল, ফুল, কেক ও গিফট কার্ডের জাপানি শব্দভাণ্ডার।",
+  "script": [
+    {
+      "speaker": "ঘোষণা",
+      "japanese": "プレゼント",
+      "hiragana": "ぷれぜんと",
+      "bengali": "উপহার (প্রেজেন্তো)",
+      "startTime": "00:00"
+    },
+    {
+      "speaker": "বক্তা",
+      "japanese": "A フォトフレーム",
+      "hiragana": "えー ふぉとふれーむ",
+      "bengali": "A ফটো ফ্রেম",
+      "startTime": "00:02"
+    },
+    {
+      "speaker": "বক্তা",
+      "japanese": "B 時計",
+      "hiragana": "びー とけい",
+      "bengali": "B ঘড়ি",
+      "startTime": "00:06"
+    },
+    {
+      "speaker": "বক্তা",
+      "japanese": "C ネクタイ",
+      "hiragana": "しー ねくたい",
+      "bengali": "C নেকটাই",
+      "startTime": "00:10"
+    },
+    {
+      "speaker": "বক্তা",
+      "japanese": "D アクセサリー",
+      "hiragana": "でぃー あくせさりー",
+      "bengali": "D গহনা / অ্যাক্সেসরিজ",
+      "startTime": "00:13"
+    },
+    {
+      "speaker": "বক্তা",
+      "japanese": "E ハンカチ",
+      "hiragana": "いー はんかち",
+      "bengali": "E রুমাল",
+      "startTime": "00:17"
+    },
+    {
+      "speaker": "বক্তা",
+      "japanese": "F 花",
+      "hiragana": "えふ はな",
+      "bengali": "F ফুল",
+      "startTime": "00:21"
+    },
+    {
+      "speaker": "বক্তা",
+      "japanese": "G ケーキ",
+      "hiragana": "じー けーき",
+      "bengali": "G কেক",
+      "startTime": "00:24"
+    },
+    {
+      "speaker": "বক্তা",
+      "japanese": "H ギフトカード",
+      "hiragana": "えいち ぎふとかーど",
+      "bengali": "H গিফট কার্ড",
+      "startTime": "00:28"
+    }
+  ],
+  "mcqs": [],
+  "analyzedAt": "2026-11-27T07:26:00+06:00"
+}

@@ -1,0 +1,45 @@
+{
+  "audioType": "practice",
+  "category": "conversation",
+  "labels": [
+    "প্র্যাকটিস",
+    "বলা (Hanasu)",
+    "কাজ ও পেশা"
+  ],
+  "titleJa": "Y_[01-27]_hanasu3.mp3",
+  "titleBn": "কাজ নিয়ে কথা বলা (৩) — সবজি চাষ",
+  "summaryBn": "সবজি চাষের কাজ করা এবং তা থেকে অনেক কিছু শেখা যায়—তার কথোপকথন অনুশীলন।",
+  "script": [
+    {
+      "speaker": "女の人 (মহিলা)",
+      "japanese": "日本では何をしていますか？",
+      "hiragana": "にほんではなにをしていますか？",
+      "bengali": "জাপানে কী করছেন?",
+      "startTime": "00:00"
+    },
+    {
+      "speaker": "男の人 (পুরুষ)",
+      "japanese": "野菜を作っています。",
+      "hiragana": "やさいをつくっています。",
+      "bengali": "সবজি চাষ করছি।",
+      "startTime": "00:04"
+    },
+    {
+      "speaker": "女の人 (মহিলা)",
+      "japanese": "仕事はどうですか？",
+      "hiragana": "しごとはどうですか？",
+      "bengali": "কাজ কেমন লাগে?",
+      "startTime": "00:06"
+    },
+    {
+      "speaker": "男の人 (পুরুষ)",
+      "japanese": "勉強になります。",
+      "hiragana": "べんきょうになります。",
+      "bengali": "অনেক কিছু শেখা যায়।",
+      "startTime": "00:09"
+    }
+  ],
+  "mcqs": [],
+  "analyzedAt": "2026-11-26T10:21:00+06:00",
+  "completed": true
+}

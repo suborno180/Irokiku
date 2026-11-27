@@ -1,0 +1,11 @@
+# Audio & archives
+*.mp3
+*.zip
+
+# Next.js app (irokiku)
+irokiku/node_modules/
+irokiku/.next/
+irokiku/.env*.local
+
+# Logs
+*.log

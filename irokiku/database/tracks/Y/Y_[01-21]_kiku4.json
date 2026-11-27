@@ -1,0 +1,83 @@
+{
+  "audioType": "question",
+  "category": "listening-quiz",
+  "labels": [
+    "প্রশ্নভিত্তিক",
+    "শোনা (Kiku)",
+    "কাজ ও পেশা"
+  ],
+  "titleJa": "Y_[01-21]_kiku4.mp3",
+  "titleBn": "জাপানে কী করছেন? (৪)",
+  "summaryBn": "পুরুষটি কারখানায় (工場) কাজ করেন। কাজটি মোটামুটি, তবে এখান থেকে অনেক কিছু শেখা যায়।",
+  "script": [
+    {
+      "speaker": "ナレーター (বর্ণনাকারী)",
+      "japanese": "４",
+      "hiragana": "よん",
+      "bengali": "৪",
+      "startTime": "00:00"
+    },
+    {
+      "speaker": "女の人 (মহিলা)",
+      "japanese": "日本では何をしていますか？",
+      "hiragana": "にほんではなにをしていますか？",
+      "bengali": "জাপানে কী করছেন?",
+      "startTime": "00:03"
+    },
+    {
+      "speaker": "男の人 (পুরুষ)",
+      "japanese": "工場で働いています。",
+      "hiragana": "こうじょうではたらいています。",
+      "bengali": "কারখানায় কাজ করছি।",
+      "startTime": "00:06"
+    },
+    {
+      "speaker": "女の人 (মহিলা)",
+      "japanese": "仕事はどうですか？",
+      "hiragana": "しごとはどうですか？",
+      "bengali": "কাজ কেমন লাগে?",
+      "startTime": "00:09"
+    },
+    {
+      "speaker": "男の人 (পুরুষ)",
+      "japanese": "まあまあです。でも、勉強になります。",
+      "hiragana": "まあまあです。でも、べんきょうになります。",
+      "bengali": "মোটামুটি ভালোই। তবে অনেক কিছু শেখা যায়।",
+      "startTime": "00:11"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "q1",
+      "questionJa": "男の人はどこで働いていますか？",
+      "questionHiragana": "おとこのひとは どこで はたらいていますか？",
+      "questionBn": "পুরুষটি কোথায় কাজ করছেন?",
+      "options": [
+        {
+          "id": "a",
+          "text": "こうじょう",
+          "bengali": "কারখানা"
+        },
+        {
+          "id": "b",
+          "text": "レストラン",
+          "bengali": "রেস্তোরাঁ"
+        },
+        {
+          "id": "c",
+          "text": "スーパー",
+          "bengali": "সুপারমার্কেট"
+        },
+        {
+          "id": "d",
+          "text": "ホテル",
+          "bengali": "হোটেল"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationBn": "পুরুষটি বলেছেন 「こうじょうではたらいています」 (কারখানায় কাজ করছি)।"
+    }
+  ],
+  "analyzedAt": "2026-11-25T20:55:00+06:00",
+  "completed": true
+}

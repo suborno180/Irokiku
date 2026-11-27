@@ -1,0 +1,170 @@
+{
+  "audioType": "practice",
+  "category": "vocabulary",
+  "labels": [
+    "প্র্যাকটিস",
+    "শব্দভাণ্ডার (Kotoba)",
+    "ভ্রমণের প্রস্তুতি"
+  ],
+  "titleJa": "Z_[05-13]_kotoba1.mp3",
+  "titleBn": "ভ্রমণ সংক্রান্ত শব্দভাণ্ডার (১)",
+  "summaryBn": "থাকার জায়গা, যাতায়াতের মাধ্যম, ভ্রমণের জিনিসপত্র এবং খাবারের ১৮টি জাপানি শব্দ শেখার অডিও।",
+  "script": [
+    {
+      "speaker": "ナレーター (বর্ণনাকারী)",
+      "japanese": "旅行／泊まる所",
+      "hiragana": "りょこう／とまるところ",
+      "bengali": "ভ্রমণ / থাকার জায়গা",
+      "startTime": "00:00"
+    },
+    {
+      "speaker": "ナレーター (বর্ণনাকারী)",
+      "japanese": "A ホテル",
+      "hiragana": "エー ホテル",
+      "bengali": "A. হোটেল",
+      "startTime": "00:03"
+    },
+    {
+      "speaker": "ナレーター (বর্ণনাকারী)",
+      "japanese": "B 旅館",
+      "hiragana": "ビー りょかん",
+      "bengali": "B. রিওকান (জাপানি ঐতিহ্যবাহী হোটেল)",
+      "startTime": "00:07"
+    },
+    {
+      "speaker": "ナレーター (বর্ণনাকারী)",
+      "japanese": "C 民宿",
+      "hiragana": "シー みんしゅく",
+      "bengali": "C. মিনশুকু (পারিবারিক গেস্টহাউস)",
+      "startTime": "00:11"
+    },
+    {
+      "speaker": "ナレーター (বর্ণনাকারী)",
+      "japanese": "交通手段",
+      "hiragana": "こうつうしゅだん",
+      "bengali": "যাতায়াতের মাধ্যম",
+      "startTime": "00:15"
+    },
+    {
+      "speaker": "ナレーター (বর্ণনাকারী)",
+      "japanese": "D バス",
+      "hiragana": "ディー バス",
+      "bengali": "D. বাস",
+      "startTime": "00:18"
+    },
+    {
+      "speaker": "ナレーター (বর্ণনাকারী)",
+      "japanese": "E 電車",
+      "hiragana": "イー でんしゃ",
+      "bengali": "E. ট্রেন",
+      "startTime": "00:22"
+    },
+    {
+      "speaker": "ナレーター (বর্ণনাকারী)",
+      "japanese": "F 船",
+      "hiragana": "エフ ふね",
+      "bengali": "F. জাহাজ / নৌকা",
+      "startTime": "00:25"
+    },
+    {
+      "speaker": "ナレーター (বর্ণনাকারী)",
+      "japanese": "G 飛行機",
+      "hiragana": "ジー ひこうき",
+      "bengali": "G. উড়োজাহাজ",
+      "startTime": "00:29"
+    },
+    {
+      "speaker": "ナレーター (বর্ণনাকারী)",
+      "japanese": "H 車",
+      "hiragana": "エイチ くるま",
+      "bengali": "H. গাড়ি",
+      "startTime": "00:33"
+    },
+    {
+      "speaker": "ナレーター (বর্ণনাকারী)",
+      "japanese": "準備するもの",
+      "hiragana": "じゅんびするもの",
+      "bengali": "প্রস্তুত করার জিনিসপত্র",
+      "startTime": "00:37"
+    },
+    {
+      "speaker": "ナレーター (বর্ণনাকারী)",
+      "japanese": "I スキー板",
+      "hiragana": "アイ スキーいた",
+      "bengali": "I. স্কি বোর্ড",
+      "startTime": "00:39"
+    },
+    {
+      "speaker": "ナレーター (বর্ণনাকারী)",
+      "japanese": "J スキーウェア",
+      "hiragana": "ジェイ スキーウェア",
+      "bengali": "J. স্কি পোশাক",
+      "startTime": "00:44"
+    },
+    {
+      "speaker": "ナレーター (বর্ণনাকারী)",
+      "japanese": "K 手袋",
+      "hiragana": "ケイ てぶくろ",
+      "bengali": "K. হাতমোজা (গ্লাভস)",
+      "startTime": "00:48"
+    },
+    {
+      "speaker": "ナレーター (বর্ণনাকারী)",
+      "japanese": "L 帽子",
+      "hiragana": "エル ぼうし",
+      "bengali": "L. টুপি",
+      "startTime": "00:52"
+    },
+    {
+      "speaker": "ナレーター (বর্ণনাকারী)",
+      "japanese": "M サングラス",
+      "hiragana": "エム サングラス",
+      "bengali": "M. সানগ্লাস",
+      "startTime": "00:56"
+    },
+    {
+      "speaker": "ナレーター (বর্ণনাকারী)",
+      "japanese": "N 水着",
+      "hiragana": "エヌ みずぎ",
+      "bengali": "N. সাঁতারের পোশাক",
+      "startTime": "01:00"
+    },
+    {
+      "speaker": "ナレーター (বর্ণনাকারী)",
+      "japanese": "食べるもの",
+      "hiragana": "たべるもの",
+      "bengali": "খাবার",
+      "startTime": "01:04"
+    },
+    {
+      "speaker": "ナレーター (বর্ণনাকারী)",
+      "japanese": "O 天ぷら",
+      "hiragana": "オー てんぷら",
+      "bengali": "O. তেমপুরা",
+      "startTime": "01:07"
+    },
+    {
+      "speaker": "ナレーター (বর্ণনাকারী)",
+      "japanese": "P そば",
+      "hiragana": "ピー そば",
+      "bengali": "P. সোবা নুডলস",
+      "startTime": "01:11"
+    },
+    {
+      "speaker": "ナレーター (বর্ণনাকারী)",
+      "japanese": "Q うどん",
+      "hiragana": "キュー うどん",
+      "bengali": "Q. উদোন নুডলস",
+      "startTime": "01:14"
+    },
+    {
+      "speaker": "ナレーター (বর্ণনাকারী)",
+      "japanese": "R 寿司",
+      "hiragana": "アール すし",
+      "bengali": "R. সুশি",
+      "startTime": "01:18"
+    }
+  ],
+  "mcqs": [],
+  "analyzedAt": "2026-11-27T07:51:00+06:00"
+}

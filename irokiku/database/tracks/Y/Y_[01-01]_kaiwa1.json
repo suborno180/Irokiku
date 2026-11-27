@@ -1,0 +1,52 @@
+{
+  "audioType": "practice",
+  "category": "conversation",
+  "labels": [
+    "প্র্যাকটিস",
+    "কথোপকথন (Kaiwa)",
+    "অভিবাদন"
+  ],
+  "titleJa": "Y_[01-01]_kaiwa1.mp3",
+  "titleBn": "অভিবাদন ১ (ভদ্র ও আনুষ্ঠানিক)",
+  "summaryBn": "অনেক দিন পর দেখা হওয়ার পর দুইজন সহকর্মীর মধ্যে ভদ্র ভাষায় (ていねい) কুশল বিনিময়।",
+  "script": [
+    {
+      "speaker": "ナレーター (বর্ণনাকারী)",
+      "japanese": "１",
+      "hiragana": "いち",
+      "bengali": "১",
+      "startTime": "00:00"
+    },
+    {
+      "speaker": "女の人 (মহিলা)",
+      "japanese": "あ、お久しぶりです。",
+      "hiragana": "あ、おひさしぶりです。",
+      "bengali": "আরে, অনেক দিন পর দেখা!",
+      "startTime": "00:03"
+    },
+    {
+      "speaker": "男の人 (পুরুষ)",
+      "japanese": "お久しぶりです。",
+      "hiragana": "おひさしぶりです。",
+      "bengali": "অনেক দিন পর দেখা!",
+      "startTime": "00:06"
+    },
+    {
+      "speaker": "女の人 (মহিলা)",
+      "japanese": "お元気ですか？",
+      "hiragana": "おげんきですか？",
+      "bengali": "আপনি কেমন আছেন?",
+      "startTime": "00:08"
+    },
+    {
+      "speaker": "男の人 (পুরুষ)",
+      "japanese": "はい。おかげさまで。",
+      "hiragana": "はい。おかげさまで。",
+      "bengali": "হ্যাঁ, আপনার দোয়ায় ভালো আছি।",
+      "startTime": "00:10"
+    }
+  ],
+  "mcqs": [],
+  "analyzedAt": "2026-11-25T20:46:00+06:00",
+  "completed": true
+}

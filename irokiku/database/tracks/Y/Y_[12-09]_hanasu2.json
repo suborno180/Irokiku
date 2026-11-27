@@ -1,0 +1,16 @@
+{
+  "audioType": "practice",
+  "category": "conversation",
+  "labels": ["প্র্যাকটিস", "বলা (Hanasu)", "খাবার নিয়ে কথা"],
+  "titleJa": "Y_[12-09]_hanasu2.mp3",
+  "titleBn": "দেশের কারি নিয়ে সংক্ষিপ্ত কথোপকথন অনুশীলন ২",
+  "summaryBn": "খাবার দেখে ঝাল মনে হচ্ছে বলার পর প্রকৃত স্বাদ জানানোর কথোপকথন অনুশীলন।",
+  "script": [
+    {"speaker": "পুরুষ", "japanese": "それ、何ですか？", "hiragana": "それ、なんですか？", "bengali": "ওটা কী?", "startTime": "00:00"},
+    {"speaker": "নারী", "japanese": "これは私の国のカレーです。", "hiragana": "これはわたしのくにのかれーです。", "bengali": "এটা আমার দেশের কারি।", "startTime": "00:02"},
+    {"speaker": "পুরুষ", "japanese": "辛そうですね。", "hiragana": "からそうですね。", "bengali": "দেখতে ঝাল মনে হচ্ছে।", "startTime": "00:05"},
+    {"speaker": "নারী", "japanese": "あまり辛くないですよ。", "hiragana": "あまりからくないですよ。", "bengali": "তেমন ঝাল না।", "startTime": "00:08"}
+  ],
+  "mcqs": [],
+  "analyzedAt": "2026-11-27T07:22:00+06:00"
+}

@@ -1,0 +1,31 @@
+{
+  "audioType": "question",
+  "category": "listening-quiz",
+  "labels": ["প্রশ্নভিত্তিক", "শোনা (Kiku)", "কাজ সম্পন্ন"],
+  "titleJa": "Y_[13-10]_kiku4.mp3",
+  "titleBn": "কাজ শেষ করার পর যাচাইয়ের কথোপকথন",
+  "summaryBn": "কাজ শেষ হয়েছে কি না জানতে চাইলে নারীটি জানান শেষ হয়েছে; পুরুষটি দ্রুত কাজ করার প্রশংসা করে ওকে বলেন।",
+  "script": [
+    {"speaker": "পুরুষ", "japanese": "4 できた？", "hiragana": "4 できた？", "bengali": "৪. হয়েছে?", "startTime": "00:00"},
+    {"speaker": "নারী", "japanese": "はい、終わりました。", "hiragana": "はい、おわりました。", "bengali": "হ্যাঁ, শেষ হয়েছে।", "startTime": "00:03"},
+    {"speaker": "পুরুষ", "japanese": "お、早いね。", "hiragana": "お、はやいね。", "bengali": "বাহ, বেশ দ্রুত তো।", "startTime": "00:06"},
+    {"speaker": "নারী", "japanese": "これでいいですか？", "hiragana": "これでいいですか？", "bengali": "এভাবে করলে কি চলবে?", "startTime": "00:09"},
+    {"speaker": "পুরুষ", "japanese": "うん、オッケー。お疲れ様。", "hiragana": "うん、おっけー。おつかれさま。", "bengali": "হ্যাঁ, ওকে। ধন্যবাদ (কষ্ট করেছ)।", "startTime": "00:12"}
+  ],
+  "mcqs": [
+    {
+      "id": "q1",
+      "questionJa": "女の人の仕事はどうですか。",
+      "questionHiragana": "おんなのひとのしごとはどうですか。",
+      "questionBn": "নারীটির কাজ কেমন হয়েছে?",
+      "options": [
+        {"id": "a", "text": "まだ終わっていません", "bengali": "এখনো শেষ হয়নি"},
+        {"id": "b", "text": "早くて、オッケーです", "bengali": "দ্রুত হয়েছে এবং ঠিক আছে"},
+        {"id": "c", "text": "やり直しが必要です", "bengali": "আবার করতে হবে"}
+      ],
+      "correctOptionId": "b",
+      "explanationBn": "পুরুষটি বলেছেন 'お、早いね' এবং 'うん、オッケー'।"
+    }
+  ],
+  "analyzedAt": "2026-11-27T07:24:00+06:00"
+}

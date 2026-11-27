@@ -1,0 +1,72 @@
+{
+  "audioType": "practice",
+  "category": "vocabulary",
+  "labels": [
+    "প্র্যাকটিস",
+    "শব্দভাণ্ডার (Kotoba)",
+    "খাওয়ার পদ্ধতি"
+  ],
+  "titleJa": "Z_[04-06]_kotoba1.mp3",
+  "titleBn": "খাওয়ার পদ্ধতির ক্রিয়াপদ (১)",
+  "summaryBn": "খাবার খাওয়ার সময় ব্যবহৃত ৭টি ক্রিয়াপদ (ডোবানো, মেশানো, ঢালা, দেওয়া, মোড়ানো, উপরে রাখা, খোসা ছাড়ানো) শেখার অডিও।",
+  "script": [
+    {
+      "speaker": "ナレーター (বর্ণনাকারী)",
+      "japanese": "食べ方",
+      "hiragana": "たべかた",
+      "bengali": "খাওয়ার পদ্ধতি",
+      "startTime": "00:00"
+    },
+    {
+      "speaker": "ナレーター (বর্ণনাকারী)",
+      "japanese": "A つける",
+      "hiragana": "エー つける",
+      "bengali": "A. ডোবানো / লাগানো (সস ইত্যাদি)",
+      "startTime": "00:02"
+    },
+    {
+      "speaker": "ナレーター (বর্ণনাকারী)",
+      "japanese": "B 混ぜる",
+      "hiragana": "ビー まぜる",
+      "bengali": "B. মেশানো",
+      "startTime": "00:06"
+    },
+    {
+      "speaker": "ナレーター (বর্ণনাকারী)",
+      "japanese": "C かける",
+      "hiragana": "シー かける",
+      "bengali": "C. ঢালা / ছিটানো",
+      "startTime": "00:09"
+    },
+    {
+      "speaker": "ナレーター (বর্ণনাকারী)",
+      "japanese": "D 入れる",
+      "hiragana": "ディー いれる",
+      "bengali": "D. ভেতরে দেওয়া",
+      "startTime": "00:13"
+    },
+    {
+      "speaker": "ナレーター (বর্ণনাকারী)",
+      "japanese": "E 巻く",
+      "hiragana": "イー まく",
+      "bengali": "E. মোড়ানো / রোল করা",
+      "startTime": "00:16"
+    },
+    {
+      "speaker": "ナレーター (বর্ণনাকারী)",
+      "japanese": "F 乗せる",
+      "hiragana": "エフ のせる",
+      "bengali": "F. উপরে রাখা",
+      "startTime": "00:20"
+    },
+    {
+      "speaker": "ナレーター (বর্ণনাকারী)",
+      "japanese": "G むく",
+      "hiragana": "ジー むく",
+      "bengali": "G. খোসা ছাড়ানো",
+      "startTime": "00:24"
+    }
+  ],
+  "mcqs": [],
+  "analyzedAt": "2026-11-27T07:22:00+06:00"
+}

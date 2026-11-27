@@ -1,0 +1,38 @@
+{
+  "audioType": "practice",
+  "category": "grammar-pattern",
+  "labels": [
+    "প্র্যাকটিস",
+    "ব্যাকরণ (Katachi)",
+    "সময় গণনা"
+  ],
+  "titleJa": "Y_[01-13]_katachi2-3.mp3",
+  "titleBn": "সময়ের প্রকাশ (গত সপ্তাহ, গত মাস, গত বছর)",
+  "summaryBn": "গত সপ্তাহ (せんしゅう), গত মাস (せんげつ) ও গত বছর (きょねん) উচ্চারণ অনুশীলন।",
+  "script": [
+    {
+      "speaker": "ナレーター (বর্ণনাকারী)",
+      "japanese": "先週",
+      "hiragana": "せんしゅう",
+      "bengali": "গত সপ্তাহ",
+      "startTime": "00:00"
+    },
+    {
+      "speaker": "ナレーター (বর্ণনাকারী)",
+      "japanese": "先月",
+      "hiragana": "せんげつ",
+      "bengali": "গত মাস",
+      "startTime": "00:03"
+    },
+    {
+      "speaker": "ナレーター (বর্ণনাকারী)",
+      "japanese": "去年",
+      "hiragana": "きょねん",
+      "bengali": "গত বছর",
+      "startTime": "00:06"
+    }
+  ],
+  "mcqs": [],
+  "analyzedAt": "2026-11-26T10:17:00+06:00",
+  "completed": true
+}

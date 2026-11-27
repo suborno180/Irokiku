@@ -1,0 +1,121 @@
+{
+  "audioType": "practice",
+  "category": "vocabulary",
+  "labels": [
+    "প্র্যাকটিস",
+    "শব্দভাণ্ডার (Kotoba)",
+    "ভ্রমণের অনুভূতি"
+  ],
+  "titleJa": "Z_[06-09]_kotoba.mp3",
+  "titleBn": "ভ্রমণের অনুভূতি প্রকাশের শব্দ (অতীত কাল)",
+  "summaryBn": "ভ্রমণ কেমন ছিল তা প্রকাশের ১৪টি বিশেষণ ও ক্রিয়াপদ (ভালো ছিল, মজার ছিল, মুগ্ধ হয়েছি, সুন্দর ছিল ইত্যাদি) শেখার অডিও।",
+  "script": [
+    {
+      "speaker": "ナレーター (বর্ণনাকারী)",
+      "japanese": "旅行はどうだった？",
+      "hiragana": "りょこうはどうだった？",
+      "bengali": "ভ্রমণ কেমন ছিল?",
+      "startTime": "00:00"
+    },
+    {
+      "speaker": "ナレーター (বর্ণনাকারী)",
+      "japanese": "A よかった",
+      "hiragana": "エー よかった",
+      "bengali": "A. ভালো ছিল",
+      "startTime": "00:02"
+    },
+    {
+      "speaker": "ナレーター (বর্ণনাকারী)",
+      "japanese": "B 楽しかった",
+      "hiragana": "ビー たのしかった",
+      "bengali": "B. মজার ছিল / আনন্দের ছিল",
+      "startTime": "00:06"
+    },
+    {
+      "speaker": "ナレーター (বর্ণনাকারী)",
+      "japanese": "C 感動した",
+      "hiragana": "シー かんどうした",
+      "bengali": "C. মুগ্ধ হয়েছি / আবেগাপ্লুত হয়েছি",
+      "startTime": "00:10"
+    },
+    {
+      "speaker": "ナレーター (বর্ণনাকারী)",
+      "japanese": "D 気持ちよかった",
+      "hiragana": "ディー きもちよかった",
+      "bengali": "D. আরামদায়ক / সতেজ লেগেছে",
+      "startTime": "00:14"
+    },
+    {
+      "speaker": "ナレーター (বর্ণনাকারী)",
+      "japanese": "E 面白かった",
+      "hiragana": "イー おもしろかった",
+      "bengali": "E. আকর্ষণীয় / মজার ছিল",
+      "startTime": "00:19"
+    },
+    {
+      "speaker": "ナレーター (বর্ণনাকারী)",
+      "japanese": "F すてきだった",
+      "hiragana": "エフ すてきだった",
+      "bengali": "F. চমৎকার / দারুণ ছিল",
+      "startTime": "00:23"
+    },
+    {
+      "speaker": "ナレーター (বর্ণনাকারী)",
+      "japanese": "G きれいだった",
+      "hiragana": "ジー きれいだった",
+      "bengali": "G. সুন্দর ছিল",
+      "startTime": "00:27"
+    },
+    {
+      "speaker": "ナレーター (বর্ণনাকারী)",
+      "japanese": "H おいしかった",
+      "hiragana": "エイチ おいしかった",
+      "bengali": "H. সুস্বাদু ছিল",
+      "startTime": "00:31"
+    },
+    {
+      "speaker": "ナレーター (বর্ণনাকারী)",
+      "japanese": "I 残念だった",
+      "hiragana": "アイ ざんねんだった",
+      "bengali": "I. আফসোস লেগেছে / দুঃখজনক ছিল",
+      "startTime": "00:36"
+    },
+    {
+      "speaker": "ナレーター (বর্ণনাকারী)",
+      "japanese": "J 大変だった",
+      "hiragana": "ジェイ たいへんだった",
+      "bengali": "J. কষ্টকর ছিল",
+      "startTime": "00:40"
+    },
+    {
+      "speaker": "ナレーター (বর্ণনাকারী)",
+      "japanese": "K 疲れた",
+      "hiragana": "ケイ つかれた",
+      "bengali": "K. ক্লান্ত হয়ে পড়েছি",
+      "startTime": "00:44"
+    },
+    {
+      "speaker": "ナレーター (বর্ণনাকারী)",
+      "japanese": "L まあまあだった",
+      "hiragana": "エル まあまあだった",
+      "bengali": "L. মোটামুটি ছিল",
+      "startTime": "00:48"
+    },
+    {
+      "speaker": "ナレーター (বর্ণনাকারী)",
+      "japanese": "M びっくりした・驚いた",
+      "hiragana": "エム びっくりした・おどろいた",
+      "bengali": "M. অবাক হয়েছি",
+      "startTime": "00:52"
+    },
+    {
+      "speaker": "ナレーター (বর্ণনাকারী)",
+      "japanese": "N 怖かった",
+      "hiragana": "エヌ こわかった",
+      "bengali": "N. ভয়ঙ্কর ছিল / ভয় পেয়েছি",
+      "startTime": "00:57"
+    }
+  ],
+  "mcqs": [],
+  "analyzedAt": "2026-11-27T08:05:00+06:00"
+}

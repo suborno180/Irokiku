@@ -1,0 +1,52 @@
+{
+  "audioType": "practice",
+  "category": "conversation",
+  "labels": [
+    "প্র্যাকটিস",
+    "কথোপকথন (Kaiwa)",
+    "অভিবাদন"
+  ],
+  "titleJa": "Y_[01-02]_kaiwa2.mp3",
+  "titleBn": "অভিবাদন ২ (বন্ধুসুলভ)",
+  "summaryBn": "দুইজন ঘনিষ্ঠ বন্ধুর মধ্যে অনেক দিন পর দেখা হওয়ার পর অনানুষ্ঠানিক (Casual) কুশল বিনিময়।",
+  "script": [
+    {
+      "speaker": "ナレーター (বর্ণনাকারী)",
+      "japanese": "２",
+      "hiragana": "に",
+      "bengali": "২",
+      "startTime": "00:00"
+    },
+    {
+      "speaker": "女の人 (মহিলা)",
+      "japanese": "あ、久しぶり。",
+      "hiragana": "あ、ひさしぶり。",
+      "bengali": "আরে, অনেক দিন পর!",
+      "startTime": "00:03"
+    },
+    {
+      "speaker": "男の人 (পুরুষ)",
+      "japanese": "久しぶり。",
+      "hiragana": "ひさしぶり。",
+      "bengali": "অনেক দিন পর!",
+      "startTime": "00:05"
+    },
+    {
+      "speaker": "女の人 (মহিলা)",
+      "japanese": "元気？",
+      "hiragana": "げんき？",
+      "bengali": "কেমন আছো?",
+      "startTime": "00:07"
+    },
+    {
+      "speaker": "男の人 (পুরুষ)",
+      "japanese": "うん、元気。",
+      "hiragana": "うん、げんき。",
+      "bengali": "হুঁ, ভালো আছি।",
+      "startTime": "00:08"
+    }
+  ],
+  "mcqs": [],
+  "analyzedAt": "2026-11-25T20:46:00+06:00",
+  "completed": true
+}

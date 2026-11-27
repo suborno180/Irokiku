@@ -1,0 +1,79 @@
+{
+  "audioType": "practice",
+  "category": "grammar-pattern",
+  "labels": [
+    "প্র্যাকটিস",
+    "ব্যাকরণ (Katachi)",
+    "নিজের পরিবারের সদস্য"
+  ],
+  "titleJa": "Y_[17-18]_katachi2-1.mp3",
+  "titleBn": "নিজের পরিবারের সদস্যদের সম্বোধন (নম্র রূপ)",
+  "summaryBn": "নিজের বাবা, মা, ভাই, বোন ও সন্তানদের জাপানি ভাষায় কী বলে উল্লেখ করতে হয় তা অনুশীলন।",
+  "script": [
+    {
+      "speaker": "বক্তা",
+      "japanese": "父",
+      "hiragana": "ちち",
+      "bengali": "বাবা (নিজের)",
+      "startTime": "00:00"
+    },
+    {
+      "speaker": "বক্তা",
+      "japanese": "母",
+      "hiragana": "はは",
+      "bengali": "মা (নিজের)",
+      "startTime": "00:03"
+    },
+    {
+      "speaker": "বক্তা",
+      "japanese": "兄",
+      "hiragana": "あに",
+      "bengali": "বড় ভাই (নিজের)",
+      "startTime": "00:06"
+    },
+    {
+      "speaker": "বক্তা",
+      "japanese": "姉",
+      "hiragana": "あね",
+      "bengali": "বড় বোন (নিজের)",
+      "startTime": "00:09"
+    },
+    {
+      "speaker": "বক্তা",
+      "japanese": "弟",
+      "hiragana": "おとうと",
+      "bengali": "ছোট ভাই (নিজের)",
+      "startTime": "00:12"
+    },
+    {
+      "speaker": "বক্তা",
+      "japanese": "妹",
+      "hiragana": "いもうと",
+      "bengali": "ছোট বোন (নিজের)",
+      "startTime": "00:15"
+    },
+    {
+      "speaker": "বক্তা",
+      "japanese": "子ども",
+      "hiragana": "こども",
+      "bengali": "সন্তান (নিজের)",
+      "startTime": "00:18"
+    },
+    {
+      "speaker": "বক্তা",
+      "japanese": "息子",
+      "hiragana": "むすこ",
+      "bengali": "ছেলে (নিজের)",
+      "startTime": "00:21"
+    },
+    {
+      "speaker": "বক্তা",
+      "japanese": "娘",
+      "hiragana": "むすめ",
+      "bengali": "মেয়ে (নিজের)",
+      "startTime": "00:24"
+    }
+  ],
+  "mcqs": [],
+  "analyzedAt": "2026-11-27T07:23:30+06:00"
+}

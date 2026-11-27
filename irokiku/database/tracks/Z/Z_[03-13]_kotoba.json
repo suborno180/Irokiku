@@ -1,0 +1,59 @@
+{
+  "audioType": "practice",
+  "category": "vocabulary",
+  "labels": [
+    "প্র্যাকটিস",
+    "শব্দভাণ্ডার (Kotoba)",
+    "রেস্তোরাঁর ভেতরের অংশ"
+  ],
+  "titleJa": "Z_[03-13]_kotoba.mp3",
+  "titleBn": "রেস্তোরাঁর ভেতরের বিভিন্ন অংশের শব্দভাণ্ডার",
+  "summaryBn": "কাউন্টার, জাপানি স্টাইলের আসন (জাশিকি), টেবিল, ধূমপানমুক্ত এলাকা এবং বিল পরিশোধের কাউন্টার সম্পর্কিত শব্দ।",
+  "script": [
+    {
+      "speaker": "ঘোষক (পুরুষ)",
+      "japanese": "店の中",
+      "hiragana": "みせの なか",
+      "bengali": "দোকানের ভেতর",
+      "startTime": "00:00"
+    },
+    {
+      "speaker": "বক্তা (নারী)",
+      "japanese": "A: カウンター",
+      "hiragana": "かうんたー",
+      "bengali": "A: কাউন্টার আসন",
+      "startTime": "00:03"
+    },
+    {
+      "speaker": "বক্তা (নারী)",
+      "japanese": "B: 座敷",
+      "hiragana": "ざしき",
+      "bengali": "B: জাশিকি (মেঝেতে বসার জাপানি আসন)",
+      "startTime": "00:08"
+    },
+    {
+      "speaker": "বক্তা (নারী)",
+      "japanese": "C: テーブル",
+      "hiragana": "てーぶる",
+      "bengali": "C: টেবিল আসন",
+      "startTime": "00:12"
+    },
+    {
+      "speaker": "বক্তা (নারী)",
+      "japanese": "D: 禁煙",
+      "hiragana": "きんえん",
+      "bengali": "D: ধূমপান নিষেধ (নন-স্মোকিং)",
+      "startTime": "00:16"
+    },
+    {
+      "speaker": "বক্তা (নারী)",
+      "japanese": "E: お会計、レジ",
+      "hiragana": "おかいけい、れじ",
+      "bengali": "E: বিল পরিশোধ, ক্যাশ কাউন্টার (রেজি)",
+      "startTime": "00:20"
+    }
+  ],
+  "mcqs": [],
+  "analyzedAt": "2026-11-26T18:35:00+06:00",
+  "completed": true
+}

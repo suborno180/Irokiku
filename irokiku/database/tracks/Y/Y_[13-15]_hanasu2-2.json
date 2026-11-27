@@ -1,0 +1,14 @@
+{
+  "audioType": "practice",
+  "category": "conversation",
+  "labels": ["প্র্যাকটিস", "বলা (Hanasu)", "কাজ সম্পন্ন"],
+  "titleJa": "Y_[13-15]_hanasu2-2.mp3",
+  "titleBn": "কাজ সম্পন্ন হয়েছে জানানোর অনুশীলন ২",
+  "summaryBn": "কাজ করা হয়েছে কি না জিজ্ঞাসা করলে হ্যাঁ, হয়েছে বলার অনুশীলন।",
+  "script": [
+    {"speaker": "নারী", "japanese": "できましたか？", "hiragana": "できましたか？", "bengali": "হয়েছে?", "startTime": "00:00"},
+    {"speaker": "পুরুষ", "japanese": "はい、できました。", "hiragana": "はい、できました。", "bengali": "হ্যাঁ, হয়েছে।", "startTime": "00:02"}
+  ],
+  "mcqs": [],
+  "analyzedAt": "2026-11-27T07:48:00+06:00"
+}

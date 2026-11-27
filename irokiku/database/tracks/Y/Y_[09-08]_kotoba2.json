@@ -1,0 +1,79 @@
+{
+  "audioType": "practice",
+  "category": "vocabulary",
+  "labels": [
+    "প্র্যাকটিস",
+    "শব্দভাণ্ডার (Kotoba)",
+    "বিশেষণ ও ক্রিয়া বাক্য"
+  ],
+  "titleJa": "Y_[09-08]_kotoba2.mp3",
+  "titleBn": "পড়াশোনার অনুভূতি প্রকাশের বাক্য অনুশীলন",
+  "summaryBn": "সহজ, কঠিন, মিল আছে, কষ্টসাধ্য, দক্ষ, ভিন্ন, দুর্বল, মোটামুটি ও মজার—এই ৯টি বাক্যের অনুশীলন।",
+  "script": [
+    {
+      "speaker": "১ (নারী)",
+      "japanese": "簡単です。",
+      "hiragana": "かんたんです。",
+      "bengali": "সহজ।",
+      "startTime": "00:00"
+    },
+    {
+      "speaker": "২ (নারী)",
+      "japanese": "難しいです。",
+      "hiragana": "むずかしいです。",
+      "bengali": "কঠিন।",
+      "startTime": "00:04"
+    },
+    {
+      "speaker": "৩ (নারী)",
+      "japanese": "似ています。",
+      "hiragana": "にています。",
+      "bengali": "মিল আছে।",
+      "startTime": "00:07"
+    },
+    {
+      "speaker": "৪ (নারী)",
+      "japanese": "大変です。",
+      "hiragana": "たいへんです。",
+      "bengali": "কষ্টসাধ্য / কঠিন।",
+      "startTime": "00:11"
+    },
+    {
+      "speaker": "৫ (নারী)",
+      "japanese": "得意です。",
+      "hiragana": "とくいです。",
+      "bengali": "দক্ষ / পারদর্শী।",
+      "startTime": "00:15"
+    },
+    {
+      "speaker": "৬ (নারী)",
+      "japanese": "違います。",
+      "hiragana": "ちがいます。",
+      "bengali": "ভিন্ন / আলাদা।",
+      "startTime": "00:18"
+    },
+    {
+      "speaker": "৭ (নারী)",
+      "japanese": "苦手です。",
+      "hiragana": "にがてです。",
+      "bengali": "দুর্বল / কাঁচা।",
+      "startTime": "00:22"
+    },
+    {
+      "speaker": "৮ (নারী)",
+      "japanese": "まあまあです。",
+      "hiragana": "まあまあです。",
+      "bengali": "মোটামুটি।",
+      "startTime": "00:26"
+    },
+    {
+      "speaker": "৯ (নারী)",
+      "japanese": "面白いです。",
+      "hiragana": "おもしろいです。",
+      "bengali": "মজার।",
+      "startTime": "00:30"
+    }
+  ],
+  "mcqs": [],
+  "analyzedAt": "2026-11-26T19:26:00+06:00"
+}

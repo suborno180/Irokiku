@@ -1,0 +1,83 @@
+{
+  "audioType": "question",
+  "category": "listening-quiz",
+  "labels": [
+    "প্রশ্নভিত্তিক",
+    "শোনা (Kiku)",
+    "চেহারা ও পোশাক"
+  ],
+  "titleJa": "Z_[02-05]_kiku3.mp3",
+  "titleBn": "মানুষ খুঁজে বের করা (৩) — হারা",
+  "summaryBn": "হারা কোথায় আছেন জিজ্ঞাসা করায় জানানো হয় যিনি বসে বই পড়ছেন তিনিই হারা।",
+  "script": [
+    {
+      "speaker": "ナレーター (বর্ণনাকারী)",
+      "japanese": "３",
+      "hiragana": "さん",
+      "bengali": "৩",
+      "startTime": "00:00"
+    },
+    {
+      "speaker": "女の人１ (মহিলা ১)",
+      "japanese": "原さん、いますか？",
+      "hiragana": "はらさん、いますか？",
+      "bengali": "হারা কি আছেন?",
+      "startTime": "00:03"
+    },
+    {
+      "speaker": "女の人２ (মহিলা ২)",
+      "japanese": "ああ、座って本を読んでる人ですよ。",
+      "hiragana": "ああ、すわってほんをよんでるひとですよ。",
+      "bengali": "ওহ, যিনি বসে বই পড়ছেন তিনিই।",
+      "startTime": "00:05"
+    },
+    {
+      "speaker": "女の人１ (মহিলা ১)",
+      "japanese": "ああ、あの男の人ですね？",
+      "hiragana": "ああ、あのおとこのひとですね？",
+      "bengali": "ওহ, ওই পুরুষ মানুষটি, তাই তো?",
+      "startTime": "00:09"
+    },
+    {
+      "speaker": "女の人２ (মহিলা ২)",
+      "japanese": "ええ。",
+      "hiragana": "ええ。",
+      "bengali": "হ্যাঁ।",
+      "startTime": "00:13"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "q1",
+      "questionJa": "原さんは何をしていますか？",
+      "questionHiragana": "はらさんは なにを していますか？",
+      "questionBn": "হারা কী করছেন?",
+      "options": [
+        {
+          "id": "a",
+          "text": "すわって ほんを よんでいます",
+          "bengali": "বসে বই পড়ছেন"
+        },
+        {
+          "id": "b",
+          "text": "たって コピーを しています",
+          "bengali": "দাঁড়িয়ে ফটোকপি করছেন"
+        },
+        {
+          "id": "c",
+          "text": "あるいています",
+          "bengali": "হাঁটছেন"
+        },
+        {
+          "id": "d",
+          "text": "ねています",
+          "bengali": "ঘুমাচ্ছেন"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationBn": "বলা হয়েছে 「すわってほんをよんでるひとですよ」 (বসে বই পড়ছেন)।"
+    }
+  ],
+  "analyzedAt": "2026-11-26T14:40:00+06:00",
+  "completed": true
+}

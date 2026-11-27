@@ -1,0 +1,65 @@
+{
+  "audioType": "practice",
+  "category": "vocabulary",
+  "labels": [
+    "প্র্যাকটিস",
+    "শব্দভাণ্ডার (Kotoba)",
+    "পরিবেশ ও ইকো"
+  ],
+  "titleJa": "Z_[15-01]_kotoba1.mp3",
+  "titleBn": "পরিবেশ রক্ষা ও ইকো (শব্দভাণ্ডার ১)",
+  "summaryBn": "বিদ্যুৎ সাশ্রয়, পানি সাশ্রয়, কাগজ সাশ্রয়, রিসাইক্লিং ও আবর্জনা আলাদা করার মতো পরিবেশবান্ধব কাজের শব্দভাণ্ডার।",
+  "script": [
+    {
+      "speaker": "ঘোষক",
+      "japanese": "環境・エコ",
+      "hiragana": "かんきょう・エコ",
+      "bengali": "পরিবেশ ও ইকো",
+      "startTime": "00:00"
+    },
+    {
+      "speaker": "ঘোষক",
+      "japanese": "A 節電する",
+      "hiragana": "A せつでんする",
+      "bengali": "A: বিদ্যুৎ সাশ্রয় করা",
+      "startTime": "00:04"
+    },
+    {
+      "speaker": "ঘোষক",
+      "japanese": "B 節水する",
+      "hiragana": "B せっすいする",
+      "bengali": "B: পানি সাশ্রয় করা",
+      "startTime": "00:07"
+    },
+    {
+      "speaker": "ঘোষক",
+      "japanese": "C 紙を節約する",
+      "hiragana": "C かみを せつやくする",
+      "bengali": "C: কাগজ সাশ্রয় করা",
+      "startTime": "00:11"
+    },
+    {
+      "speaker": "ঘোষক",
+      "japanese": "D リサイクルする",
+      "hiragana": "D リサイクルする",
+      "bengali": "D: রিসাইকেল (পুনর্ব্যবহার) করা",
+      "startTime": "00:16"
+    },
+    {
+      "speaker": "ঘোষক",
+      "japanese": "E ゴミを分別する",
+      "hiragana": "E ゴミを ぶんべつする",
+      "bengali": "E: ময়লা-আবর্জনা আলাদা করা",
+      "startTime": "00:20"
+    },
+    {
+      "speaker": "ঘোষক",
+      "japanese": "F ゴミを減らす",
+      "hiragana": "F ゴミを へらす",
+      "bengali": "F: ময়লা-আবর্জনা কমানো",
+      "startTime": "00:24"
+    }
+  ],
+  "mcqs": [],
+  "analyzedAt": "2026-11-27T07:48:00+06:00"
+}

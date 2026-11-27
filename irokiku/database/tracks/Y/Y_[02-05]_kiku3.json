@@ -1,0 +1,76 @@
+{
+  "audioType": "question",
+  "category": "listening-quiz",
+  "labels": [
+    "প্রশ্নভিত্তিক",
+    "শোনা (Kiku)",
+    "শখ (Hobby)"
+  ],
+  "titleJa": "Y_[02-05]_kiku3.mp3",
+  "titleBn": "আপনার শখ কী? (৩)",
+  "summaryBn": "মহিলাটির শখ ভ্রমণ করা এবং তিনি বিভিন্ন দেশে ঘুরতে ভালোবাসেন।",
+  "script": [
+    {
+      "speaker": "ナレーター (বর্ণনাকারী)",
+      "japanese": "３",
+      "hiragana": "さん",
+      "bengali": "৩",
+      "startTime": "00:00"
+    },
+    {
+      "speaker": "女の人１ (মহিলা ১)",
+      "japanese": "趣味は何ですか？",
+      "hiragana": "しゅみはなんですか？",
+      "bengali": "আপনার শখ কী?",
+      "startTime": "00:03"
+    },
+    {
+      "speaker": "女の人２ (মহিলা ২)",
+      "japanese": "旅行です。いろいろな国に行くのが好きです。",
+      "hiragana": "りょこうです。いろいろなくににいくのがすきです。",
+      "bengali": "ভ্রমণ করা। বিভিন্ন দেশে ঘুরতে আমার ভালো লাগে।",
+      "startTime": "00:05"
+    },
+    {
+      "speaker": "女の人１ (মহিলা ১)",
+      "japanese": "いいですね！",
+      "hiragana": "いいですね！",
+      "bengali": "দারুণ তো!",
+      "startTime": "00:09"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "q1",
+      "questionJa": "女の人の趣味は何ですか？",
+      "questionHiragana": "おんなのひとの しゅみは なんですか？",
+      "questionBn": "মহিলাটির শখ কী?",
+      "options": [
+        {
+          "id": "a",
+          "text": "りょこう",
+          "bengali": "ভ্রমণ করা"
+        },
+        {
+          "id": "b",
+          "text": "りょうり",
+          "bengali": "রান্না করা"
+        },
+        {
+          "id": "c",
+          "text": "どくしょ",
+          "bengali": "বই পড়া"
+        },
+        {
+          "id": "d",
+          "text": "えいが",
+          "bengali": "সিনেমা"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationBn": "তিনি বলেছেন 「りょこうです。いろいろなくににいくのがすきです。」"
+    }
+  ],
+  "analyzedAt": "2026-11-25T21:45:00+06:00",
+  "completed": true
+}

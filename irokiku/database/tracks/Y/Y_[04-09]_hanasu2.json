@@ -1,0 +1,58 @@
+{
+  "audioType": "practice",
+  "category": "conversation",
+  "labels": [
+    "প্র্যাকটিস",
+    "বলা (Hanasu)",
+    "আবহাওয়া"
+  ],
+  "titleJa": "Y_[04-09]_hanasu2.mp3",
+  "titleBn": "আবহাওয়া নিয়ে অভিবাদন (বলা ২ — প্রতিদিন বৃষ্টি)",
+  "summaryBn": "প্রতিদিন বৃষ্টি হওয়া নিয়ে সকালের কথোপকথন অনুশীলন।",
+  "script": [
+    {
+      "speaker": "女の人 (মহিলা)",
+      "japanese": "おはようございます。",
+      "hiragana": "おはようございます。",
+      "bengali": "সুপ্রভাত।",
+      "startTime": "00:00"
+    },
+    {
+      "speaker": "男の人 (পুরুষ)",
+      "japanese": "おはようございます。",
+      "hiragana": "おはようございます。",
+      "bengali": "সুপ্রভাত।",
+      "startTime": "00:02"
+    },
+    {
+      "speaker": "女の人 (মহিলা)",
+      "japanese": "毎日よく降りますね。",
+      "hiragana": "まいにちよくふりますね。",
+      "bengali": "প্রতিদিনই খুব বৃষ্টি হচ্ছে, তাই না?",
+      "startTime": "00:05"
+    },
+    {
+      "speaker": "男の人 (পুরুষ)",
+      "japanese": "そうですね。よく降りますね。",
+      "hiragana": "そうですね。よくふりますね。",
+      "bengali": "হ্যাঁ, খুব বৃষ্টি হচ্ছে।",
+      "startTime": "00:07"
+    },
+    {
+      "speaker": "女の人 (মহিলা)",
+      "japanese": "嫌になりますね。",
+      "hiragana": "いやになりますね。",
+      "bengali": "বিরক্তিকর হয়ে যাচ্ছে, তাই না?",
+      "startTime": "00:11"
+    },
+    {
+      "speaker": "男の人 (পুরুষ)",
+      "japanese": "本当ですね。",
+      "hiragana": "ほんとうですね。",
+      "bengali": "সত্যিই তাই।",
+      "startTime": "00:13"
+    }
+  ],
+  "mcqs": [],
+  "analyzedAt": "2026-11-26T12:22:00+06:00"
+}

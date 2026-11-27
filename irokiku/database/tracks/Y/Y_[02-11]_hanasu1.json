@@ -1,0 +1,37 @@
+{
+  "audioType": "practice",
+  "category": "conversation",
+  "labels": [
+    "প্র্যাকটিস",
+    "বলা (Hanasu)",
+    "শখ (Hobby)"
+  ],
+  "titleJa": "Y_[02-11]_hanasu1.mp3",
+  "titleBn": "শখ নিয়ে কথা বলা (১) — গান ও গেম",
+  "summaryBn": "গান শোনা এবং গেম খেলা নিয়ে ছোট কথোপকথন অনুশীলন।",
+  "script": [
+    {
+      "speaker": "女の人 (মহিলা)",
+      "japanese": "趣味は何ですか？",
+      "hiragana": "しゅみはなんですか？",
+      "bengali": "আপনার শখ কী?",
+      "startTime": "00:00"
+    },
+    {
+      "speaker": "男の人 (পুরুষ)",
+      "japanese": "音楽を聴くことです。あと、ゲームをするのが好きです。",
+      "hiragana": "おんがくをきくことです。あと、ゲームをするのがすきです。",
+      "bengali": "গান শোনা। এছাড়া গেম খেলতে ভালোবাসি।",
+      "startTime": "00:04"
+    },
+    {
+      "speaker": "女の人 (মহিলা)",
+      "japanese": "そうですか。",
+      "hiragana": "そうですか。",
+      "bengali": "তাই নাকি।",
+      "startTime": "00:10"
+    }
+  ],
+  "mcqs": [],
+  "analyzedAt": "2026-11-26T12:13:00+06:00"
+}

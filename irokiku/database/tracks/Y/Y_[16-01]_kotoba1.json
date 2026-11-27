@@ -1,0 +1,149 @@
+{
+  "audioType": "practice",
+  "category": "vocabulary",
+  "labels": [
+    "প্র্যাকটিস",
+    "শব্দভাণ্ডার (Kotoba)",
+    "মুখ ও শরীরের অঙ্গপ্রত্যঙ্গ"
+  ],
+  "titleJa": "Y_[16-01]_kotoba1.mp3",
+  "titleBn": "মুখ ও শরীরের বিভিন্ন অঙ্গপ্রত্যঙ্গের নাম",
+  "summaryBn": "এই অডিওতে মাথা, নাক, দাঁত, চোখ, কান, কাঁধ, বুক, পেট, কোমর, হাত ও আঙুলসহ শরীরের ১৬টি অঙ্গের জাপানি শব্দভাণ্ডার অনুশীলন করা হয়েছে।",
+  "script": [
+    {
+      "speaker": "বর্ণনাকারী",
+      "japanese": "顔と体",
+      "hiragana": "かおとからだ",
+      "bengali": "মুখ এবং শরীর",
+      "startTime": "00:00"
+    },
+    {
+      "speaker": "বর্ণনাকারী",
+      "japanese": "顔",
+      "hiragana": "かお",
+      "bengali": "মুখমণ্ডল",
+      "startTime": "00:02"
+    },
+    {
+      "speaker": "বর্ণনাকারী",
+      "japanese": "A 頭",
+      "hiragana": "あたま",
+      "bengali": "A: মাথা",
+      "startTime": "00:04"
+    },
+    {
+      "speaker": "বর্ণনাকারী",
+      "japanese": "B 鼻",
+      "hiragana": "はな",
+      "bengali": "B: নাক",
+      "startTime": "00:07"
+    },
+    {
+      "speaker": "বর্ণনাকারী",
+      "japanese": "C 歯",
+      "hiragana": "は",
+      "bengali": "C: দাঁত",
+      "startTime": "00:11"
+    },
+    {
+      "speaker": "বর্ণনাকারী",
+      "japanese": "D 首",
+      "hiragana": "くび",
+      "bengali": "D: ঘাড় / গলা",
+      "startTime": "00:14"
+    },
+    {
+      "speaker": "বর্ণনাকারী",
+      "japanese": "E 目",
+      "hiragana": "め",
+      "bengali": "E: চোখ",
+      "startTime": "00:17"
+    },
+    {
+      "speaker": "বর্ণনাকারী",
+      "japanese": "F 耳",
+      "hiragana": "みみ",
+      "bengali": "F: কান",
+      "startTime": "00:21"
+    },
+    {
+      "speaker": "বর্ণনাকারী",
+      "japanese": "G 口",
+      "hiragana": "くち",
+      "bengali": "G: মুখ",
+      "startTime": "00:24"
+    },
+    {
+      "speaker": "বর্ণনাকারী",
+      "japanese": "体",
+      "hiragana": "からだ",
+      "bengali": "শরীর",
+      "startTime": "00:28"
+    },
+    {
+      "speaker": "বর্ণনাকারী",
+      "japanese": "H 肩",
+      "hiragana": "かた",
+      "bengali": "H: কাঁধ",
+      "startTime": "00:30"
+    },
+    {
+      "speaker": "বর্ণনাকারী",
+      "japanese": "I 胸",
+      "hiragana": "むね",
+      "bengali": "I: বুক",
+      "startTime": "00:33"
+    },
+    {
+      "speaker": "বর্ণনাকারী",
+      "japanese": "J お腹",
+      "hiragana": "おなか",
+      "bengali": "J: পেট",
+      "startTime": "00:36"
+    },
+    {
+      "speaker": "বর্ণনাকারী",
+      "japanese": "K 足",
+      "hiragana": "あし",
+      "bengali": "K: পা",
+      "startTime": "00:40"
+    },
+    {
+      "speaker": "বর্ণনাকারী",
+      "japanese": "L 背中",
+      "hiragana": "せなか",
+      "bengali": "L: পিঠ",
+      "startTime": "00:43"
+    },
+    {
+      "speaker": "বর্ণনাকারী",
+      "japanese": "M 腰",
+      "hiragana": "こし",
+      "bengali": "M: কোমর",
+      "startTime": "00:47"
+    },
+    {
+      "speaker": "বর্ণনাকারী",
+      "japanese": "N 腕",
+      "hiragana": "うで",
+      "bengali": "N: বাহু",
+      "startTime": "00:50"
+    },
+    {
+      "speaker": "বর্ণনাকারী",
+      "japanese": "O 手",
+      "hiragana": "て",
+      "bengali": "O: হাত",
+      "startTime": "00:54"
+    },
+    {
+      "speaker": "বর্ণনাকারী",
+      "japanese": "P 指",
+      "hiragana": "ゆび",
+      "bengali": "P: আঙুল",
+      "startTime": "00:57"
+    }
+  ],
+  "mcqs": [],
+  "analyzedAt": "2026-11-27T07:23:00+06:00"
+}

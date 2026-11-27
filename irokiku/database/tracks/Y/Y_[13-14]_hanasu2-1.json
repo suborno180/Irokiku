@@ -1,0 +1,14 @@
+{
+  "audioType": "practice",
+  "category": "conversation",
+  "labels": ["প্র্যাকটিস", "বলা (Hanasu)", "কাজ শেষ হওয়া"],
+  "titleJa": "Y_[13-14]_hanasu2-1.mp3",
+  "titleBn": "কাজ শেষ হয়েছে জানানোর অনুশীলন ১",
+  "summaryBn": "কাজ শেষ হয়েছে কি না জিজ্ঞাসা করলে ইতোমধ্যেই শেষ হয়েছে বলার অনুশীলন।",
+  "script": [
+    {"speaker": "নারী", "japanese": "2 終わりましたか？", "hiragana": "2 おわりましたか？", "bengali": "২. শেষ হয়েছে?", "startTime": "00:00"},
+    {"speaker": "পুরুষ", "japanese": "もう終わりました。", "hiragana": "もうおわりました。", "bengali": "হয়ে গেছে।", "startTime": "00:02"}
+  ],
+  "mcqs": [],
+  "analyzedAt": "2026-11-27T07:48:00+06:00"
+}

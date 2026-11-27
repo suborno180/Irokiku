@@ -1,0 +1,51 @@
+{
+  "audioType": "practice",
+  "category": "grammar-pattern",
+  "labels": [
+    "প্র্যাকটিস",
+    "ব্যাকরণ (Katachi)",
+    "শখ (Hobby)"
+  ],
+  "titleJa": "Y_[02-10]_katachi.mp3",
+  "titleBn": "ব্যাকরণ অনুশীলন (শখ ও পছন্দের কাজ বলা)",
+  "summaryBn": "ক্রিয়ার সাধারণ রূপের সাথে 〜ことです এবং 〜のが好きです ব্যবহার করে শখ প্রকাশ।",
+  "script": [
+    {
+      "speaker": "男の人 (পুরুষ)",
+      "japanese": "趣味は何ですか？",
+      "hiragana": "しゅみはなんですか？",
+      "bengali": "আপনার শখ কী?",
+      "startTime": "00:00"
+    },
+    {
+      "speaker": "女の人 (মহিলা)",
+      "japanese": "映画を見ることです。",
+      "hiragana": "えいがをみることです。",
+      "bengali": "সিনেমা দেখা।",
+      "startTime": "00:04"
+    },
+    {
+      "speaker": "女の人 (মহিলা)",
+      "japanese": "音楽を聴くことです。",
+      "hiragana": "おんがくをきくことです。",
+      "bengali": "গান শোনা।",
+      "startTime": "00:09"
+    },
+    {
+      "speaker": "女の人 (মহিলা)",
+      "japanese": "ゲームをするのが好きです。",
+      "hiragana": "ゲームをするのがすきです。",
+      "bengali": "গেম খেলতে পছন্দ করি।",
+      "startTime": "00:15"
+    },
+    {
+      "speaker": "女の人 (মহিলা)",
+      "japanese": "人と話すのが大好きです。",
+      "hiragana": "ひととはなすのがだいすきです。",
+      "bengali": "মানুষের সাথে কথা বলতে খুব ভালোবাসি।",
+      "startTime": "00:21"
+    }
+  ],
+  "mcqs": [],
+  "analyzedAt": "2026-11-26T12:13:00+06:00"
+}

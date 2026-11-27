@@ -1,0 +1,18 @@
+{
+  "audioType": "practice",
+  "category": "conversation",
+  "labels": ["প্র্যাকটিস", "বলা (Hanasu)", "খাবার গ্রহণ"],
+  "titleJa": "Y_[12-15]_hanasu1.mp3",
+  "titleBn": "খাবার খেয়ে প্রশংসা করা ও আরও নেওয়া",
+  "summaryBn": "খাবার খেয়ে মিষ্টি ও সুস্বাদু বলা এবং পুনরায় প্রস্তাব করলে গ্রহণ করার কথোপকথন অনুশীলন।",
+  "script": [
+    {"speaker": "নারী", "japanese": "よかったら、この料理食べてみてください。", "hiragana": "よかったら、このりょうりたべてみてください。", "bengali": "যদি চান, এই খাবারটা খেয়ে দেখুন।", "startTime": "00:00"},
+    {"speaker": "পুরুষ", "japanese": "ありがとうございます。いただきます。", "hiragana": "ありがとうございます。いただきます。", "bengali": "ধন্যবাদ। খাচ্ছি।", "startTime": "00:04"},
+    {"speaker": "নারী", "japanese": "どうですか？", "hiragana": "どうですか？", "bengali": "কেমন?", "startTime": "00:08"},
+    {"speaker": "পুরুষ", "japanese": "甘くておいしいです。", "hiragana": "あまくておいしいです。", "bengali": "মিষ্টি এবং সুস্বাদু।", "startTime": "00:10"},
+    {"speaker": "নারী", "japanese": "もう少しどうですか？", "hiragana": "もうすこしどうですか？", "bengali": "আর একটু নেবেন?", "startTime": "00:13"},
+    {"speaker": "পুরুষ", "japanese": "はい、いただきます。", "hiragana": "はい、いただきます。", "bengali": "হ্যাঁ, নিচ্ছি।", "startTime": "00:16"}
+  ],
+  "mcqs": [],
+  "analyzedAt": "2026-11-27T07:22:30+06:00"
+}

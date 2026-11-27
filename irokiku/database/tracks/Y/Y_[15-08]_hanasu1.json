@@ -1,0 +1,44 @@
+{
+  "audioType": "practice",
+  "category": "conversation",
+  "labels": [
+    "প্র্যাকটিস",
+    "বলা (Hanasu)",
+    "উপসর্গ বলা অনুশীলন"
+  ],
+  "titleJa": "Y_[15-08]_hanasu1.mp3",
+  "titleBn": "উপসর্গ ও সময়কাল বলার অনুশীলন - ১",
+  "summaryBn": "ডাক্তারের প্রশ্নের উত্তরে পেট ব্যথা এবং কবে থেকে শুরু হয়েছে তা বলার সংক্ষিপ্ত কথোপকথন অনুশীলন।",
+  "script": [
+    {
+      "speaker": "ডাক্তার",
+      "japanese": "今日はどうしましたか？",
+      "hiragana": "きょうはどうしましたか？",
+      "bengali": "আজ আপনার কী হয়েছে?",
+      "startTime": "00:00"
+    },
+    {
+      "speaker": "রোগী",
+      "japanese": "お腹が痛いんです。",
+      "hiragana": "おなかがいたいんです。",
+      "bengali": "আমার পেট ব্যথা করছে।",
+      "startTime": "00:03"
+    },
+    {
+      "speaker": "ডাক্তার",
+      "japanese": "いつからですか？",
+      "hiragana": "いつからですか？",
+      "bengali": "কবে থেকে?",
+      "startTime": "00:05"
+    },
+    {
+      "speaker": "রোগী",
+      "japanese": "一昨日からです。",
+      "hiragana": "おとといからです。",
+      "bengali": "পরশুদিন থেকে।",
+      "startTime": "00:08"
+    }
+  ],
+  "mcqs": [],
+  "analyzedAt": "2026-11-27T07:22:00+06:00"
+}

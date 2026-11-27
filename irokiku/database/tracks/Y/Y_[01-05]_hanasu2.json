@@ -1,0 +1,45 @@
+{
+  "audioType": "practice",
+  "category": "conversation",
+  "labels": [
+    "প্র্যাকটিস",
+    "বলা (Hanasu)",
+    "অভিবাদন"
+  ],
+  "titleJa": "Y_[01-05]_hanasu2.mp3",
+  "titleBn": "অভিবাদন (বলা ২ — বন্ধুসুলভ)",
+  "summaryBn": "বন্ধুদের মধ্যে অনানুষ্ঠানিক (Casual) ভাষায় কুশল বিনিময়ের অনুশীলন।",
+  "script": [
+    {
+      "speaker": "女の人 (মহিলা)",
+      "japanese": "久しぶり。",
+      "hiragana": "ひさしぶり。",
+      "bengali": "অনেক দিন পর!",
+      "startTime": "00:00"
+    },
+    {
+      "speaker": "男の人 (পুরুষ)",
+      "japanese": "久しぶり。",
+      "hiragana": "ひさしぶり。",
+      "bengali": "অনেক দিন পর!",
+      "startTime": "00:02"
+    },
+    {
+      "speaker": "女の人 (মহিলা)",
+      "japanese": "元気？",
+      "hiragana": "げんき？",
+      "bengali": "কেমন আছো?",
+      "startTime": "00:03"
+    },
+    {
+      "speaker": "男の人 (পুরুষ)",
+      "japanese": "うん、元気。",
+      "hiragana": "うん、げんき。",
+      "bengali": "হুঁ, ভালো আছি।",
+      "startTime": "00:05"
+    }
+  ],
+  "mcqs": [],
+  "analyzedAt": "2026-11-26T10:27:00+06:00",
+  "completed": true
+}

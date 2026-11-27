@@ -1,0 +1,72 @@
+{
+  "audioType": "practice",
+  "category": "vocabulary",
+  "labels": [
+    "প্র্যাকটিস",
+    "শব্দভাণ্ডার (Kotoba)",
+    "মসলা ও সস"
+  ],
+  "titleJa": "Z_[04-22]_kotoba1-1.mp3",
+  "titleBn": "মসলা ও সসের নাম (১-১)",
+  "summaryBn": "চিনি, লবণ, গোলমরিচ, মশলা, সস, তারে ও তেলের জাপানি শব্দ শেখার অডিও।",
+  "script": [
+    {
+      "speaker": "ナレーター (বর্ণনাকারী)",
+      "japanese": "調味料",
+      "hiragana": "ちょうみりょう",
+      "bengali": "মসলা ও সস",
+      "startTime": "00:00"
+    },
+    {
+      "speaker": "ナレーター (বর্ণনাকারী)",
+      "japanese": "A 砂糖",
+      "hiragana": "エー さとう",
+      "bengali": "A. চিনি",
+      "startTime": "00:02"
+    },
+    {
+      "speaker": "ナレーター (বর্ণনাকারী)",
+      "japanese": "B 塩",
+      "hiragana": "ビー しお",
+      "bengali": "B. লবণ",
+      "startTime": "00:06"
+    },
+    {
+      "speaker": "ナレーター (বর্ণনাকারী)",
+      "japanese": "C こしょう",
+      "hiragana": "シー こしょう",
+      "bengali": "C. গোলমরিচ",
+      "startTime": "00:09"
+    },
+    {
+      "speaker": "ナレーター (বর্ণনাকারী)",
+      "japanese": "D スパイス",
+      "hiragana": "ディー スパイス",
+      "bengali": "D. মশলা (স্পাইস)",
+      "startTime": "00:13"
+    },
+    {
+      "speaker": "ナレーター (বর্ণনাকারী)",
+      "japanese": "E ソース",
+      "hiragana": "イー ソース",
+      "bengali": "E. সস",
+      "startTime": "00:17"
+    },
+    {
+      "speaker": "ナレーター (বর্ণনাকারী)",
+      "japanese": "F たれ",
+      "hiragana": "エフ たれ",
+      "bengali": "F. তারে (ডিপিং সস)",
+      "startTime": "00:21"
+    },
+    {
+      "speaker": "ナレーター (বর্ণনাকারী)",
+      "japanese": "G 油",
+      "hiragana": "ジー あぶら",
+      "bengali": "G. তেল",
+      "startTime": "00:24"
+    }
+  ],
+  "mcqs": [],
+  "analyzedAt": "2026-11-27T07:24:00+06:00"
+}

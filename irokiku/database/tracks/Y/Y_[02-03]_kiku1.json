@@ -1,0 +1,76 @@
+{
+  "audioType": "question",
+  "category": "listening-quiz",
+  "labels": [
+    "প্রশ্নভিত্তিক",
+    "শোনা (Kiku)",
+    "শখ (Hobby)"
+  ],
+  "titleJa": "Y_[02-03]_kiku1.mp3",
+  "titleBn": "আপনার শখ কী? (১)",
+  "summaryBn": "পুরুষটির শখ সিনেমা দেখা এবং বই পড়া, যা মহিলারও পছন্দ।",
+  "script": [
+    {
+      "speaker": "ナレーター (বর্ণনাকারী)",
+      "japanese": "１",
+      "hiragana": "いち",
+      "bengali": "১",
+      "startTime": "00:00"
+    },
+    {
+      "speaker": "女の人 (মহিলা)",
+      "japanese": "趣味は何ですか？",
+      "hiragana": "しゅみはなんですか？",
+      "bengali": "আপনার শখ কী?",
+      "startTime": "00:03"
+    },
+    {
+      "speaker": "男の人 (পুরুষ)",
+      "japanese": "映画を見ることです。あと、本を読むのも好きです。",
+      "hiragana": "えいがをみることです。あと、ほんをよむのもすきです。",
+      "bengali": "সিনেমা দেখা। এছাড়া বই পড়তেও ভালোবাসি।",
+      "startTime": "00:05"
+    },
+    {
+      "speaker": "女の人 (মহিলা)",
+      "japanese": "私もです。",
+      "hiragana": "わたしもです。",
+      "bengali": "আমারও তাই।",
+      "startTime": "00:10"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "q1",
+      "questionJa": "男の人の趣味は何ですか？",
+      "questionHiragana": "おとこのひとの しゅみは なんですか？",
+      "questionBn": "পুরুষটির শখ কী?",
+      "options": [
+        {
+          "id": "a",
+          "text": "えいがを みること・ほんを よむこと",
+          "bengali": "সিনেমা দেখা ও বই পড়া"
+        },
+        {
+          "id": "b",
+          "text": "おんがくを きくこと",
+          "bengali": "গান শোনা"
+        },
+        {
+          "id": "c",
+          "text": "スポーツを すること",
+          "bengali": "খেলাধুলা করা"
+        },
+        {
+          "id": "d",
+          "text": "りょうりを つくること",
+          "bengali": "রান্না করা"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationBn": "পুরুষটি বলেছেন 「えいがをみることです。あと、ほんをよむのもすきです。」"
+    }
+  ],
+  "analyzedAt": "2026-11-25T20:55:00+06:00",
+  "completed": true
+}

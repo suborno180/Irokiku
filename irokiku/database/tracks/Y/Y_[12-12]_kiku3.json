@@ -1,0 +1,32 @@
+{
+  "audioType": "question",
+  "category": "listening-quiz",
+  "labels": ["প্রশ্নভিত্তিক", "শোনা (Kiku)", "উমেবোশি (টক বরই)"],
+  "titleJa": "Y_[12-12]_kiku3.mp3",
+  "titleBn": "উমেবোশি খেয়ে দেখার কথোপকথন",
+  "summaryBn": "একজন উমেবোশি খেতে দেন; অন্যজন খেয়ে দেখেন কিন্তু বেশি টক হওয়ায় তার একটু অপছন্দ হয়।",
+  "script": [
+    {"speaker": "পুরুষ ১", "japanese": "3 それ何ですか？", "hiragana": "3 それなんですか？", "bengali": "৩. ওটা কী?", "startTime": "00:00"},
+    {"speaker": "পুরুষ ২", "japanese": "これ？梅干し。食べてみる？", "hiragana": "これ？うめぼし。たべてみる？", "bengali": "এটা? উমেবোশি। খেয়ে দেখবে?", "startTime": "00:03"},
+    {"speaker": "পুরুষ ১", "japanese": "はい。", "hiragana": "はい。", "bengali": "হ্যাঁ।", "startTime": "00:07"},
+    {"speaker": "পুরুষ ২", "japanese": "どう？", "hiragana": "どう？", "bengali": "কেমন?", "startTime": "00:10"},
+    {"speaker": "পুরুষ ১", "japanese": "すみません、酸っぱくてちょっと苦手です。", "hiragana": "すみません、すっぱくてちょっとにがてです。", "bengali": "দুঃখিত, টক হওয়ায় আমার একটু অপছন্দ।", "startTime": "00:12"},
+    {"speaker": "পুরুষ ২", "japanese": "あ、そう。", "hiragana": "あ、そう。", "bengali": "ওহ, তাই নাকি।", "startTime": "00:19"}
+  ],
+  "mcqs": [
+    {
+      "id": "q1",
+      "questionJa": "男の人は梅干しを食べてどう思いましたか。",
+      "questionHiragana": "おとこのひとはうめぼしをたべてどうおもいましたか。",
+      "questionBn": "পুরুষটি উমেবোশি খেয়ে কী মনে করলেন?",
+      "options": [
+        {"id": "a", "text": "甘くておいしい", "bengali": "মিষ্টি ও সুস্বাদু"},
+        {"id": "b", "text": "酸っぱくてちょっと苦手", "bengali": "টক হওয়ায় একটু অপছন্দ"},
+        {"id": "c", "text": "辛くて食べられない", "bengali": "ঝাল হওয়ায় খেতে পারেন না"}
+      ],
+      "correctOptionId": "b",
+      "explanationBn": "পুরুষ ১ বলেছেন '酸っぱくてちょっと苦手です' অর্থাৎ টক হওয়ায় তার একটু অপছন্দ।"
+    }
+  ],
+  "analyzedAt": "2026-11-27T07:22:30+06:00"
+}

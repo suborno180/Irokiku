@@ -1,0 +1,18 @@
+{
+  "audioType": "practice",
+  "category": "conversation",
+  "labels": ["প্র্যাকটিস", "বলা (Hanasu)", "ছুটি নেওয়া"],
+  "titleJa": "Y_[14-18]_hanasu2.mp3",
+  "titleBn": "সোমবার ছুটি নেওয়ার অনুমতি চাওয়ার অনুশীলন",
+  "summaryBn": "বন্ধু আসার কারণে সোমবার ছুটি চাওয়া এবং ছুটির পর এসে কৃতজ্ঞতা প্রকাশের অনুশীলন।",
+  "script": [
+    {"speaker": "নারী", "japanese": "あの、すみません。", "hiragana": "あの、すみません。", "bengali": "ইয়ে, মাফ করবেন।", "startTime": "00:00"},
+    {"speaker": "পুরুষ", "japanese": "はい、どうしましたか？", "hiragana": "はい、どうしましたか？", "bengali": "হ্যাঁ, কী হয়েছে?", "startTime": "00:03"},
+    {"speaker": "নারী", "japanese": "月曜日、休みを取ってもいいでしょうか？友達が来るんです。", "hiragana": "げつようび、やすみをとってもいいでしょうか？ともだちがくるんです。", "bengali": "সোমবার কি ছুটি নিতে পারি? বন্ধু আসবে।", "startTime": "00:05"},
+    {"speaker": "পুরুষ", "japanese": "別に構いませんよ。", "hiragana": "べつにかまいませんよ。", "bengali": "কোনো অসুবিধা নেই।", "startTime": "00:10"},
+    {"speaker": "নারী", "japanese": "ありがとうございます。", "hiragana": "ありがとうございます。", "bengali": "ধন্যবাদ।", "startTime": "00:13"},
+    {"speaker": "নারী", "japanese": "お休み、ありがとうございました。", "hiragana": "おやすみ、ありがとうございました。", "bengali": "ছুটির জন্য ধন্যবাদ।", "startTime": "00:17"}
+  ],
+  "mcqs": [],
+  "analyzedAt": "2026-11-27T07:58:00+06:00"
+}

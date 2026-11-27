@@ -1,0 +1,52 @@
+{
+  "audioType": "practice",
+  "category": "grammar-pattern",
+  "labels": [
+    "প্র্যাকটিস",
+    "ব্যাকরণ (Katachi)",
+    "জাপানে বসবাস"
+  ],
+  "titleJa": "Y_[01-10]_katachi1.mp3",
+  "titleBn": "ব্যাকরণ অনুশীলন (জাপানে আসার সময়কাল)",
+  "summaryBn": "জাপানে আসার পর কতদিন হয়েছে তা বলার বিভিন্ন বাক্যগঠন অনুশীলন।",
+  "script": [
+    {
+      "speaker": "男の人 (পুরুষ)",
+      "japanese": "日本に来て、どのぐらいになりますか？",
+      "hiragana": "にほんにきて、どのぐらいになりますか？",
+      "bengali": "জাপানে এসে আপনার কতদিন হলো?",
+      "startTime": "00:00"
+    },
+    {
+      "speaker": "女の人 (মহিলা)",
+      "japanese": "１年になります。",
+      "hiragana": "いちねんになります。",
+      "bengali": "১ বছর হলো।",
+      "startTime": "00:08"
+    },
+    {
+      "speaker": "女の人 (মহিলা)",
+      "japanese": "ちょうど半年です。",
+      "hiragana": "ちょうどはんとしです。",
+      "bengali": "ঠিক ছয় মাস হলো।",
+      "startTime": "00:13"
+    },
+    {
+      "speaker": "女の人 (মহিলা)",
+      "japanese": "去年の９月に来ました。",
+      "hiragana": "きょねんのくがつにきました。",
+      "bengali": "গত বছরের সেপ্টেম্বরে এসেছি।",
+      "startTime": "00:19"
+    },
+    {
+      "speaker": "女の人 (মহিলা)",
+      "japanese": "先月来ました。",
+      "hiragana": "せんげつきました。",
+      "bengali": "গত মাসে এসেছি।",
+      "startTime": "00:25"
+    }
+  ],
+  "mcqs": [],
+  "analyzedAt": "2026-11-26T10:27:00+06:00",
+  "completed": true
+}

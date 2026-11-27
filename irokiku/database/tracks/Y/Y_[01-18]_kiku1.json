@@ -1,0 +1,83 @@
+{
+  "audioType": "question",
+  "category": "listening-quiz",
+  "labels": [
+    "প্রশ্নভিত্তিক",
+    "শোনা (Kiku)",
+    "কাজ ও পেশা"
+  ],
+  "titleJa": "Y_[01-18]_kiku1.mp3",
+  "titleBn": "জাপানে কী করছেন? (১)",
+  "summaryBn": "পুরুষটি একটি রেস্তোরাঁয় কাজ করেন এবং কাজটি খুবই ব্যস্ততাপূর্ণ বলে জানান।",
+  "script": [
+    {
+      "speaker": "ナレーター (বর্ণনাকারী)",
+      "japanese": "１",
+      "hiragana": "いち",
+      "bengali": "১",
+      "startTime": "00:00"
+    },
+    {
+      "speaker": "女の人 (মহিলা)",
+      "japanese": "日本では何をしていますか？",
+      "hiragana": "にほんではなにをしていますか？",
+      "bengali": "জাপানে আপনি কী করছেন?",
+      "startTime": "00:03"
+    },
+    {
+      "speaker": "男の人 (পুরুষ)",
+      "japanese": "レストランで働いています。",
+      "hiragana": "レストランではたらいています。",
+      "bengali": "রেস্তোরাঁয় কাজ করছি।",
+      "startTime": "00:07"
+    },
+    {
+      "speaker": "女の人 (মহিলা)",
+      "japanese": "仕事はどうですか？",
+      "hiragana": "しごとはどうですか？",
+      "bengali": "কাজ কেমন চলছে?",
+      "startTime": "00:09"
+    },
+    {
+      "speaker": "男の人 (পুরুষ)",
+      "japanese": "とても忙しいです。",
+      "hiragana": "とてもいそがしいです。",
+      "bengali": "খুবই ব্যস্ততায় কাটে।",
+      "startTime": "00:11"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "q1",
+      "questionJa": "男の人はどこで働いていますか？",
+      "questionHiragana": "おとこのひとは どこで はたらいていますか？",
+      "questionBn": "পুরুষটি কোথায় কাজ করছেন?",
+      "options": [
+        {
+          "id": "a",
+          "text": "レストラン",
+          "bengali": "রেস্তোরাঁ"
+        },
+        {
+          "id": "b",
+          "text": "こうじょう",
+          "bengali": "কারখানা"
+        },
+        {
+          "id": "c",
+          "text": "びょういん",
+          "bengali": "হাসপাতাল"
+        },
+        {
+          "id": "d",
+          "text": "のうじょう",
+          "bengali": "খামার"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanationBn": "পুরুষটি বলেছেন 「レストランではたらいています」 (রেস্তোরাঁয় কাজ করছি) এবং কাজটি খুব ব্যস্ত (とてもいそがしい)।"
+    }
+  ],
+  "analyzedAt": "2026-11-25T20:47:00+06:00",
+  "completed": true
+}

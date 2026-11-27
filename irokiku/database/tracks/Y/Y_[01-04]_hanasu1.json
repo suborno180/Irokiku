@@ -1,0 +1,45 @@
+{
+  "audioType": "practice",
+  "category": "conversation",
+  "labels": [
+    "প্র্যাকটিস",
+    "বলা (Hanasu)",
+    "অভিবাদন"
+  ],
+  "titleJa": "Y_[01-04]_hanasu1.mp3",
+  "titleBn": "অভিবাদন (বলা ১ — ভদ্র ভাষায়)",
+  "summaryBn": "অনেক দিন পর দেখা হওয়ার পর ভদ্র ভাষায় কুশল বিনিময়ের কথোপকথন অনুশীলন।",
+  "script": [
+    {
+      "speaker": "女の人 (মহিলা)",
+      "japanese": "お久しぶりです。",
+      "hiragana": "おひさしぶりです。",
+      "bengali": "অনেক দিন পর দেখা!",
+      "startTime": "00:00"
+    },
+    {
+      "speaker": "男の人 (পুরুষ)",
+      "japanese": "お久しぶりです。",
+      "hiragana": "おひさしぶりです。",
+      "bengali": "হ্যাঁ, অনেক দিন পর দেখা!",
+      "startTime": "00:03"
+    },
+    {
+      "speaker": "女の人 (মহিলা)",
+      "japanese": "お元気ですか？",
+      "hiragana": "おげんきですか？",
+      "bengali": "আপনি কেমন আছেন?",
+      "startTime": "00:05"
+    },
+    {
+      "speaker": "男の人 (পুরুষ)",
+      "japanese": "はい、おかげさまで。",
+      "hiragana": "はい、おかげさまで。",
+      "bengali": "হ্যাঁ, আপনার দোয়ায় ভালো আছি।",
+      "startTime": "00:06"
+    }
+  ],
+  "mcqs": [],
+  "analyzedAt": "2026-11-26T10:27:00+06:00",
+  "completed": true
+}

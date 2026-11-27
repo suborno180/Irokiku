@@ -1,0 +1,79 @@
+{
+  "audioType": "practice",
+  "category": "grammar-pattern",
+  "labels": [
+    "প্র্যাকটিস",
+    "ব্যাকরণ (Katachi)",
+    "অন্যের পরিবারের সদস্য"
+  ],
+  "titleJa": "Y_[17-19]_katachi2-2.mp3",
+  "titleBn": "অন্যের পরিবারের সদস্যদের সম্মানজনক সম্বোধন",
+  "summaryBn": "অন্য কারো বাবা, মা, ভাই, বোন ও সন্তানদের সম্মান জানিয়ে জাপানি ভাষায় কী বলে উল্লেখ করতে হয় তা অনুশীলন।",
+  "script": [
+    {
+      "speaker": "বক্তা",
+      "japanese": "お父さん",
+      "hiragana": "おとうさん",
+      "bengali": "বাবা (অন্যের)",
+      "startTime": "00:00"
+    },
+    {
+      "speaker": "বক্তা",
+      "japanese": "お母さん",
+      "hiragana": "おかあさん",
+      "bengali": "মা (অন্যের)",
+      "startTime": "00:03"
+    },
+    {
+      "speaker": "বক্তা",
+      "japanese": "お兄さん",
+      "hiragana": "おにいさん",
+      "bengali": "বড় ভাই (অন্যের)",
+      "startTime": "00:06"
+    },
+    {
+      "speaker": "বক্তা",
+      "japanese": "お姉さん",
+      "hiragana": "おねえさん",
+      "bengali": "বড় বোন (অন্যের)",
+      "startTime": "00:09"
+    },
+    {
+      "speaker": "বক্তা",
+      "japanese": "弟さん",
+      "hiragana": "おとうとさん",
+      "bengali": "ছোট ভাই (অন্যের)",
+      "startTime": "00:12"
+    },
+    {
+      "speaker": "বক্তা",
+      "japanese": "妹さん",
+      "hiragana": "いもうとさん",
+      "bengali": "ছোট বোন (অন্যের)",
+      "startTime": "00:15"
+    },
+    {
+      "speaker": "বক্তা",
+      "japanese": "お子さん",
+      "hiragana": "おこさん",
+      "bengali": "সন্তান (অন্যের)",
+      "startTime": "00:18"
+    },
+    {
+      "speaker": "বক্তা",
+      "japanese": "息子さん",
+      "hiragana": "むすこさん",
+      "bengali": "ছেলে (অন্যের)",
+      "startTime": "00:21"
+    },
+    {
+      "speaker": "বক্তা",
+      "japanese": "娘さん",
+      "hiragana": "むすめさん",
+      "bengali": "মেয়ে (অন্যের)",
+      "startTime": "00:24"
+    }
+  ],
+  "mcqs": [],
+  "analyzedAt": "2026-11-27T07:23:30+06:00"
+}

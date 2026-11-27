@@ -1,0 +1,79 @@
+{
+  "audioType": "practice",
+  "category": "vocabulary",
+  "labels": [
+    "প্র্যাকটিস",
+    "শব্দভাণ্ডার (Kotoba)",
+    "দুর্যোগকালীন প্রয়োজনীয় জিনিস"
+  ],
+  "titleJa": "Z_[16-18]_kotoba2-1.mp3",
+  "titleBn": "দুর্যোগের সময় প্রয়োজনীয় জিনিস ২-১",
+  "summaryBn": "এই অডিওতে পানি, শুকনো খাবার, টর্চলাইট, মোমবাতি, রেডিও, কম্বল, স্লিপিং ব্যাগ ও পানির জার ইত্যাদি জরুরি জিনিসের নাম শেখানো হয়েছে।",
+  "script": [
+    {
+      "speaker": "বর্ণনাকারী",
+      "japanese": "災害の時に必要なもの。",
+      "hiragana": "さいがいのときにひつようなもの。",
+      "bengali": "দুর্যোগের সময় প্রয়োজনীয় জিনিস।",
+      "startTime": "00:00"
+    },
+    {
+      "speaker": "বর্ণনাকারী",
+      "japanese": "A: 水。",
+      "hiragana": "えー: みず。",
+      "bengali": "A: পানি।",
+      "startTime": "00:04"
+    },
+    {
+      "speaker": "বর্ণনাকারী",
+      "japanese": "B: 非常食。",
+      "hiragana": "びー: ひじょうしょく。",
+      "bengali": "B: জরুরি শুকনো খাবার।",
+      "startTime": "00:08"
+    },
+    {
+      "speaker": "বর্ণনাকারী",
+      "japanese": "C: 懐中電灯。",
+      "hiragana": "しー: かいちゅうでんとう。",
+      "bengali": "C: টর্চলাইট।",
+      "startTime": "00:13"
+    },
+    {
+      "speaker": "বর্ণনাকারী",
+      "japanese": "D: ろうそく。",
+      "hiragana": "でぃー: ろうそく。",
+      "bengali": "D: মোমবাতি।",
+      "startTime": "00:18"
+    },
+    {
+      "speaker": "বর্ণনাকারী",
+      "japanese": "E: ラジオ。",
+      "hiragana": "いー: らじお。",
+      "bengali": "E: রেডিও।",
+      "startTime": "00:23"
+    },
+    {
+      "speaker": "বর্ণনাকারী",
+      "japanese": "F: 毛布。",
+      "hiragana": "えふ: もうふ。",
+      "bengali": "F: কম্বল।",
+      "startTime": "00:28"
+    },
+    {
+      "speaker": "বর্ণনাকারী",
+      "japanese": "G: 寝袋。",
+      "hiragana": "じー: ねぶくろ。",
+      "bengali": "G: স্লিপিং ব্যাগ।",
+      "startTime": "00:33"
+    },
+    {
+      "speaker": "বর্ণনাকারী",
+      "japanese": "H: ポリタンク。",
+      "hiragana": "えいち: ぽりたんく。",
+      "bengali": "H: প্লাস্টিকের পানির জার।",
+      "startTime": "00:38"
+    }
+  ],
+  "mcqs": [],
+  "analyzedAt": "2026-11-27T07:24:00+06:00"
+}

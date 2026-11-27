@@ -1,0 +1,29 @@
+{
+  "audioType": "question",
+  "category": "listening-quiz",
+  "labels": ["প্রশ্নভিত্তিক", "শোনা (Kiku)", "কাজের অগ্রগতি"],
+  "titleJa": "Y_[13-07]_kiku1.mp3",
+  "titleBn": "কাজের অবস্থা জিজ্ঞাসা করার কথোপকথন ১",
+  "summaryBn": "একজন সহকর্মী জানতে চান কাজ ঠিকঠাক চলছে কি না এবং কোনো অজানা বিষয় আছে কি না; উত্তরদাতা জানান সব ঠিক আছে।",
+  "script": [
+    {"speaker": "নারী", "japanese": "1 どう？大丈夫？", "hiragana": "1 どう？だいじょうぶ？", "bengali": "১. কেমন? ঠিক আছে তো?", "startTime": "00:00"},
+    {"speaker": "পুরুষ", "japanese": "はい、大丈夫です。", "hiragana": "はい、だいじょうぶです。", "bengali": "হ্যাঁ, ঠিক আছে।", "startTime": "00:03"},
+    {"speaker": "নারী", "japanese": "そう？分からないことある？", "hiragana": "そう？わからないことある？", "bengali": "তাই? কোনো কিছু না বোঝার আছে?", "startTime": "00:06"},
+    {"speaker": "পুরুষ", "japanese": "いいえ、ありません。", "hiragana": "いいえ、ありません。", "bengali": "না, নেই।", "startTime": "00:09"}
+  ],
+  "mcqs": [
+    {
+      "id": "q1",
+      "questionJa": "男の人は分からないことがありますか。",
+      "questionHiragana": "おとこのひとはわからないことがありますか。",
+      "questionBn": "পুরুষটির কি কোনো কিছু না বোঝার আছে?",
+      "options": [
+        {"id": "a", "text": "はい、あります", "bengali": "হ্যাঁ, আছে"},
+        {"id": "b", "text": "いいえ、ありません", "bengali": "না, নেই"}
+      ],
+      "correctOptionId": "b",
+      "explanationBn": "পুরুষটি বলেছেন 'いいえ、ありません' অর্থাৎ না বোঝার কিছু নেই।"
+    }
+  ],
+  "analyzedAt": "2026-11-27T07:24:00+06:00"
+}

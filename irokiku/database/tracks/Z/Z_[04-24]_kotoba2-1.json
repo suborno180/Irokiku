@@ -1,0 +1,72 @@
+{
+  "audioType": "practice",
+  "category": "vocabulary",
+  "labels": [
+    "প্র্যাকটিস",
+    "শব্দভাণ্ডার (Kotoba)",
+    "রান্নার পদ্ধতি"
+  ],
+  "titleJa": "Z_[04-24]_kotoba2-1.mp3",
+  "titleBn": "রান্নার পদ্ধতির ক্রিয়াপদ (২-১)",
+  "summaryBn": "কাটা, পোড়ানো/ভাজা, সিদ্ধ করা, ভাপানো, কষানো এবং ডুবো তেলে ভাজার জাপানি ক্রিয়াপদ শেখার অডিও।",
+  "script": [
+    {
+      "speaker": "ナレーター (বর্ণনাকারী)",
+      "japanese": "調理方法",
+      "hiragana": "ちょうりほうほう",
+      "bengali": "রান্নার পদ্ধতি",
+      "startTime": "00:00"
+    },
+    {
+      "speaker": "ナレーター (বর্ণনাকারী)",
+      "japanese": "A 切る",
+      "hiragana": "エー きる",
+      "bengali": "A. কাটা",
+      "startTime": "00:02"
+    },
+    {
+      "speaker": "ナレーター (বর্ণনাকারী)",
+      "japanese": "B 焼く",
+      "hiragana": "ビー やく",
+      "bengali": "B. গ্রিল করা / সেঁকা / ভাজা",
+      "startTime": "00:06"
+    },
+    {
+      "speaker": "ナレーター (বর্ণনাকারী)",
+      "japanese": "C 煮る",
+      "hiragana": "シー にる",
+      "bengali": "C. রান্না করা / কষানো (ঝোলে)",
+      "startTime": "00:09"
+    },
+    {
+      "speaker": "ナレーター (বর্ণনাকারী)",
+      "japanese": "D ゆでる",
+      "hiragana": "ディー ゆでる",
+      "bengali": "D. পানিতে সিদ্ধ করা",
+      "startTime": "00:13"
+    },
+    {
+      "speaker": "ナレーター (বর্ণনাকারী)",
+      "japanese": "E 蒸す",
+      "hiragana": "イー むす",
+      "bengali": "E. ভাপানো (স্টিম করা)",
+      "startTime": "00:17"
+    },
+    {
+      "speaker": "ナレーター (বর্ণনাকারী)",
+      "japanese": "F 炒める",
+      "hiragana": "エフ いためる",
+      "bengali": "F. হালকা তেলে ভাজা (স্টির-ফ্রাই)",
+      "startTime": "00:20"
+    },
+    {
+      "speaker": "ナレーター (বর্ণনাকারী)",
+      "japanese": "G 揚げる",
+      "hiragana": "ジー あげる",
+      "bengali": "G. ডুবো তেলে ভাজা",
+      "startTime": "00:24"
+    }
+  ],
+  "mcqs": [],
+  "analyzedAt": "2026-11-27T07:24:00+06:00"
+}

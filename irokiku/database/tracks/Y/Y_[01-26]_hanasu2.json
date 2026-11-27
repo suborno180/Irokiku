@@ -1,0 +1,45 @@
+{
+  "audioType": "practice",
+  "category": "conversation",
+  "labels": [
+    "প্র্যাকটিস",
+    "বলা (Hanasu)",
+    "কাজ ও পেশা"
+  ],
+  "titleJa": "Y_[01-26]_hanasu2.mp3",
+  "titleBn": "কাজ নিয়ে কথা বলা (২) — কেয়ারগিভিং",
+  "summaryBn": "কেয়ারগিভিং (介護) কাজ করা এবং কাজটি বেশ পরিশ্রমের—তার কথোপকথন অনুশীলন।",
+  "script": [
+    {
+      "speaker": "男の人 (পুরুষ)",
+      "japanese": "日本では何をしていますか？",
+      "hiragana": "にほんではなにをしていますか？",
+      "bengali": "জাপানে কী করছেন?",
+      "startTime": "00:00"
+    },
+    {
+      "speaker": "女の人 (মহিলা)",
+      "japanese": "介護の仕事をしています。",
+      "hiragana": "かいごのしごとをしています。",
+      "bengali": "কেয়ারগিভিংয়ের কাজ করছি।",
+      "startTime": "00:04"
+    },
+    {
+      "speaker": "男の人 (পুরুষ)",
+      "japanese": "仕事はどうですか？",
+      "hiragana": "しごとはどうですか？",
+      "bengali": "কাজ কেমন লাগে?",
+      "startTime": "00:07"
+    },
+    {
+      "speaker": "女の人 (মহিলা)",
+      "japanese": "大変です。",
+      "hiragana": "たいへんです。",
+      "bengali": "বেশ পরিশ্রমের / কঠিন।",
+      "startTime": "00:10"
+    }
+  ],
+  "mcqs": [],
+  "analyzedAt": "2026-11-26T10:21:00+06:00",
+  "completed": true
+}

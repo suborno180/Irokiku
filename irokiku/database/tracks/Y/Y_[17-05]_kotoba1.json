@@ -1,0 +1,128 @@
+{
+  "audioType": "practice",
+  "category": "vocabulary",
+  "labels": [
+    "প্র্যাকটিস",
+    "শব্দভাণ্ডার (Kotoba)",
+    "উপহার ও স্যুভেনির"
+  ],
+  "titleJa": "Y_[17-05]_kotoba1.mp3",
+  "titleBn": "উপহার (ওমিয়াগে) সংক্রান্ত শব্দভাণ্ডার",
+  "summaryBn": "বিভিন্ন ধরনের উপহার ও স্যুভেনিরের জাপানি নাম শেখার শব্দভাণ্ডার অনুশীলন।",
+  "script": [
+    {
+      "speaker": "ঘোষণা",
+      "japanese": "お土産",
+      "hiragana": "おみやげ",
+      "bengali": "উপহার / স্যুভেনির",
+      "startTime": "00:00"
+    },
+    {
+      "speaker": "বক্তা",
+      "japanese": "A コーヒー",
+      "hiragana": "えー こーひー",
+      "bengali": "A কফি",
+      "startTime": "00:02"
+    },
+    {
+      "speaker": "বক্তা",
+      "japanese": "B お茶",
+      "hiragana": "びー おちゃ",
+      "bengali": "B চা",
+      "startTime": "00:05"
+    },
+    {
+      "speaker": "বক্তা",
+      "japanese": "C お酒",
+      "hiragana": "しー おさけ",
+      "bengali": "C মদ / অ্যালকোহল",
+      "startTime": "00:09"
+    },
+    {
+      "speaker": "বক্তা",
+      "japanese": "D 調味料",
+      "hiragana": "でぃー ちょうみりょう",
+      "bengali": "D মসলা / সিজনিং",
+      "startTime": "00:12"
+    },
+    {
+      "speaker": "বক্তা",
+      "japanese": "E お菓子",
+      "hiragana": "いー おかし",
+      "bengali": "E মিষ্টি / নাস্তা",
+      "startTime": "00:16"
+    },
+    {
+      "speaker": "বক্তা",
+      "japanese": "F カップ",
+      "hiragana": "えふ かっぷ",
+      "bengali": "F কাপ",
+      "startTime": "00:19"
+    },
+    {
+      "speaker": "বক্তা",
+      "japanese": "G キーホルダー",
+      "hiragana": "じー きーほるだー",
+      "bengali": "G চাবির রিং (কি-হোল্ডার)",
+      "startTime": "00:22"
+    },
+    {
+      "speaker": "বক্তা",
+      "japanese": "H ペン",
+      "hiragana": "えいち ぺん",
+      "bengali": "H কলম",
+      "startTime": "00:26"
+    },
+    {
+      "speaker": "বক্তা",
+      "japanese": "I お守り",
+      "hiragana": "あい おまもり",
+      "bengali": "I তাবিজ / শুভকামনার কবচ",
+      "startTime": "00:30"
+    },
+    {
+      "speaker": "বক্তা",
+      "japanese": "J 絵はがき",
+      "hiragana": "じぇー えはがき",
+      "bengali": "J ছবিসহ পোস্টকার্ড",
+      "startTime": "00:34"
+    },
+    {
+      "speaker": "বক্তা",
+      "japanese": "K 写真集",
+      "hiragana": "けー しゃしんしゅう",
+      "bengali": "K ফটোবুক / ছবির অ্যালবাম",
+      "startTime": "00:37"
+    },
+    {
+      "speaker": "বক্তা",
+      "japanese": "L 飾り",
+      "hiragana": "える かざり",
+      "bengali": "L সাজসজ্জার জিনিস / অলংকার",
+      "startTime": "00:41"
+    },
+    {
+      "speaker": "বক্তা",
+      "japanese": "M 人形",
+      "hiragana": "えむ にんぎょう",
+      "bengali": "M পুতুল",
+      "startTime": "00:45"
+    },
+    {
+      "speaker": "বক্তা",
+      "japanese": "N Tシャツ",
+      "hiragana": "えぬ てぃーしゃつ",
+      "bengali": "N টি-শার্ট",
+      "startTime": "00:49"
+    },
+    {
+      "speaker": "বক্তা",
+      "japanese": "O かばん / バッグ",
+      "hiragana": "おー かばん / ばっぐ",
+      "bengali": "O ব্যাগ",
+      "startTime": "00:52"
+    }
+  ],
+  "mcqs": [],
+  "analyzedAt": "2026-11-27T07:22:00+06:00"
+}

@@ -1,0 +1,121 @@
+{
+  "audioType": "practice",
+  "category": "vocabulary",
+  "labels": [
+    "প্র্যাকটিস",
+    "শব্দভাণ্ডার (Kotoba)",
+    "সুস্থ থাকার অভ্যাস"
+  ],
+  "titleJa": "Y_[16-10]_kotoba1.mp3",
+  "titleBn": "সুস্থ থাকার জন্য করণীয় অভ্যাসসমূহ",
+  "summaryBn": "এই অডিওতে ব্যায়াম, খাদ্যাভ্যাস ও ঘুম সম্পর্কিত ১১টি স্বাস্থ্যকর অভ্যাসের জাপানি শব্দভাণ্ডার অনুশীলন করা হয়েছে।",
+  "script": [
+    {
+      "speaker": "বর্ণনাকারী",
+      "japanese": "健康のためにしていること",
+      "hiragana": "けんこうのためにしていること",
+      "bengali": "সুস্থতার জন্য যা করা হয়",
+      "startTime": "00:00"
+    },
+    {
+      "speaker": "বর্ণনাকারী",
+      "japanese": "運動",
+      "hiragana": "うんどう",
+      "bengali": "ব্যায়াম",
+      "startTime": "00:03"
+    },
+    {
+      "speaker": "বর্ণনাকারী",
+      "japanese": "A ジムに行く",
+      "hiragana": "じむにいく",
+      "bengali": "A: জিমে যাওয়া",
+      "startTime": "00:05"
+    },
+    {
+      "speaker": "বর্ণনাকারী",
+      "japanese": "B ジョギングする・走る",
+      "hiragana": "じょぎんぐする・はしる",
+      "bengali": "B: জগিং করা / দৌড়ানো",
+      "startTime": "00:09"
+    },
+    {
+      "speaker": "বর্ণনাকারী",
+      "japanese": "C ウォーキングする・歩く",
+      "hiragana": "うぉーきんぐする・あるく",
+      "bengali": "C: ওয়াকিং করা / হাঁটা",
+      "startTime": "00:14"
+    },
+    {
+      "speaker": "বর্ণনাকারী",
+      "japanese": "D プールで泳ぐ",
+      "hiragana": "ぷーるでおよぐ",
+      "bengali": "D: পুলে সাঁতার কাটা",
+      "startTime": "00:19"
+    },
+    {
+      "speaker": "বর্ণনাকারী",
+      "japanese": "E ヨガをする",
+      "hiragana": "よがをする",
+      "bengali": "E: যোগব্যায়াম (ইয়োগা) করা",
+      "startTime": "00:23"
+    },
+    {
+      "speaker": "বর্ণনাকারী",
+      "japanese": "食生活",
+      "hiragana": "しょくせいかつ",
+      "bengali": "খাদ্যাভ্যাস",
+      "startTime": "00:27"
+    },
+    {
+      "speaker": "বর্ণনাকারী",
+      "japanese": "F 野菜を食べる",
+      "hiragana": "やさいをたべる",
+      "bengali": "F: শাকসবজি খাওয়া",
+      "startTime": "00:29"
+    },
+    {
+      "speaker": "বর্ণনাকারী",
+      "japanese": "G 食べすぎない",
+      "hiragana": "たべすぎない",
+      "bengali": "G: অতিরিক্ত না খাওয়া",
+      "startTime": "00:33"
+    },
+    {
+      "speaker": "বর্ণনাকারী",
+      "japanese": "H 飲みすぎない",
+      "hiragana": "のみすぎない",
+      "bengali": "H: অতিরিক্ত পান না করা",
+      "startTime": "00:37"
+    },
+    {
+      "speaker": "বর্ণনাকারী",
+      "japanese": "睡眠",
+      "hiragana": "すいみん",
+      "bengali": "ঘুম",
+      "startTime": "00:41"
+    },
+    {
+      "speaker": "বর্ণনাকারী",
+      "japanese": "I 早く起きる",
+      "hiragana": "はやくおきる",
+      "bengali": "I: তাড়াতাড়ি ঘুম থেকে ওঠা",
+      "startTime": "00:44"
+    },
+    {
+      "speaker": "বর্ণনাকারী",
+      "japanese": "J 早く寝る",
+      "hiragana": "はやくねる",
+      "bengali": "J: তাড়াতাড়ি ঘুমানো",
+      "startTime": "00:48"
+    },
+    {
+      "speaker": "বর্ণনাকারী",
+      "japanese": "K たくさん寝る",
+      "hiragana": "たくさんねる",
+      "bengali": "K: প্রচুর (পর্যাপ্ত) ঘুমানো",
+      "startTime": "00:52"
+    }
+  ],
+  "mcqs": [],
+  "analyzedAt": "2026-11-27T07:25:00+06:00"
+}

@@ -1,0 +1,93 @@
+{
+  "audioType": "practice",
+  "category": "vocabulary",
+  "labels": [
+    "প্র্যাকটিস",
+    "শব্দভাণ্ডার (Kotoba)",
+    "শারীরিক উপসর্গ"
+  ],
+  "titleJa": "Y_[15-01]_kotoba1.mp3",
+  "titleBn": "অসুস্থতার লক্ষণ ও শারীরিক উপসর্গ (তালিকা)",
+  "summaryBn": "এই অডিওতে গলা ব্যথা, পেট ব্যথা, জ্বর, কাশি, বমি ভাবসহ ১০টি সাধারণ শারীরিক উপসর্গের জাপানি শব্দভাণ্ডার অনুশীলন করা হয়েছে।",
+  "script": [
+    {
+      "speaker": "বর্ণনাকারী",
+      "japanese": "症状",
+      "hiragana": "しょうじょう",
+      "bengali": "উপসর্গ / লক্ষণ",
+      "startTime": "00:00"
+    },
+    {
+      "speaker": "বর্ণনাকারী",
+      "japanese": "A 喉が痛い",
+      "hiragana": "のどがいたい",
+      "bengali": "A: গলা ব্যথা",
+      "startTime": "00:02"
+    },
+    {
+      "speaker": "বর্ণনাকারী",
+      "japanese": "B お腹が痛い",
+      "hiragana": "おなかがいたい",
+      "bengali": "B: পেট ব্যথা",
+      "startTime": "00:06"
+    },
+    {
+      "speaker": "বর্ণনাকারী",
+      "japanese": "C 熱がある",
+      "hiragana": "ねつがある",
+      "bengali": "C: জ্বর আছে",
+      "startTime": "00:10"
+    },
+    {
+      "speaker": "বর্ণনাকারী",
+      "japanese": "D 咳が出る",
+      "hiragana": "せきがでる",
+      "bengali": "D: কাশি হচ্ছে",
+      "startTime": "00:13"
+    },
+    {
+      "speaker": "বর্ণনাকারী",
+      "japanese": "E 鼻水が出る",
+      "hiragana": "はなみずがでる",
+      "bengali": "E: নাক দিয়ে পানি পড়ছে",
+      "startTime": "00:17"
+    },
+    {
+      "speaker": "বর্ণনাকারী",
+      "japanese": "F 吐き気がする",
+      "hiragana": "はきけがする",
+      "bengali": "F: বমি বমি ভাব হচ্ছে",
+      "startTime": "00:21"
+    },
+    {
+      "speaker": "বর্ণনাকারী",
+      "japanese": "G 食欲がない",
+      "hiragana": "しょくよくがない",
+      "bengali": "G: ক্ষুধা নেই / খাবারে অরুচি",
+      "startTime": "00:25"
+    },
+    {
+      "speaker": "বর্ণনাকারী",
+      "japanese": "H 目がかゆい",
+      "hiragana": "めがかゆい",
+      "bengali": "H: চোখ চুলকাচ্ছে",
+      "startTime": "00:29"
+    },
+    {
+      "speaker": "বর্ণনাকারী",
+      "japanese": "I 足をくじいた",
+      "hiragana": "あしをくじいた",
+      "bengali": "I: পা মচকে গেছে",
+      "startTime": "00:33"
+    },
+    {
+      "speaker": "বর্ণনাকারী",
+      "japanese": "J 頭をぶつけた",
+      "hiragana": "あたまをぶつけた",
+      "bengali": "J: মাথায় আঘাত লেগেছে / মাথা ঠুকে গেছে",
+      "startTime": "00:37"
+    }
+  ],
+  "mcqs": [],
+  "analyzedAt": "2026-11-27T07:22:00+06:00"
+}
