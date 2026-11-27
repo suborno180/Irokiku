@@ -185,6 +185,20 @@ export default function IroKikuApp({
   const [trackProgress, setTrackProgress] = useState<TrackProgressMap>({});
   const lastSavedSecRef = useRef<number>(0);
 
+  const [localAudioUrls, setLocalAudioUrls] = useState<Record<string, string>>({});
+  const [audioLoaderOpen, setAudioLoaderOpen] = useState(false);
+  const [audioLoadError, setAudioLoadError] = useState<string | null>(null);
+  const folderInputRef = useRef<HTMLInputElement | null>(null);
+  const localAudioUrlsRef = useRef<Record<string, string>>({});
+  localAudioUrlsRef.current = localAudioUrls;
+
+  useEffect(() => {
+    return () => {
+      const urls = new Set(Object.values(localAudioUrlsRef.current));
+      for (const u of urls) URL.revokeObjectURL(u);
+    };
+  }, []);
+
   useEffect(() => {
     setMounted(true);
     try {
@@ -416,15 +430,89 @@ export default function IroKikuApp({
     [filteredChapters]
   );
 
+  const getLocalBlobUrl = useCallback(
+    (track: AudioTrack | null): string | undefined => {
+      if (!track) return undefined;
+      return (
+        localAudioUrls[track.relativePath.toLowerCase()] ||
+        localAudioUrls[track.filename.toLowerCase()]
+      );
+    },
+    [localAudioUrls]
+  );
+
+  const matchedLocalCount = useMemo(() => {
+    if (!library) return 0;
+    let count = 0;
+    for (const ch of library.chapters) {
+      for (const t of ch.tracks) {
+        if (
+          localAudioUrls[t.relativePath.toLowerCase()] ||
+          localAudioUrls[t.filename.toLowerCase()]
+        ) {
+          count++;
+        }
+      }
+    }
+    return count;
+  }, [library, localAudioUrls]);
+
+  const handleLocalFolderFiles = useCallback((fileList: FileList | null) => {
+    if (!fileList || fileList.length === 0) return;
+    const files = Array.from(fileList);
+    setLocalAudioUrls((prev) => {
+      const next = { ...prev };
+      for (const file of files) {
+        if (!/\.(mp3|wav|m4a|ogg|aac|flac)$/i.test(file.name)) continue;
+        const blobUrl = URL.createObjectURL(file);
+        const fileKey = file.name.toLowerCase();
+        if (next[fileKey] && next[fileKey] !== blobUrl) {
+          URL.revokeObjectURL(next[fileKey]);
+        }
+        next[fileKey] = blobUrl;
+
+        const rel = (file as File & { webkitRelativePath?: string }).webkitRelativePath;
+        if (rel) {
+          const normalized = rel.replace(/\\/g, "/");
+          const parts = normalized.split("/").filter(Boolean);
+          if (parts.length >= 2) {
+            const relBookPath = `${parts[parts.length - 2]}/${parts[parts.length - 1]}`.toLowerCase();
+            next[relBookPath] = blobUrl;
+          }
+        }
+      }
+      return next;
+    });
+    setAudioLoadError(null);
+  }, []);
+
   useEffect(() => {
     const audio = audioRef.current;
     if (!audio || !selectedTrack) return;
     segmentEndRef.current = null;
     lastSavedSecRef.current = 0;
-    audio.src = `/api/audio/${selectedTrack.relativePath
-      .split("/")
-      .map(encodeURIComponent)
-      .join("/")}`;
+
+    const localUrl = getLocalBlobUrl(selectedTrack);
+    const serverUrl =
+      selectedTrack.hasServerAudio !== false
+        ? `/api/audio/${selectedTrack.relativePath
+            .split("/")
+            .map(encodeURIComponent)
+            .join("/")}`
+        : "";
+    const resolvedSrc = localUrl || serverUrl;
+
+    if (!resolvedSrc) {
+      audio.removeAttribute("src");
+      audio.load();
+      setIsPlaying(false);
+      setAudioLoadError(
+        "সার্ভারে অডিও ফাইল নেই। প্লে করতে আপনার লোকাল audio/ ফোল্ডার লোড করুন।"
+      );
+    } else {
+      setAudioLoadError(null);
+      audio.src = resolvedSrc;
+    }
     audio.playbackRate = playbackRate;
     const saved = trackProgress[selectedTrack.id];
     const trackDur = selectedTrack.durationSec || 0;
@@ -452,11 +540,11 @@ export default function IroKikuApp({
       setActiveTab("script");
     }
 
-    if (isPlaying) {
+    if (isPlaying && resolvedSrc) {
       audio.play().catch(() => setIsPlaying(false));
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [selectedTrack?.id]);
+  }, [selectedTrack?.id, localAudioUrls]);
 
   // Sync book, chapter, category/type filters, track, tab, and mobile view to URL query string in real time
   useEffect(() => {
@@ -514,6 +602,10 @@ export default function IroKikuApp({
   const togglePlay = () => {
     const audio = audioRef.current;
     if (!audio) return;
+    if (!audio.getAttribute("src")) {
+      setAudioLoaderOpen(true);
+      return;
+    }
     if (isPlaying) {
       audio.pause();
       setIsPlaying(false);
@@ -692,7 +784,7 @@ export default function IroKikuApp({
 
   const keyHandlerRef = useRef<(e: KeyboardEvent) => void>(() => {});
   keyHandlerRef.current = (e: KeyboardEvent) => {
-    if (settingsOpen) return;
+    if (settingsOpen || audioLoaderOpen) return;
     if (e.ctrlKey || e.metaKey || e.altKey) return;
 
     const target = e.target as HTMLElement | null;
@@ -850,6 +942,14 @@ export default function IroKikuApp({
             setIsPlaying(false);
           }
         }}
+        onError={() => {
+          setIsPlaying(false);
+          if (selectedTrack && !getLocalBlobUrl(selectedTrack)) {
+            setAudioLoadError(
+              "অডিও ফাইল পাওয়া যায়নি। প্লে করতে আপনার লোকাল audio/ ফোল্ডার লোড করুন।"
+            );
+          }
+        }}
       />
 
       {/* Full-width Top Navigation Bar */}
@@ -894,6 +994,25 @@ export default function IroKikuApp({
         )}
 
         <div className="flex items-center gap-2">
+          <button
+            onClick={() => setAudioLoaderOpen(true)}
+            title="লোকাল অডিও ফোল্ডার লোড করুন"
+            className={`inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-semibold border transition cursor-pointer ${
+              matchedLocalCount > 0
+                ? "bg-emerald-50 dark:bg-emerald-950 text-emerald-800 dark:text-emerald-200 border-emerald-300 dark:border-emerald-700 hover:bg-emerald-100 dark:hover:bg-emerald-900"
+                : library && !library.serverAudioAvailable
+                ? "bg-amber-500 hover:bg-amber-600 text-white border-amber-600 shadow-xs"
+                : "bg-indigo-50 dark:bg-indigo-950 text-indigo-800 dark:text-indigo-200 border-indigo-300 dark:border-indigo-700 hover:bg-indigo-100 dark:hover:bg-indigo-900"
+            }`}
+          >
+            <FolderOpen className="w-3.5 h-3.5" />
+            <span>
+              {matchedLocalCount > 0 && library
+                ? `${matchedLocalCount}/${library.stats.totalTracks} লোড হয়েছে`
+                : "অডিও ফোল্ডার লোড করুন"}
+            </span>
+          </button>
+
           {mounted && (
             <button
               onClick={() => setTheme(resolvedTheme === "dark" ? "light" : "dark")}
@@ -1497,6 +1616,20 @@ export default function IroKikuApp({
                   </div>
                 </div>
 
+                {/* Audio Load Error / Prompt Banner */}
+                {audioLoadError && (
+                  <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 px-4 py-3 rounded-xl bg-amber-50 dark:bg-amber-950/80 border border-amber-300 dark:border-amber-700 text-amber-950 dark:text-amber-100 text-xs font-medium">
+                    <span>{audioLoadError}</span>
+                    <button
+                      onClick={() => setAudioLoaderOpen(true)}
+                      className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-amber-600 hover:bg-amber-700 text-white font-semibold shrink-0 cursor-pointer transition"
+                    >
+                      <FolderOpen className="w-3.5 h-3.5" />
+                      অডিও ফোল্ডার লোড করুন
+                    </button>
+                  </div>
+                )}
+
                 {/* Desktop Audio Player Bar with Animated Equalizer */}
                 <div className="hidden lg:block bg-slate-100 dark:bg-slate-800 border border-slate-300 dark:border-slate-600 rounded-xl p-3.5">
                   <div className="flex items-center gap-3">
@@ -2029,6 +2162,83 @@ export default function IroKikuApp({
           </button>
         </nav>
       </div>
+
+      {/* Hidden directory input for client-side local audio folder loading */}
+      <input
+        ref={folderInputRef}
+        type="file"
+        multiple
+        accept=".mp3,audio/mpeg"
+        {...({ webkitdirectory: "", directory: "" } as React.InputHTMLAttributes<HTMLInputElement>)}
+        onChange={(e) => {
+          handleLocalFolderFiles(e.target.files);
+          e.target.value = "";
+        }}
+        className="hidden"
+      />
+
+      {/* Audio Folder Loader Modal with Visual Structure Guide */}
+      {audioLoaderOpen && (
+        <div className="fixed inset-0 z-50 bg-slate-950/60 backdrop-blur-xs flex items-center justify-center p-4">
+          <div className="bg-white dark:bg-slate-900 border-2 border-slate-300 dark:border-slate-700 rounded-2xl max-w-lg w-full p-6 shadow-2xl space-y-4">
+            <div className="flex items-center justify-between">
+              <div className="flex items-center gap-2">
+                <FolderOpen className="w-5 h-5 text-indigo-600 dark:text-indigo-400" />
+                <h2 className="text-base font-bold text-slate-950 dark:text-white">
+                  লোকাল অডিও ফোল্ডার লোড করুন
+                </h2>
+              </div>
+              <button
+                onClick={() => setAudioLoaderOpen(false)}
+                className="p-1 rounded-lg text-slate-500 hover:text-slate-900 dark:text-slate-400 dark:hover:text-white cursor-pointer"
+              >
+                <X className="w-4 h-4" />
+              </button>
+            </div>
+
+            <p className="text-xs sm:text-sm text-slate-700 dark:text-slate-200 leading-relaxed font-medium">
+              সার্ভারে আপলোড না করেই সরাসরি আপনার কম্পিউটারের <code className="px-1.5 py-0.5 rounded bg-slate-100 dark:bg-slate-800 font-mono text-indigo-700 dark:text-indigo-300">audio/</code> ফোল্ডার থেকে সব MP3 প্লে করুন। নিচের মতো ফোল্ডার কাঠামো সিলেক্ট করুন:
+            </p>
+
+            <div className="rounded-xl bg-slate-100 dark:bg-slate-950 border border-slate-300 dark:border-slate-700 p-4 font-mono text-xs text-slate-900 dark:text-slate-100 leading-relaxed overflow-x-auto">
+              <pre className="m-0">{`audio/
+├── Y/
+│   ├── Y_[01-01]_kotoba1.mp3
+│   └── ... (Book Y tracks)
+└── Z/
+    ├── Z_[01-01]_kotoba1.mp3
+    └── ... (Book Z tracks)`}</pre>
+            </div>
+
+            {matchedLocalCount > 0 && library && (
+              <div className="flex items-center gap-2 px-3.5 py-2.5 rounded-xl bg-emerald-50 dark:bg-emerald-950 border border-emerald-300 dark:border-emerald-700 text-xs font-bold text-emerald-900 dark:text-emerald-100">
+                <CheckCircle2 className="w-4 h-4 text-emerald-600 dark:text-emerald-400 shrink-0" />
+                <span>
+                  {matchedLocalCount}/{library.stats.totalTracks} টি অডিও ট্র্যাক সফলভাবে ম্যাচ হয়েছে!
+                </span>
+              </div>
+            )}
+
+            <div className="flex items-center justify-end gap-2 pt-1">
+              <button
+                type="button"
+                onClick={() => setAudioLoaderOpen(false)}
+                className="px-3.5 py-2 rounded-lg text-xs font-semibold text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 border border-slate-300 dark:border-slate-700 cursor-pointer"
+              >
+                বন্ধ করুন
+              </button>
+              <button
+                type="button"
+                onClick={() => folderInputRef.current?.click()}
+                className="inline-flex items-center gap-2 px-4 py-2 rounded-lg text-xs font-bold bg-indigo-600 hover:bg-indigo-500 text-white shadow-sm cursor-pointer transition"
+              >
+                <FolderOpen className="w-4 h-4" />
+                ফোল্ডার সিলেক্ট করুন (Select Folder)
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
 
       {/* Settings Modal */}
       {settingsOpen && (

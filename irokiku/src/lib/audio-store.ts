@@ -228,10 +228,53 @@ async function walkAudioFiles(
   }
 }
 
+async function walkDatabaseTrackFiles(
+  results: { fullPath: string; relativePath: string; sizeBytes: number; hasServerAudio: boolean }[]
+): Promise<void> {
+  const tracksDir = getDatabaseTracksDir();
+  let bookEntries;
+  try {
+    bookEntries = await fs.readdir(tracksDir, { withFileTypes: true });
+  } catch {
+    return;
+  }
+
+  for (const bookEntry of bookEntries) {
+    if (!bookEntry.isDirectory()) continue;
+    const bookDir = path.join(tracksDir, bookEntry.name);
+    let trackEntries;
+    try {
+      trackEntries = await fs.readdir(bookDir, { withFileTypes: true });
+    } catch {
+      continue;
+    }
+    for (const entry of trackEntries) {
+      if (entry.isFile() && entry.name.endsWith(".json")) {
+        const stem = entry.name.replace(/\.json$/, "");
+        const relativePath = `${bookEntry.name}/${stem}.mp3`;
+        results.push({
+          fullPath: "",
+          relativePath,
+          sizeBytes: 0,
+          hasServerAudio: false,
+        });
+      }
+    }
+  }
+}
+
 export async function scanAudioLibrary(): Promise<LibraryResponse> {
   const audioDir = getAudioDir();
-  const files: { fullPath: string; relativePath: string; sizeBytes: number }[] = [];
-  await walkAudioFiles(audioDir, audioDir, files);
+  const walkedFiles: { fullPath: string; relativePath: string; sizeBytes: number }[] = [];
+  await walkAudioFiles(audioDir, audioDir, walkedFiles);
+
+  const files: { fullPath: string; relativePath: string; sizeBytes: number; hasServerAudio: boolean }[] =
+    walkedFiles.map((f) => ({ ...f, hasServerAudio: true }));
+
+  const serverAudioAvailable = files.length > 0;
+  if (!serverAudioAvailable) {
+    await walkDatabaseTrackFiles(files);
+  }
 
   const cache = await readAnalysisCache();
   const durations = await readDurationsCache();
@@ -254,7 +297,7 @@ export async function scanAudioLibrary(): Promise<LibraryResponse> {
     const analysis = cache[id];
 
     let durationSec = durations[id];
-    if (durationSec === undefined) {
+    if (durationSec === undefined && file.hasServerAudio && file.fullPath) {
       try {
         const meta = await parseFile(file.fullPath, { duration: true, skipCovers: true });
         if (meta.format.duration) {
@@ -298,6 +341,7 @@ export async function scanAudioLibrary(): Promise<LibraryResponse> {
       sectionTag: parsed.sectionTag,
       durationSec,
       sizeBytes: file.sizeBytes,
+      hasServerAudio: file.hasServerAudio,
       analysis,
     };
 
@@ -344,6 +388,7 @@ export async function scanAudioLibrary(): Promise<LibraryResponse> {
 
   return {
     audioDir,
+    serverAudioAvailable,
     books: Array.from(bookSet).sort(),
     chapters,
     labels: Array.from(labelSet).sort(),

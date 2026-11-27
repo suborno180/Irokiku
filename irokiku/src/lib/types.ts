@@ -62,6 +62,7 @@ export interface AudioTrack {
   sectionTag?: string;
   durationSec?: number;
   sizeBytes: number;
+  hasServerAudio?: boolean;
   analysis?: AudioAnalysis;
 }
 
@@ -76,6 +77,7 @@ export interface ChapterPlaylist {
 
 export interface LibraryResponse {
   audioDir: string;
+  serverAudioAvailable?: boolean;
   books: string[];
   chapters: ChapterPlaylist[];
   labels: string[];
