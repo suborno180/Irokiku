@@ -22,49 +22,49 @@
       "japanese": "はい。昨日飲みすぎました。ちょっと二日酔いなんです。",
       "hiragana": "はい。きのうのみすぎました。ちょっとふつかよいなんです。",
       "bengali": "হ্যাঁ। গতকাল একটু বেশি পান করে ফেলেছি। একটু হ্যাংওভার (ফুৎসুকাইয়োই) হয়েছে।",
-      "startTime": "00:04"
+      "startTime": "00:07"
     },
     {
       "speaker": "সাকাই",
       "japanese": "ええー。",
       "hiragana": "ええー。",
       "bengali": "ওহ!",
-      "startTime": "00:10"
+      "startTime": "00:11"
     },
     {
       "speaker": "হোসে",
       "japanese": "さかいさんは二日酔いの時はどうしていますか？",
       "hiragana": "さかいさんはふつかよいのときはどうしていますか？",
       "bengali": "সাকাই-সান, আপনার হ্যাংওভার হলে কী করেন?",
-      "startTime": "00:12"
+      "startTime": "00:13"
     },
     {
       "speaker": "সাকাই",
       "japanese": "二日酔いの薬を飲むかなあ。結構いいよ。",
       "hiragana": "ふつかよいのくすりをのむかなあ。けっこういいよ。",
       "bengali": "হ্যাংওভারের ওষুধ খাই হয়তো। বেশ ভালো কাজ করে।",
-      "startTime": "00:16"
+      "startTime": "00:19"
     },
     {
       "speaker": "হোসে",
       "japanese": "へえー。",
       "hiragana": "へえー。",
       "bengali": "তাই নাকি।",
-      "startTime": "00:21"
+      "startTime": "00:22"
     },
     {
       "speaker": "সাকাই",
       "japanese": "でも、寝るのが一番いいけどね。",
       "hiragana": "でも、ねるのがいちばんいいけどね。",
       "bengali": "তবে ঘুমানোটাই সবচেয়ে ভালো।",
-      "startTime": "00:23"
+      "startTime": "00:25"
     },
     {
       "speaker": "হোসে",
       "japanese": "そうですね。",
       "hiragana": "そうですね。",
       "bengali": "ঠিক বলেছেন।",
-      "startTime": "00:26"
+      "startTime": "00:29"
     }
   ],
   "mcqs": [

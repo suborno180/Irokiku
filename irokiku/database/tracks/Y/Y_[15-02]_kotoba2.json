@@ -22,63 +22,63 @@
       "japanese": "２ 咳が出ます。",
       "hiragana": "に せきがでます。",
       "bengali": "২. কাশি হচ্ছে।",
-      "startTime": "00:05"
+      "startTime": "00:06"
     },
     {
       "speaker": "বর্ণনাকারী",
       "japanese": "３ 吐き気がします。",
       "hiragana": "さん はきけがします。",
       "bengali": "৩. বমি বমি ভাব হচ্ছে।",
-      "startTime": "00:10"
+      "startTime": "00:11"
     },
     {
       "speaker": "বর্ণনাকারী",
       "japanese": "４ 喉が痛いです。",
       "hiragana": "よん のどがいたいです。",
       "bengali": "৪. গলা ব্যথা করছে।",
-      "startTime": "00:15"
+      "startTime": "00:17"
     },
     {
       "speaker": "বর্ণনাকারী",
       "japanese": "５ 頭をぶつけました。",
       "hiragana": "ご あたまをぶつけました。",
       "bengali": "৫. মাথায় আঘাত লেগেছে।",
-      "startTime": "00:20"
+      "startTime": "00:22"
     },
     {
       "speaker": "বর্ণনাকারী",
       "japanese": "６ お腹が痛いです。",
       "hiragana": "ろく おなかがいたいです。",
       "bengali": "৬. পেট ব্যথা করছে।",
-      "startTime": "00:25"
+      "startTime": "00:28"
     },
     {
       "speaker": "বর্ণনাকারী",
       "japanese": "７ 足をくじきました。",
       "hiragana": "なな あしをくじきました。",
       "bengali": "৭. পা মচকে গেছে।",
-      "startTime": "00:30"
+      "startTime": "00:34"
     },
     {
       "speaker": "বর্ণনাকারী",
       "japanese": "８ 目がかゆいです。",
       "hiragana": "はち めがかゆいです。",
       "bengali": "৮. চোখ চুলকাচ্ছে।",
-      "startTime": "00:35"
+      "startTime": "00:40"
     },
     {
       "speaker": "বর্ণনাকারী",
       "japanese": "９ 鼻水が出ます。",
       "hiragana": "きゅう はなみずがでます。",
       "bengali": "৯. নাক দিয়ে পানি পড়ছে।",
-      "startTime": "00:40"
+      "startTime": "00:45"
     },
     {
       "speaker": "বর্ণনাকারী",
       "japanese": "１０ 食欲がないです。",
       "hiragana": "じゅう しょくよくがないです。",
       "bengali": "১০. ক্ষুধা নেই / খাবারে অরুচি।",
-      "startTime": "00:45"
+      "startTime": "00:51"
     }
   ],
   "mcqs": [],

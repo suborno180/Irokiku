@@ -22,21 +22,21 @@
       "japanese": "ごめんください。",
       "hiragana": "ごめんください。",
       "bengali": "কেউ আছেন?",
-      "startTime": "00:01"
+      "startTime": "00:02"
     },
     {
       "speaker": "হোস্ট",
       "japanese": "いらっしゃい。どうぞ、上がってください。",
       "hiragana": "いらっしゃい。どうぞ、あがってください。",
       "bengali": "স্বাগতম। দয়া করে ভেতরে আসুন।",
-      "startTime": "00:03"
+      "startTime": "00:04"
     },
     {
       "speaker": "অতিথি",
       "japanese": "おじゃまします。",
       "hiragana": "おじゃまします。",
       "bengali": "ভেতরে আসছি (বিরক্ত করার জন্য দুঃখিত)।",
-      "startTime": "00:07"
+      "startTime": "00:09"
     }
   ],
   "mcqs": [],

@@ -22,98 +22,98 @@
       "japanese": "A：肉、牛肉、豚肉、鶏肉、ソーセージ",
       "hiragana": "エー：にく、ぎゅうにく、ぶたにく、とりにく、ソーセージ",
       "bengali": "A: মাংস, গরুর মাংস, শুকরের মাংস, মুরগির মাংস, সসেজ",
-      "startTime": "00:02"
+      "startTime": "00:04"
     },
     {
       "speaker": "ナレーター (বর্ণনাকারী)",
       "japanese": "B：野菜",
       "hiragana": "ビー：やさい",
       "bengali": "B: শাকসবজি",
-      "startTime": "00:13"
+      "startTime": "00:19"
     },
     {
       "speaker": "ナレーター (বর্ণনাকারী)",
       "japanese": "C：シーフード、魚、えび、いか、ほたて",
       "hiragana": "シー：シーフード、さかな、えび、いか、ほたて",
       "bengali": "C: সি-ফুড, মাছ, চিংড়ি, স্কুইড, স্ক্যালপ",
-      "startTime": "00:16"
+      "startTime": "00:23"
     },
     {
       "speaker": "ナレーター (বর্ণনাকারী)",
       "japanese": "D：果物、りんご、バナナ",
       "hiragana": "ディー：くだもの、りんご、バナナ",
       "bengali": "D: ফলমূল, আপেল, কলা",
-      "startTime": "00:26"
+      "startTime": "00:37"
     },
     {
       "speaker": "ナレーター (বর্ণনাকারী)",
       "japanese": "E：焼きそば",
       "hiragana": "イー：やきそば",
       "bengali": "E: ইয়াকিসোবা (ভাজা নুডুলস)",
-      "startTime": "00:34"
+      "startTime": "00:46"
     },
     {
       "speaker": "ナレーター (বর্ণনাকারী)",
       "japanese": "F：おにぎり",
       "hiragana": "エフ：おにぎり",
       "bengali": "F: ওনিগিরি (ভাতের বল)",
-      "startTime": "00:37"
+      "startTime": "00:50"
     },
     {
       "speaker": "ナレーター (বর্ণনাকারী)",
       "japanese": "G：焼肉のたれ、ソース",
       "hiragana": "ジー：やきにくのたれ、ソース",
       "bengali": "G: ইয়াকিনিকু সস, সস",
-      "startTime": "00:40"
+      "startTime": "00:53"
     },
     {
       "speaker": "ナレーター (বর্ণনাকারী)",
       "japanese": "H：お菓子",
       "hiragana": "エイチ：おかし",
       "bengali": "H: মিষ্টি ও স্ন্যাকস",
-      "startTime": "00:46"
+      "startTime": "01:01"
     },
     {
       "speaker": "ナレーター (বর্ণনাকারী)",
       "japanese": "I：ソフトドリンク、お茶、ジュース",
       "hiragana": "アイ：ソフトドリンク、おちゃ、ジュース",
       "bengali": "I: কোমল পানীয়, চা, জুস",
-      "startTime": "00:49"
+      "startTime": "01:05"
     },
     {
       "speaker": "ナレーター (বর্ণনাকারী)",
       "japanese": "J：お酒、ビール、ワイン、日本酒、焼酎",
       "hiragana": "ジェー：おさけ、ビール、ワイン、にほんしゅ、しょうちゅう",
       "bengali": "J: মদ/অ্যালকোহল, বিয়ার, ওয়াইন, নিহনশু (জাপানি সাকে), শোচু",
-      "startTime": "00:56"
+      "startTime": "01:14"
     },
     {
       "speaker": "ナレーター (বর্ণনাকারী)",
       "japanese": "K：コップ",
       "hiragana": "ケー：コップ",
       "bengali": "K: কাপ/গ্লাস",
-      "startTime": "01:06"
+      "startTime": "01:28"
     },
     {
       "speaker": "ナレーター (বর্ণনাকারী)",
       "japanese": "L：お皿",
       "hiragana": "エル：おさら",
       "bengali": "L: প্লেট/থালা",
-      "startTime": "01:09"
+      "startTime": "01:32"
     },
     {
       "speaker": "ナレーター (বর্ণনাকারী)",
       "japanese": "M：割りばし",
       "hiragana": "エム：わりばし",
       "bengali": "M: একবার ব্যবহারযোগ্য চপস্টিক",
-      "startTime": "01:12"
+      "startTime": "01:36"
     },
     {
       "speaker": "ナレーター (বর্ণনাকারী)",
       "japanese": "N：ゴミ袋",
       "hiragana": "エヌ：ゴミぶくろ",
       "bengali": "N: ময়লা ফেলার ব্যাগ",
-      "startTime": "01:15"
+      "startTime": "01:40"
     }
   ],
   "mcqs": [],

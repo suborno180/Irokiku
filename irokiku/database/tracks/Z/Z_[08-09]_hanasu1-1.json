@@ -22,28 +22,28 @@
       "japanese": "スピーチコンテストはもう始まりましたか？",
       "hiragana": "スピーチコンテストはもうはじまりましたか？",
       "bengali": "স্পিচ কনটেস্ট কি ইতিমধ্যেই শুরু হয়ে গেছে?",
-      "startTime": "00:01"
+      "startTime": "00:02"
     },
     {
       "speaker": "スタッフ (স্টাফ)",
       "japanese": "まだ始まってません。",
       "hiragana": "まだはじまってません。",
       "bengali": "এখনো শুরু হয়নি।",
-      "startTime": "00:05"
+      "startTime": "00:06"
     },
     {
       "speaker": "女性 (নারী)",
       "japanese": "何時に始まりますか？",
       "hiragana": "なんじにはじまりますか？",
       "bengali": "কয়টায় শুরু হবে?",
-      "startTime": "00:07"
+      "startTime": "00:09"
     },
     {
       "speaker": "スタッフ (স্টাফ)",
       "japanese": "2時からです。",
       "hiragana": "にじからです。",
       "bengali": "২টা থেকে।",
-      "startTime": "00:10"
+      "startTime": "00:12"
     }
   ],
   "mcqs": [],

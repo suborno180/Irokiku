@@ -43,63 +43,63 @@
       "japanese": "何時からですか？",
       "hiragana": "なんじからですか？",
       "bengali": "কয়টা থেকে?",
-      "startTime": "00:12"
+      "startTime": "00:13"
     },
     {
       "speaker": "女の人 (মহিলা)",
       "japanese": "夜７時から８時半です。",
       "hiragana": "よるしちじからはちじはんです。",
       "bengali": "রাত ৭টা থেকে ৮:৩০টা পর্যন্ত।",
-      "startTime": "00:13"
+      "startTime": "00:14"
     },
     {
       "speaker": "男の人 (পুরুষ)",
       "japanese": "いくらですか？",
       "hiragana": "いくらですか？",
       "bengali": "কত টাকা (ফি)?",
-      "startTime": "00:17"
+      "startTime": "00:19"
     },
     {
       "speaker": "女の人 (মহিলা)",
       "japanese": "ただです。でも、教科書は自分で買います。",
       "hiragana": "ただです。でも、きょうかしょはじぶんでかいます。",
       "bengali": "বিনামূল্যে। তবে পাঠ্যবই নিজেকে কিনতে হয়।",
-      "startTime": "00:19"
+      "startTime": "00:21"
     },
     {
       "speaker": "男の人 (পুরুষ)",
       "japanese": "先生はどんな先生ですか？",
       "hiragana": "せんせいはどんなせんせいですか？",
       "bengali": "শিক্ষক কেমন?",
-      "startTime": "00:23"
+      "startTime": "00:26"
     },
     {
       "speaker": "女の人 (মহিলা)",
       "japanese": "親切です。",
       "hiragana": "しんせつです。",
       "bengali": "খুব দয়ালু।",
-      "startTime": "00:26"
+      "startTime": "00:29"
     },
     {
       "speaker": "男の人 (পুরুষ)",
       "japanese": "そうですか。",
       "hiragana": "そうですか。",
       "bengali": "তাই নাকি।",
-      "startTime": "00:28"
+      "startTime": "00:30"
     },
     {
       "speaker": "女の人 (মহিলা)",
       "japanese": "今度、教室のチラシを持ってきましょうか？",
       "hiragana": "こんど、きょうしつのチラシをもってきましょうか？",
       "bengali": "পরের বার ক্লাসের লিফলেট নিয়ে আসব কি?",
-      "startTime": "00:29"
+      "startTime": "00:32"
     },
     {
       "speaker": "男の人 (পুরুষ)",
       "japanese": "ありがとうございます。じゃあ、お願いします。",
       "hiragana": "ありがとうございます。じゃあ、おねがいします。",
       "bengali": "ধন্যবাদ। তাহলে অনুগ্রহ করে নিয়ে আসবেন।",
-      "startTime": "00:33"
+      "startTime": "00:36"
     }
   ],
   "mcqs": [],

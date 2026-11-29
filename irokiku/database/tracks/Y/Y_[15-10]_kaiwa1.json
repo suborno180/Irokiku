@@ -15,42 +15,42 @@
       "japanese": "受付で",
       "hiragana": "うけつけで",
       "bengali": "অভ্যর্থনা কেন্দ্রে",
-      "startTime": "00:00"
+      "startTime": "00:02"
     },
     {
       "speaker": "রোগী",
       "japanese": "すみません。この病院、初めてなんですが。",
       "hiragana": "すみません。このびょういん、はじめてなんですが。",
       "bengali": "মাফ করবেন, এই হাসপাতালে আমি প্রথমবার এসেছি।",
-      "startTime": "00:04"
+      "startTime": "00:05"
     },
     {
       "speaker": "অভ্যর্থনাকারী",
       "japanese": "はい。保険証はお持ちですか？",
       "hiragana": "はい。ほけんしょうはおもちですか？",
       "bengali": "জি। আপনার কাছে কি স্বাস্থ্য বীমা কার্ড (হোকেনশো) আছে?",
-      "startTime": "00:08"
+      "startTime": "00:09"
     },
     {
       "speaker": "রোগী",
       "japanese": "はい。",
       "hiragana": "はい。",
       "bengali": "জি, আছে।",
-      "startTime": "00:11"
+      "startTime": "00:13"
     },
     {
       "speaker": "অভ্যর্থনাকারী",
       "japanese": "今日はどうされましたか？",
       "hiragana": "きょうはどうされましたか？",
       "bengali": "আজ কী কারণে এসেছেন (কী হয়েছে)?",
-      "startTime": "00:13"
+      "startTime": "00:14"
     },
     {
       "speaker": "রোগী",
       "japanese": "熱があるんです。",
       "hiragana": "ねつがあるんです。",
       "bengali": "আমার জ্বর আছে।",
-      "startTime": "00:15"
+      "startTime": "00:16"
     },
     {
       "speaker": "অভ্যর্থনাকারী",

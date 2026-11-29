@@ -22,21 +22,21 @@
       "japanese": "お茶をどうぞ。",
       "hiragana": "おちゃをどうぞ。",
       "bengali": "দয়া করে চা নিন।",
-      "startTime": "00:01"
+      "startTime": "00:02"
     },
     {
       "speaker": "অতিথি",
       "japanese": "いただきます。これ、ベトナムのコーヒーです。どうぞ。",
       "hiragana": "いただきます。これ、べとなむのこーひーです。どうぞ。",
       "bengali": "গ্রহণ করছি। এটা ভিয়েতনামের কফি। দয়া করে নিন।",
-      "startTime": "00:03"
+      "startTime": "00:04"
     },
     {
       "speaker": "হোস্ট",
       "japanese": "ありがとうございます。",
       "hiragana": "ありがとうございます。",
       "bengali": "ধন্যবাদ।",
-      "startTime": "00:08"
+      "startTime": "00:10"
     }
   ],
   "mcqs": [],

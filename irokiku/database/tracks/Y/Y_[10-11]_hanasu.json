@@ -29,7 +29,7 @@
       "japanese": "お国は？",
       "hiragana": "おくには？",
       "bengali": "আপনার দেশ কোথায়?",
-      "startTime": "00:03"
+      "startTime": "00:04"
     },
     {
       "speaker": "プイ (পুই)",
@@ -43,70 +43,70 @@
       "japanese": "母語は何ですか？",
       "hiragana": "ぼごはなんですか？",
       "bengali": "আপনার মাতৃভাষা কী?",
-      "startTime": "00:06"
+      "startTime": "00:07"
     },
     {
       "speaker": "プイ (পুই)",
       "japanese": "タイ語です。",
       "hiragana": "タイごです。",
       "bengali": "থাই ভাষা।",
-      "startTime": "00:08"
+      "startTime": "00:09"
     },
     {
       "speaker": "先生 (শিক্ষক)",
       "japanese": "英語ができますか？",
       "hiragana": "えいごができますか？",
       "bengali": "ইংরেজি পারেন কি?",
-      "startTime": "00:10"
+      "startTime": "00:11"
     },
     {
       "speaker": "プイ (পুই)",
       "japanese": "少しできます。",
       "hiragana": "すこしできます。",
       "bengali": "একটু পারি।",
-      "startTime": "00:12"
+      "startTime": "00:14"
     },
     {
       "speaker": "先生 (শিক্ষক)",
       "japanese": "日本語は前にどこで勉強しましたか？",
       "hiragana": "にほんごはまえにどこでべんきょうしましたか？",
       "bengali": "আগে কোথায় জাপানি শিখেছেন?",
-      "startTime": "00:14"
+      "startTime": "00:16"
     },
     {
       "speaker": "プイ (পুই)",
       "japanese": "日本語学校で半年勉強しました。",
       "hiragana": "にほんごがっこうではんとしべんきょうしました。",
       "bengali": "জাপানি ভাষা স্কুলে ছয় মাস পড়েছি।",
-      "startTime": "00:17"
+      "startTime": "00:21"
     },
     {
       "speaker": "先生 (শিক্ষক)",
       "japanese": "どんな時、日本語を使いますか？",
       "hiragana": "どんなとき、にほんごをつかいますか？",
       "bengali": "কখন জাপানি ভাষা ব্যবহার করেন?",
-      "startTime": "00:21"
+      "startTime": "00:25"
     },
     {
       "speaker": "プイ (পুই)",
       "japanese": "仕事の時、会社の人と少し話します。あと、時々テレビを見ます。",
       "hiragana": "しごとのとき、かいしゃのひととすこしはなします。あと、ときどきテレビをみます。",
       "bengali": "কাজের সময় কোম্পানির সহকর্মীদের সাথে একটু কথা বলি। এছাড়া মাঝে মাঝে টিভি দেখি।",
-      "startTime": "00:24"
+      "startTime": "00:28"
     },
     {
       "speaker": "先生 (শিক্ষক)",
       "japanese": "ここではどんなことを勉強したいですか？",
       "hiragana": "ここではどんなことをべんきょうしたいですか？",
       "bengali": "এখানে কী শিখতে চান?",
-      "startTime": "00:31"
+      "startTime": "00:37"
     },
     {
       "speaker": "プイ (পুই)",
       "japanese": "会話を勉強したいです。",
       "hiragana": "かいわをべんきょうしたいです。",
       "bengali": "কথোপকথন শিখতে চাই।",
-      "startTime": "00:34"
+      "startTime": "00:41"
     }
   ],
   "mcqs": [],

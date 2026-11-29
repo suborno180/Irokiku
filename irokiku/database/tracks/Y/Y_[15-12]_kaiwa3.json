@@ -43,28 +43,28 @@
       "japanese": "はい。",
       "hiragana": "はい。",
       "bengali": "জি।",
-      "startTime": "00:15"
+      "startTime": "00:16"
     },
     {
       "speaker": "অভ্যর্থনাকারী",
       "japanese": "こちらが処方箋です。薬局に行って薬をもらってください。",
       "hiragana": "こちらがしょほうせんです。やっきょくにいってくすりをもらってください。",
       "bengali": "এটি আপনার প্রেসক্রিপশন। ফার্মেসিতে গিয়ে ওষুধ নিয়ে নেবেন।",
-      "startTime": "00:16"
+      "startTime": "00:17"
     },
     {
       "speaker": "কাকু",
       "japanese": "ありがとうございます。",
       "hiragana": "ありがとうございます。",
       "bengali": "ধন্যবাদ।",
-      "startTime": "00:21"
+      "startTime": "00:23"
     },
     {
       "speaker": "অভ্যর্থনাকারী",
       "japanese": "お大事に。",
       "hiragana": "おだいじに。",
       "bengali": "নিজের যত্ন নেবেন / দ্রুত সুস্থ হয়ে উঠুন।",
-      "startTime": "00:23"
+      "startTime": "00:25"
     }
   ],
   "mcqs": [],

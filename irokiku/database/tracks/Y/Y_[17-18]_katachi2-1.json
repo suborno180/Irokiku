@@ -36,42 +36,42 @@
       "japanese": "姉",
       "hiragana": "あね",
       "bengali": "বড় বোন (নিজের)",
-      "startTime": "00:09"
+      "startTime": "00:08"
     },
     {
       "speaker": "বক্তা",
       "japanese": "弟",
       "hiragana": "おとうと",
       "bengali": "ছোট ভাই (নিজের)",
-      "startTime": "00:12"
+      "startTime": "00:10"
     },
     {
       "speaker": "বক্তা",
       "japanese": "妹",
       "hiragana": "いもうと",
       "bengali": "ছোট বোন (নিজের)",
-      "startTime": "00:15"
+      "startTime": "00:13"
     },
     {
       "speaker": "বক্তা",
       "japanese": "子ども",
       "hiragana": "こども",
       "bengali": "সন্তান (নিজের)",
-      "startTime": "00:18"
+      "startTime": "00:16"
     },
     {
       "speaker": "বক্তা",
       "japanese": "息子",
       "hiragana": "むすこ",
       "bengali": "ছেলে (নিজের)",
-      "startTime": "00:21"
+      "startTime": "00:18"
     },
     {
       "speaker": "বক্তা",
       "japanese": "娘",
       "hiragana": "むすめ",
       "bengali": "মেয়ে (নিজের)",
-      "startTime": "00:24"
+      "startTime": "00:21"
     }
   ],
   "mcqs": [],

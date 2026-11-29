@@ -22,7 +22,7 @@
       "japanese": "A 外国語による相談",
       "hiragana": "A がいこくごによる そうだん",
       "bengali": "A: বিদেশি ভাষায় পরামর্শ",
-      "startTime": "00:03"
+      "startTime": "00:04"
     },
     {
       "speaker": "ঘোষক",
@@ -50,7 +50,7 @@
       "japanese": "E 健康診断",
       "hiragana": "E けんこうしんだん",
       "bengali": "E: স্বাস্থ্য পরীক্ষা",
-      "startTime": "00:22"
+      "startTime": "00:23"
     },
     {
       "speaker": "ঘোষক",
@@ -64,14 +64,14 @@
       "japanese": "G 日本語教室",
       "hiragana": "G にほんごきょうしつ",
       "bengali": "G: জাপানি ভাষার ক্লাস",
-      "startTime": "00:31"
+      "startTime": "00:32"
     },
     {
       "speaker": "ঘোষক",
       "japanese": "H 交流イベント",
       "hiragana": "H こうりゅう イベント",
       "bengali": "H: সাংস্কৃতিক বিনিময় অনুষ্ঠান",
-      "startTime": "00:35"
+      "startTime": "00:36"
     }
   ],
   "mcqs": [],

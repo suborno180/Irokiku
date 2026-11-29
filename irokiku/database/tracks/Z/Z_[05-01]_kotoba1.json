@@ -22,58 +22,59 @@
       "japanese": "A 自然が豊か",
       "hiragana": "エー しぜんがゆたか",
       "bengali": "A. প্রকৃতি সমৃদ্ধ",
-      "startTime": "00:02"
+      "startTime": "00:03"
     },
     {
       "speaker": "ナレーター (বর্ণনাকারী)",
       "japanese": "B 海がきれい",
       "hiragana": "ビー うみがきれい",
       "bengali": "B. সমুদ্র সুন্দর",
-      "startTime": "00:06"
+      "startTime": "00:08"
     },
     {
       "speaker": "ナレーター (বর্ণনাকারী)",
       "japanese": "C 食べ物がおいしい",
       "hiragana": "シー たべものがおいしい",
       "bengali": "C. খাবার সুস্বাদু",
-      "startTime": "00:10"
+      "startTime": "00:12"
     },
     {
       "speaker": "ナレーター (বর্ণনাকারী)",
       "japanese": "D 暖かい",
       "hiragana": "ディー あたたかい",
       "bengali": "D. উষ্ণ / আরামদায়ক গরম",
-      "startTime": "00:15"
+      "startTime": "00:17"
     },
     {
       "speaker": "ナレーター (বর্ণনাকারী)",
       "japanese": "E 古い町",
       "hiragana": "イー ふるいまち",
       "bengali": "E. পুরনো শহর",
-      "startTime": "00:18"
+      "startTime": "00:21"
     },
     {
       "speaker": "ナレーター (বর্ণনাকারী)",
       "japanese": "F 人が多い・混んでいる",
       "hiragana": "エフ ひとがおおい・こんでいる",
       "bengali": "F. মানুষ বেশি / ভিড়",
-      "startTime": "00:22"
+      "startTime": "00:25"
     },
     {
       "speaker": "ナレーター (বর্ণনাকারী)",
       "japanese": "G 遊ぶ所が多い",
       "hiragana": "ジー あそぶところがおおい",
       "bengali": "G. ঘুরে বেড়ানোর/আনন্দের জায়গা বেশি",
-      "startTime": "00:27"
+      "startTime": "00:32"
     },
     {
       "speaker": "ナレーター (বর্ণনাকারী)",
       "japanese": "H 海外からの観光客に人気がある",
       "hiragana": "エイチ かいがいからのかんこうきゃくににんきがある",
       "bengali": "H. বিদেশি পর্যটকদের কাছে জনপ্রিয়",
-      "startTime": "00:31"
+      "startTime": "00:37"
     }
   ],
   "mcqs": [],
-  "analyzedAt": "2026-11-27T07:26:00+06:00"
+  "analyzedAt": "2026-11-27T07:26:00+06:00",
+  "completed": true
 }

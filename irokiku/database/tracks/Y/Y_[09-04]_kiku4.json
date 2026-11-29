@@ -15,14 +15,14 @@
       "japanese": "どこで日本語を勉強しましたか？",
       "hiragana": "どこで にほんごを べんきょう しましたか？",
       "bengali": "কোথায় জাপানি ভাষা শিখেছেন?",
-      "startTime": "00:02"
+      "startTime": "00:03"
     },
     {
       "speaker": "বক্তা ২ (পুরুষ)",
       "japanese": "自分で勉強しました。",
       "hiragana": "じぶんで べんきょう しました。",
       "bengali": "নিজে নিজে পড়েছি।",
-      "startTime": "00:05"
+      "startTime": "00:06"
     },
     {
       "speaker": "বক্তা ১ (নারী)",
@@ -43,14 +43,14 @@
       "japanese": "すごいですね！",
       "hiragana": "すごいですね！",
       "bengali": "দারুণ ব্যাপার তো!",
-      "startTime": "00:14"
+      "startTime": "00:13"
     },
     {
       "speaker": "বক্তা ২ (পুরুষ)",
       "japanese": "いえ、そんなことないです。",
       "hiragana": "いえ、そんなこと ないです。",
       "bengali": "না, তেমন কিছু না।",
-      "startTime": "00:16"
+      "startTime": "00:15"
     }
   ],
   "mcqs": [

@@ -22,35 +22,35 @@
       "japanese": "はい、少し。",
       "hiragana": "はい、すこし。",
       "bengali": "হ্যাঁ, একটু।",
-      "startTime": "00:02"
+      "startTime": "00:04"
     },
     {
       "speaker": "বক্তা ১ (নারী)",
       "japanese": "どこで勉強しましたか？",
       "hiragana": "どこで べんきょう しましたか？",
       "bengali": "কোথায় শিখেছেন?",
-      "startTime": "00:05"
+      "startTime": "00:06"
     },
     {
       "speaker": "বক্তা ২ (পুরুষ)",
       "japanese": "日本語学校で勉強しました。",
       "hiragana": "にほんごがっこうで べんきょう しました。",
       "bengali": "জাপানি ভাষার স্কুলে পড়েছি।",
-      "startTime": "00:07"
+      "startTime": "00:09"
     },
     {
       "speaker": "বক্তা ১ (নারী)",
       "japanese": "どれぐらい勉強しましたか？",
       "hiragana": "どれぐらい べんきょう しましたか？",
       "bengali": "কতদিন ধরে পড়েছেন?",
-      "startTime": "00:11"
+      "startTime": "00:13"
     },
     {
       "speaker": "বক্তা ২ (পুরুষ)",
       "japanese": "１年ぐらいです。",
       "hiragana": "いちねん ぐらいです。",
       "bengali": "প্রায় ১ বছর।",
-      "startTime": "00:14"
+      "startTime": "00:16"
     }
   ],
   "mcqs": [],

@@ -22,91 +22,91 @@
       "japanese": "A: 簡単",
       "hiragana": "かんたん",
       "bengali": "A: সহজ",
-      "startTime": "00:02"
+      "startTime": "00:04"
     },
     {
       "speaker": "বক্তা (নারী)",
       "japanese": "B: 面白い",
       "hiragana": "おもしろい",
       "bengali": "B: মজার / আকর্ষণীয়",
-      "startTime": "00:06"
+      "startTime": "00:08"
     },
     {
       "speaker": "বক্তা (নারী)",
       "japanese": "C: まあまあ",
       "hiragana": "まあまあ",
       "bengali": "C: মোটামুটি",
-      "startTime": "00:10"
+      "startTime": "00:12"
     },
     {
       "speaker": "বক্তা (নারী)",
       "japanese": "D: 難しい",
       "hiragana": "むずかしい",
       "bengali": "D: কঠিন",
-      "startTime": "00:14"
+      "startTime": "00:17"
     },
     {
       "speaker": "বক্তা (নারী)",
       "japanese": "E: 大変",
       "hiragana": "たいへん",
       "bengali": "E: কষ্টসাধ্য / পরিশ্রমের",
-      "startTime": "00:18"
+      "startTime": "00:21"
     },
     {
       "speaker": "বক্তা (নারী)",
       "japanese": "F: 似ている",
       "hiragana": "にている",
       "bengali": "F: মিল আছে / সদৃশ",
-      "startTime": "00:22"
+      "startTime": "00:25"
     },
     {
       "speaker": "বক্তা (নারী)",
       "japanese": "G: 違う",
       "hiragana": "ちがう",
       "bengali": "G: ভিন্ন / আলাদা",
-      "startTime": "00:26"
+      "startTime": "00:29"
     },
     {
       "speaker": "বক্তা (নারী)",
       "japanese": "H: 得意",
       "hiragana": "とくい",
       "bengali": "H: পারদর্শী / দক্ষ",
-      "startTime": "00:30"
+      "startTime": "00:33"
     },
     {
       "speaker": "বক্তা (নারী)",
       "japanese": "I: 苦手",
       "hiragana": "にがて",
       "bengali": "I: দুর্বল / অপছন্দ",
-      "startTime": "00:34"
+      "startTime": "00:37"
     },
     {
       "speaker": "বক্তা (নারী)",
       "japanese": "J: 文法",
       "hiragana": "ぶんぽう",
       "bengali": "J: ব্যাকরণ",
-      "startTime": "00:38"
+      "startTime": "00:41"
     },
     {
       "speaker": "বক্তা (নারী)",
       "japanese": "K: 発音",
       "hiragana": "はつおん",
       "bengali": "K: উচ্চারণ",
-      "startTime": "00:42"
+      "startTime": "00:45"
     },
     {
       "speaker": "বক্তা (নারী)",
       "japanese": "L: 文字（ひらがな、カタカナ、漢字）",
       "hiragana": "もじ（ひらがな、かたかな、かんじ）",
       "bengali": "L: অক্ষর (হিরাগানা, কাতাকানা, কাঞ্জি)",
-      "startTime": "00:46"
+      "startTime": "00:49"
     },
     {
       "speaker": "বক্তা (নারী)",
       "japanese": "M: 会話",
       "hiragana": "かいわ",
       "bengali": "M: কথোপকথন",
-      "startTime": "00:57"
+      "startTime": "01:01"
     }
   ],
   "mcqs": [],

@@ -1,20 +1,78 @@
 {
   "audioType": "practice",
   "category": "vocabulary",
-  "labels": ["প্র্যাকটিস", "শব্দভাণ্ডার (Kotoba)", "স্বাদ প্রকাশ"],
+  "labels": [
+    "প্র্যাকটিস",
+    "শব্দভাণ্ডার (Kotoba)",
+    "স্বাদ প্রকাশ"
+  ],
   "titleJa": "Y_[12-02]_kotoba2.mp3",
   "titleBn": "বাক্যে খাবারের স্বাদ প্রকাশ করার অনুশীলন",
   "summaryBn": "এই অডিওতে খাবারের স্বাদ সম্পর্কে '~ですね' ব্যবহার করে মতামত জানানোর নয়টি বাক্য অনুশীলন করা হয়েছে।",
   "script": [
-    {"speaker": "বর্ণনাকারী", "japanese": "1 おいしいですね。", "hiragana": "1 おいしいですね。", "bengali": "১. সুস্বাদু, তাই না।", "startTime": "00:00"},
-    {"speaker": "বর্ণনাকারী", "japanese": "2 味が薄いですね。", "hiragana": "2 あじがうすいですね。", "bengali": "২. স্বাদ হালকা, তাই না।", "startTime": "00:04"},
-    {"speaker": "বর্ণনাকারী", "japanese": "3 しょっぱいですね。", "hiragana": "3 しょっぱいですね。", "bengali": "৩. নোনতা, তাই না।", "startTime": "00:08"},
-    {"speaker": "বর্ণনাকারী", "japanese": "4 辛いですね。", "hiragana": "4 からいですね。", "bengali": "৪. ঝাল, তাই না।", "startTime": "00:12"},
-    {"speaker": "বর্ণনাকারী", "japanese": "5 苦いですね。", "hiragana": "5 にがいですね。", "bengali": "৫. তেতো, তাই না।", "startTime": "00:16"},
-    {"speaker": "বর্ণনাকারী", "japanese": "6 甘いですね。", "hiragana": "6 あまいですね。", "bengali": "৬. মিষ্টি, তাই না।", "startTime": "00:20"},
-    {"speaker": "বর্ণনাকারী", "japanese": "7 酸っぱいですね。", "hiragana": "7 すっぱいですね。", "bengali": "৭. টক, তাই না।", "startTime": "00:24"},
-    {"speaker": "বর্ণনাকারী", "japanese": "8 味が濃いですね。", "hiragana": "8 あじがこいですね。", "bengali": "৮. স্বাদ কড়া, তাই না।", "startTime": "00:28"},
-    {"speaker": "বর্ণনাকারী", "japanese": "9 まずいですね。", "hiragana": "9 まずいですね。", "bengali": "৯. বিস্বাদ, তাই না।", "startTime": "00:32"}
+    {
+      "speaker": "বর্ণনাকারী",
+      "japanese": "1 おいしいですね。",
+      "hiragana": "1 おいしいですね。",
+      "bengali": "১. সুস্বাদু, তাই না।",
+      "startTime": "00:00"
+    },
+    {
+      "speaker": "বর্ণনাকারী",
+      "japanese": "2 味が薄いですね。",
+      "hiragana": "2 あじがうすいですね。",
+      "bengali": "২. স্বাদ হালকা, তাই না।",
+      "startTime": "00:06"
+    },
+    {
+      "speaker": "বর্ণনাকারী",
+      "japanese": "3 しょっぱいですね。",
+      "hiragana": "3 しょっぱいですね。",
+      "bengali": "৩. নোনতা, তাই না।",
+      "startTime": "00:11"
+    },
+    {
+      "speaker": "বর্ণনাকারী",
+      "japanese": "4 辛いですね。",
+      "hiragana": "4 からいですね。",
+      "bengali": "৪. ঝাল, তাই না।",
+      "startTime": "00:17"
+    },
+    {
+      "speaker": "বর্ণনাকারী",
+      "japanese": "5 苦いですね。",
+      "hiragana": "5 にがいですね。",
+      "bengali": "৫. তেতো, তাই না।",
+      "startTime": "00:22"
+    },
+    {
+      "speaker": "বর্ণনাকারী",
+      "japanese": "6 甘いですね。",
+      "hiragana": "6 あまいですね。",
+      "bengali": "৬. মিষ্টি, তাই না।",
+      "startTime": "00:27"
+    },
+    {
+      "speaker": "বর্ণনাকারী",
+      "japanese": "7 酸っぱいですね。",
+      "hiragana": "7 すっぱいですね。",
+      "bengali": "৭. টক, তাই না।",
+      "startTime": "00:32"
+    },
+    {
+      "speaker": "বর্ণনাকারী",
+      "japanese": "8 味が濃いですね。",
+      "hiragana": "8 あじがこいですね。",
+      "bengali": "৮. স্বাদ কড়া, তাই না।",
+      "startTime": "00:38"
+    },
+    {
+      "speaker": "বর্ণনাকারী",
+      "japanese": "9 まずいですね。",
+      "hiragana": "9 まずいですね。",
+      "bengali": "৯. বিস্বাদ, তাই না।",
+      "startTime": "00:43"
+    }
   ],
   "mcqs": [],
   "analyzedAt": "2026-11-27T07:22:00+06:00"

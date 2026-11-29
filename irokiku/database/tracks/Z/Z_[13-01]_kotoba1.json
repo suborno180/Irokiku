@@ -22,77 +22,77 @@
       "japanese": "A ホール",
       "hiragana": "A ホール",
       "bengali": "A: হল",
-      "startTime": "00:03"
+      "startTime": "00:04"
     },
     {
       "speaker": "ঘোষক",
       "japanese": "B 図書館",
       "hiragana": "B としょかん",
       "bengali": "B: লাইব্রেরি (গ্রন্থাগার)",
-      "startTime": "00:06"
+      "startTime": "00:08"
     },
     {
       "speaker": "ঘোষক",
       "japanese": "C 美術館",
       "hiragana": "C びじゅつかん",
       "bengali": "C: আর্ট মিউজিয়াম (শিল্পকলা জাদুঘর)",
-      "startTime": "00:09"
+      "startTime": "00:11"
     },
     {
       "speaker": "ঘোষক",
       "japanese": "D 民俗資料館",
       "hiragana": "D みんぞくしりょうかん",
       "bengali": "D: লোকজ ঐতিহ্য ও ইতিহাস জাদুঘর",
-      "startTime": "00:13"
+      "startTime": "00:16"
     },
     {
       "speaker": "ঘোষক",
       "japanese": "E 体育館",
       "hiragana": "E たいいくかん",
       "bengali": "E: জিমনেসিয়াম (ক্রীড়াগার)",
-      "startTime": "00:17"
+      "startTime": "00:20"
     },
     {
       "speaker": "ঘোষক",
       "japanese": "F スポーツジム",
       "hiragana": "F スポーツジム",
       "bengali": "F: স্পোর্টস জিম",
-      "startTime": "00:21"
+      "startTime": "00:24"
     },
     {
       "speaker": "ঘোষক",
       "japanese": "G プール",
       "hiragana": "G プール",
       "bengali": "G: সুইমিং পুল",
-      "startTime": "00:25"
+      "startTime": "00:28"
     },
     {
       "speaker": "ঘোষক",
       "japanese": "H お風呂・入浴施設",
       "hiragana": "H おふろ・にゅうよくしせつ",
       "bengali": "H: গোসলের স্থান / স্নানাগার",
-      "startTime": "00:28"
+      "startTime": "00:32"
     },
     {
       "speaker": "ঘোষক",
       "japanese": "I インフォメーションコーナー",
       "hiragana": "I インフォメーションコーナー",
       "bengali": "I: তথ্য কর্নার (ইনফরমেশন কর্নার)",
-      "startTime": "00:34"
+      "startTime": "00:39"
     },
     {
       "speaker": "ঘোষক",
       "japanese": "J プラネタリウム",
       "hiragana": "J プラネタリウム",
       "bengali": "J: প্ল্যানেটেরিয়াম (নভোথিয়েটার)",
-      "startTime": "00:38"
+      "startTime": "00:43"
     },
     {
       "speaker": "ঘোষক",
       "japanese": "K 物産コーナー",
       "hiragana": "K ぶっさんコーナー",
       "bengali": "K: স্থানীয় পণ্যের কর্নার",
-      "startTime": "00:42"
+      "startTime": "00:48"
     }
   ],
   "mcqs": [],

@@ -22,35 +22,35 @@
       "japanese": "そのパンダのマグカップ、かわいいですね。",
       "hiragana": "そのぱんだのまぐかっぷ、かわいいですね。",
       "bengali": "আপনার পান্ডার মগটি তো বেশ সুন্দর।",
-      "startTime": "00:01"
+      "startTime": "00:03"
     },
     {
       "speaker": "বক্তা ২",
       "japanese": "あ、ありがとうございます。",
       "hiragana": "あ、ありがとうございます。",
       "bengali": "আহ, ধন্যবাদ।",
-      "startTime": "00:05"
+      "startTime": "00:07"
     },
     {
       "speaker": "বক্তা ১",
       "japanese": "中国から持ってきたんですか。",
       "hiragana": "ちゅうごくからもってきたんですか。",
       "bengali": "এটা কি চীন থেকে নিয়ে এসেছেন?",
-      "startTime": "00:07"
+      "startTime": "00:09"
     },
     {
       "speaker": "বক্তা ২",
       "japanese": "はい。誕生日に友達にもらったんです。",
       "hiragana": "はい。たんじょうびにともだちにもらったんです。",
       "bengali": "হ্যাঁ। জন্মদিনে বন্ধুর কাছ থেকে পেয়েছি।",
-      "startTime": "00:10"
+      "startTime": "00:12"
     },
     {
       "speaker": "বক্তা ১",
       "japanese": "そうですか。",
       "hiragana": "そうですか。",
       "bengali": "আচ্ছা, তাই নাকি।",
-      "startTime": "00:13"
+      "startTime": "00:16"
     }
   ],
   "mcqs": [

@@ -22,21 +22,21 @@
       "japanese": "はい、もう始まりました。",
       "hiragana": "はい、もうはじまりました。",
       "bengali": "হ্যাঁ, ইতিমধ্যেই শুরু হয়ে গেছে।",
-      "startTime": "00:04"
+      "startTime": "00:05"
     },
     {
       "speaker": "女性 (নারী)",
       "japanese": "まだ入れますか？",
       "hiragana": "まだはいれますか？",
       "bengali": "এখনো কি ভেতরে ঢোকা যাবে?",
-      "startTime": "00:07"
+      "startTime": "00:08"
     },
     {
       "speaker": "スタッフ (স্টাফ)",
       "japanese": "どうぞ。",
       "hiragana": "どうぞ。",
       "bengali": "আসুন (দয়া করে প্রবেশ করুন)।",
-      "startTime": "00:09"
+      "startTime": "00:11"
     }
   ],
   "mcqs": [],

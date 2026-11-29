@@ -22,84 +22,84 @@
       "japanese": "A 指定席",
       "hiragana": "エー していせき",
       "bengali": "A. রিজার্ভড সিট (শিতেইসেকি)",
-      "startTime": "00:02"
+      "startTime": "00:03"
     },
     {
       "speaker": "ナレーター (বর্ণনাকারী)",
       "japanese": "B 自由席",
       "hiragana": "ビー じゆうせき",
       "bengali": "B. আনরিজার্ভড সিট (জিইউসেকি)",
-      "startTime": "00:06"
+      "startTime": "00:08"
     },
     {
       "speaker": "ナレーター (বর্ণনাকারী)",
       "japanese": "C 〜号車",
       "hiragana": "シー ごうしゃ",
       "bengali": "C. 〜 নম্বর বগি",
-      "startTime": "00:10"
+      "startTime": "00:13"
     },
     {
       "speaker": "ナレーター (বর্ণনাকারী)",
       "japanese": "D 〜発",
       "hiragana": "ディー はつ",
       "bengali": "D. 〜 থেকে ছাড়া (সময়)",
-      "startTime": "00:14"
+      "startTime": "00:17"
     },
     {
       "speaker": "ナレーター (বর্ণনাকারী)",
       "japanese": "E 〜着",
       "hiragana": "イー ちゃく",
       "bengali": "E. 〜 এ পৌঁছানো (সময়)",
-      "startTime": "00:17"
+      "startTime": "00:20"
     },
     {
       "speaker": "ナレーター (বর্ণনাকারী)",
       "japanese": "F 〜番乗り場／〜番線",
       "hiragana": "エフ ばんのりば／ばんせん",
       "bengali": "F. 〜 নম্বর প্ল্যাটফর্ম / ট্র্যাক",
-      "startTime": "00:21"
+      "startTime": "00:24"
     },
     {
       "speaker": "ナレーター (বর্ণনাকারী)",
       "japanese": "G 〜行き",
       "hiragana": "ジー ゆき",
       "bengali": "G. 〜 গামী",
-      "startTime": "00:27"
+      "startTime": "00:28"
     },
     {
       "speaker": "ナレーター (বর্ণনাকারী)",
       "japanese": "H 〜線",
       "hiragana": "エイチ せん",
       "bengali": "H. 〜 লাইন",
-      "startTime": "00:31"
+      "startTime": "00:35"
     },
     {
       "speaker": "ナレーター (বর্ণনাকারী)",
       "japanese": "I 〜方面",
       "hiragana": "アイ ほうめん",
       "bengali": "I. 〜 অভিমুখে",
-      "startTime": "00:35"
+      "startTime": "00:38"
     },
     {
       "speaker": "ナレーター (বর্ণনাকারী)",
       "japanese": "J 発車する",
       "hiragana": "ジェイ はっしゃする",
       "bengali": "J. যাত্রা শুরু করা / ছাড়া",
-      "startTime": "00:39"
+      "startTime": "00:42"
     },
     {
       "speaker": "ナレーター (বর্ণনাকারী)",
       "japanese": "K 到着する",
       "hiragana": "ケイ とうちゃくする",
       "bengali": "K. পৌঁছানো",
-      "startTime": "00:43"
+      "startTime": "00:46"
     },
     {
       "speaker": "ナレーター (বর্ণনাকারী)",
       "japanese": "L 乗り換える",
       "hiragana": "エル のりかえる",
       "bengali": "L. ট্রেন পরিবর্তন করা",
-      "startTime": "00:48"
+      "startTime": "00:51"
     }
   ],
   "mcqs": [],

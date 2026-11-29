@@ -22,49 +22,49 @@
       "japanese": "A：えび",
       "hiragana": "エー：えび",
       "bengali": "A: চিংড়ি",
-      "startTime": "00:02"
+      "startTime": "00:03"
     },
     {
       "speaker": "ナレーター (বর্ণনাকারী)",
       "japanese": "B：かに",
       "hiragana": "ビー：かに",
       "bengali": "B: কাঁকড়া",
-      "startTime": "00:05"
+      "startTime": "00:07"
     },
     {
       "speaker": "ナレーター (বর্ণনাকারী)",
       "japanese": "C：卵",
       "hiragana": "シー：たまご",
       "bengali": "C: ডিম",
-      "startTime": "00:08"
+      "startTime": "00:11"
     },
     {
       "speaker": "ナレーター (বর্ণনাকারী)",
       "japanese": "D：ピーナッツ、落花生",
       "hiragana": "ディー：ピーナッツ、らっかせい",
       "bengali": "D: চীনাবাদাম",
-      "startTime": "00:11"
+      "startTime": "00:15"
     },
     {
       "speaker": "ナレーター (বর্ণনাকারী)",
       "japanese": "E：そば、そば粉",
       "hiragana": "イー：そば、そばこ",
       "bengali": "E: সোবা, সোবার আটা (বাকহুইট)",
-      "startTime": "00:17"
+      "startTime": "00:22"
     },
     {
       "speaker": "ナレーター (বর্ণনাকারী)",
       "japanese": "F：小麦、小麦粉",
       "hiragana": "エフ：こむぎ、こむぎこ",
       "bengali": "F: গম, ময়দা/আটা",
-      "startTime": "00:23"
+      "startTime": "00:28"
     },
     {
       "speaker": "ナレーター (বর্ণনাকারী)",
       "japanese": "G：乳製品、牛乳、バター、チーズ、ヨーグルト",
       "hiragana": "ジー：にゅうせいひん、ぎゅうにゅう、バター、チーズ、ヨーグルト",
       "bengali": "G: দুগ্ধজাত পণ্য, গরুর দুধ, মাখন, পনির, দই",
-      "startTime": "00:29"
+      "startTime": "00:35"
     }
   ],
   "mcqs": [],

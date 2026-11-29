@@ -22,35 +22,35 @@
       "japanese": "食後？",
       "hiragana": "しょくご？",
       "bengali": "শোকুগো (খাবারের পর)?",
-      "startTime": "00:08"
+      "startTime": "00:07"
     },
     {
       "speaker": "ফার্মাসিস্ট",
       "japanese": "ご飯を食べた後です。",
       "hiragana": "ごはんをたべたあとです。",
       "bengali": "ভাত (খাবার) খাওয়ার পরে।",
-      "startTime": "00:10"
+      "startTime": "00:08"
     },
     {
       "speaker": "রোগী",
       "japanese": "はい、分かりました。",
       "hiragana": "はい、わかりました。",
       "bengali": "জি, বুঝতে পেরেছি।",
-      "startTime": "00:13"
+      "startTime": "00:11"
     },
     {
       "speaker": "ফার্মাসিস্ট",
       "japanese": "飲むと眠くなります。飲んだ後、運転しないでくださいね。",
       "hiragana": "のむとねむくなります。のんだあと、うんてんしないでくださいね。",
       "bengali": "এটি খেলে ঘুম আসে। খাওয়ার পর গাড়ি চালাবেন না।",
-      "startTime": "00:15"
+      "startTime": "00:12"
     },
     {
       "speaker": "রোগী",
       "japanese": "分かりました。",
       "hiragana": "わかりました。",
       "bengali": "বুঝতে পেরেছি।",
-      "startTime": "00:21"
+      "startTime": "00:20"
     }
   ],
   "mcqs": [

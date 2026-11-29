@@ -1,14 +1,36 @@
 {
   "audioType": "practice",
   "category": "conversation",
-  "labels": ["প্র্যাকটিস", "বলা (Hanasu)", "খাবার নিয়ে কথা"],
+  "labels": [
+    "প্র্যাকটিস",
+    "বলা (Hanasu)",
+    "খাবার নিয়ে কথা"
+  ],
   "titleJa": "Y_[12-08]_hanasu1.mp3",
   "titleBn": "দেশের কারি নিয়ে সংক্ষিপ্ত কথোপকথন অনুশীলন ১",
   "summaryBn": "কারোর খাবার সম্পর্কে জিজ্ঞাসা করা এবং সেটি দেখে সুস্বাদু মনে হচ্ছে বলার অনুশীলন।",
   "script": [
-    {"speaker": "পুরুষ", "japanese": "それ、何ですか？", "hiragana": "それ、なんですか？", "bengali": "ওটা কী?", "startTime": "00:00"},
-    {"speaker": "নারী", "japanese": "これは私の国のカレーです。", "hiragana": "これはわたしのくにのかれーです。", "bengali": "এটা আমার দেশের কারি।", "startTime": "00:02"},
-    {"speaker": "পুরুষ", "japanese": "おいしそうですね。", "hiragana": "おいしそうですね。", "bengali": "দেখতে সুস্বাদু মনে হচ্ছে।", "startTime": "00:05"}
+    {
+      "speaker": "পুরুষ",
+      "japanese": "それ、何ですか？",
+      "hiragana": "それ、なんですか？",
+      "bengali": "ওটা কী?",
+      "startTime": "00:00"
+    },
+    {
+      "speaker": "নারী",
+      "japanese": "これは私の国のカレーです。",
+      "hiragana": "これはわたしのくにのかれーです。",
+      "bengali": "এটা আমার দেশের কারি।",
+      "startTime": "00:03"
+    },
+    {
+      "speaker": "পুরুষ",
+      "japanese": "おいしそうですね。",
+      "hiragana": "おいしそうですね。",
+      "bengali": "দেখতে সুস্বাদু মনে হচ্ছে।",
+      "startTime": "00:07"
+    }
   ],
   "mcqs": [],
   "analyzedAt": "2026-11-27T07:22:00+06:00"

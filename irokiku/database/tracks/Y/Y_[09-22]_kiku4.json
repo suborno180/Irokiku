@@ -22,21 +22,21 @@
       "japanese": "すみません。",
       "hiragana": "すみません。",
       "bengali": "মাফ করবেন।",
-      "startTime": "00:02"
+      "startTime": "00:03"
     },
     {
       "speaker": "男の人 (পুরুষ)",
       "japanese": "はい。",
       "hiragana": "はい。",
       "bengali": "হ্যাঁ।",
-      "startTime": "00:03"
+      "startTime": "00:04"
     },
     {
       "speaker": "女の人 (মহিলা)",
       "japanese": "それ、新しい教科書ですか？",
       "hiragana": "それ、あたらしいきょうかしょですか？",
       "bengali": "ওটা কি নতুন পাঠ্যবই?",
-      "startTime": "00:04"
+      "startTime": "00:05"
     },
     {
       "speaker": "男の人 (পুরুষ)",
@@ -50,14 +50,14 @@
       "japanese": "ちょっと見せてもらえませんか？",
       "hiragana": "ちょっとみせてもらえませんか？",
       "bengali": "আমাকে কি একটু দেখাবেন?",
-      "startTime": "00:08"
+      "startTime": "00:10"
     },
     {
       "speaker": "男の人 (পুরুষ)",
       "japanese": "どうぞ。",
       "hiragana": "どうぞ。",
       "bengali": "এই যে, দেখুন।",
-      "startTime": "00:11"
+      "startTime": "00:13"
     }
   ],
   "mcqs": [

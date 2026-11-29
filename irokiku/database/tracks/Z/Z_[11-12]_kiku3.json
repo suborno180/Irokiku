@@ -15,49 +15,49 @@
       "japanese": "あれ、あれ、ない、ない。",
       "hiragana": "あれ、あれ、ない、ない。",
       "bengali": "আরে, আরে, নেই, নেই।",
-      "startTime": "00:02"
+      "startTime": "00:00"
     },
     {
       "speaker": "পুরুষ ২",
       "japanese": "どうした？",
       "hiragana": "どうした？",
       "bengali": "কী হয়েছে?",
-      "startTime": "00:06"
+      "startTime": "00:03"
     },
     {
       "speaker": "পুরুষ ১",
       "japanese": "さっき、ここにバッグを置いたんですけど、ないんです。",
       "hiragana": "さっき、ここにバッグをおいたんですけど、ないんです。",
       "bengali": "একটু আগে এখানে ব্যাগটা রেখেছিলাম, কিন্তু এখন নেই।",
-      "startTime": "00:08"
+      "startTime": "00:04"
     },
     {
       "speaker": "পুরুষ ২",
       "japanese": "え？バッグがなくなったの？本当？",
       "hiragana": "え？バッグがなくなったの？ほんとう？",
       "bengali": "অ্যাঁ? ব্যাগ হারিয়ে গেছে? সত্যি?",
-      "startTime": "00:13"
+      "startTime": "00:09"
     },
     {
       "speaker": "পুরুষ ১",
       "japanese": "もしかしたら、取られたかもしれません。",
       "hiragana": "もしかしたら、とられたかもしれません。",
       "bengali": "হয়তো কেউ নিয়ে নিয়েছে।",
-      "startTime": "00:18"
+      "startTime": "00:13"
     },
     {
       "speaker": "পুরুষ ২",
       "japanese": "インフォメーションに行ってみる？",
       "hiragana": "インフォメーションにいってみる？",
       "bengali": "তথ্যকেন্দ্রে গিয়ে দেখবে?",
-      "startTime": "00:22"
+      "startTime": "00:17"
     },
     {
       "speaker": "পুরুষ ১",
       "japanese": "はい。",
       "hiragana": "はい。",
       "bengali": "হ্যাঁ।",
-      "startTime": "00:25"
+      "startTime": "00:23"
     }
   ],
   "mcqs": [

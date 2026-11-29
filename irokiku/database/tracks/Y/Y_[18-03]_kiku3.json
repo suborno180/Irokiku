@@ -22,35 +22,35 @@
       "japanese": "今日、私の誕生日なんだ。",
       "hiragana": "きょう、わたしのたんじょうびなんだ。",
       "bengali": "আজ আমার জন্মদিন।",
-      "startTime": "00:01"
+      "startTime": "00:03"
     },
     {
       "speaker": "সহকর্মী ১",
       "japanese": "へえ、お誕生日おめでとうございます。",
       "hiragana": "へえ、おたんじょうびおめでとうございます。",
       "bengali": "তাই নাকি, শুভ জন্মদিন!",
-      "startTime": "00:05"
+      "startTime": "00:07"
     },
     {
       "speaker": "সহকর্মী ২",
       "japanese": "はいはい、おめでとう、おめでとう。",
       "hiragana": "はいはい、おめでとう、おめでとう。",
       "bengali": "হ্যাঁ হ্যাঁ, অভিনন্দন, অভিনন্দন।",
-      "startTime": "00:09"
+      "startTime": "00:11"
     },
     {
       "speaker": "নারী সহকর্মী",
       "japanese": "お祝い、待ってますよ。",
       "hiragana": "おいわい、まってますよ。",
       "bengali": "উপহারের অপেক্ষায় রইলাম কিন্তু।",
-      "startTime": "00:12"
+      "startTime": "00:13"
     },
     {
       "speaker": "সহকর্মী ২",
       "japanese": "お祝いねえ。",
       "hiragana": "おいわいねえ。",
       "bengali": "উপহার তো...",
-      "startTime": "00:15"
+      "startTime": "00:17"
     },
     {
       "speaker": "সহকর্মী ১",
@@ -64,14 +64,14 @@
       "japanese": "へえ、それはいいね。",
       "hiragana": "へえ、それはいいね。",
       "bengali": "বাহ, এটা তো দারুণ নিয়ম!",
-      "startTime": "00:23"
+      "startTime": "00:24"
     },
     {
       "speaker": "নারী সহকর্মী",
       "japanese": "ええっ！",
       "hiragana": "ええっ！",
       "bengali": "অ্যাঁ!",
-      "startTime": "00:26"
+      "startTime": "00:27"
     }
   ],
   "mcqs": [

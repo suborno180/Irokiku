@@ -22,21 +22,21 @@
       "japanese": "電車で行けますよ。",
       "hiragana": "でんしゃでいけますよ。",
       "bengali": "ট্রেনে যাওয়া যায়।",
-      "startTime": "00:05"
+      "startTime": "00:04"
     },
     {
       "speaker": "女性 (নারী)",
       "japanese": "そうですか。",
       "hiragana": "そうですか。",
       "bengali": "তাই নাকি।",
-      "startTime": "00:08"
+      "startTime": "00:07"
     },
     {
       "speaker": "男性 (পুরুষ)",
       "japanese": "上着を持って行ったほうがいいですよ。",
       "hiragana": "うわぎをもっていったほうがいいですよ。",
       "bengali": "জ্যাকেট সাথে নিয়ে যাওয়া ভালো।",
-      "startTime": "00:10"
+      "startTime": "00:09"
     }
   ],
   "mcqs": [],

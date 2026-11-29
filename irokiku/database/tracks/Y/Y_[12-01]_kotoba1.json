@@ -1,21 +1,85 @@
 {
   "audioType": "practice",
   "category": "vocabulary",
-  "labels": ["প্র্যাকটিস", "শব্দভাণ্ডার (Kotoba)", "স্বাদ (আজি)"],
+  "labels": [
+    "প্র্যাকটিস",
+    "শব্দভাণ্ডার (Kotoba)",
+    "স্বাদ (আজি)"
+  ],
   "titleJa": "Y_[12-01]_kotoba1.mp3",
   "titleBn": "খাবারের বিভিন্ন স্বাদ সম্পর্কিত শব্দভাণ্ডার",
   "summaryBn": "এই অডিওতে মিষ্টি, ঝাল, টক, নোনতা, তেতো এবং স্বাদ কেমন তা বলার জাপানি শব্দগুলো অনুশীলন করা হয়েছে।",
   "script": [
-    {"speaker": "বর্ণনাকারী", "japanese": "味", "hiragana": "あじ", "bengali": "স্বাদ", "startTime": "00:00"},
-    {"speaker": "বর্ণনাকারী", "japanese": "A 甘い", "hiragana": "A あまい", "bengali": "A মিষ্টি", "startTime": "00:03"},
-    {"speaker": "বর্ণনাকারী", "japanese": "B 辛い", "hiragana": "B からい", "bengali": "B ঝাল", "startTime": "00:06"},
-    {"speaker": "বর্ণনাকারী", "japanese": "C 酸っぱい", "hiragana": "C すっぱい", "bengali": "C টক", "startTime": "00:09"},
-    {"speaker": "বর্ণনাকারী", "japanese": "D しょっぱい", "hiragana": "D しょっぱい", "bengali": "D নোনতা", "startTime": "00:12"},
-    {"speaker": "বর্ণনাকারী", "japanese": "E 苦い", "hiragana": "E にがい", "bengali": "E তেতো", "startTime": "00:15"},
-    {"speaker": "বর্ণনাকারী", "japanese": "F 味が濃い", "hiragana": "F あじがこい", "bengali": "F স্বাদ কড়া / গাঢ়", "startTime": "00:18"},
-    {"speaker": "বর্ণনাকারী", "japanese": "G 味が薄い", "hiragana": "G あじがうすい", "bengali": "G স্বাদ হালকা / পানসে", "startTime": "00:22"},
-    {"speaker": "বর্ণনাকারী", "japanese": "H おいしい", "hiragana": "H おいしい", "bengali": "H সুস্বাদু", "startTime": "00:26"},
-    {"speaker": "বর্ণনাকারী", "japanese": "I まずい", "hiragana": "I まずい", "bengali": "I বিস্বাদ / অখাদ্য", "startTime": "00:29"}
+    {
+      "speaker": "বর্ণনাকারী",
+      "japanese": "味",
+      "hiragana": "あじ",
+      "bengali": "স্বাদ",
+      "startTime": "00:00"
+    },
+    {
+      "speaker": "বর্ণনাকারী",
+      "japanese": "A 甘い",
+      "hiragana": "A あまい",
+      "bengali": "A মিষ্টি",
+      "startTime": "00:03"
+    },
+    {
+      "speaker": "বর্ণনাকারী",
+      "japanese": "B 辛い",
+      "hiragana": "B からい",
+      "bengali": "B ঝাল",
+      "startTime": "00:07"
+    },
+    {
+      "speaker": "বর্ণনাকারী",
+      "japanese": "C 酸っぱい",
+      "hiragana": "C すっぱい",
+      "bengali": "C টক",
+      "startTime": "00:11"
+    },
+    {
+      "speaker": "বর্ণনাকারী",
+      "japanese": "D しょっぱい",
+      "hiragana": "D しょっぱい",
+      "bengali": "D নোনতা",
+      "startTime": "00:15"
+    },
+    {
+      "speaker": "বর্ণনাকারী",
+      "japanese": "E 苦い",
+      "hiragana": "E にがい",
+      "bengali": "E তেতো",
+      "startTime": "00:19"
+    },
+    {
+      "speaker": "বর্ণনাকারী",
+      "japanese": "F 味が濃い",
+      "hiragana": "F あじがこい",
+      "bengali": "F স্বাদ কড়া / গাঢ়",
+      "startTime": "00:22"
+    },
+    {
+      "speaker": "বর্ণনাকারী",
+      "japanese": "G 味が薄い",
+      "hiragana": "G あじがうすい",
+      "bengali": "G স্বাদ হালকা / পানসে",
+      "startTime": "00:27"
+    },
+    {
+      "speaker": "বর্ণনাকারী",
+      "japanese": "H おいしい",
+      "hiragana": "H おいしい",
+      "bengali": "H সুস্বাদু",
+      "startTime": "00:31"
+    },
+    {
+      "speaker": "বর্ণনাকারী",
+      "japanese": "I まずい",
+      "hiragana": "I まずい",
+      "bengali": "I বিস্বাদ / অখাদ্য",
+      "startTime": "00:35"
+    }
   ],
   "mcqs": [],
   "analyzedAt": "2026-11-27T07:22:00+06:00"

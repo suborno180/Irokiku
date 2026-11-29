@@ -22,84 +22,84 @@
       "japanese": "A 銀行",
       "hiragana": "A ぎんこう",
       "bengali": "A: ব্যাংক",
-      "startTime": "00:03"
+      "startTime": "00:04"
     },
     {
       "speaker": "ঘোষক",
       "japanese": "B 郵便局",
       "hiragana": "B ゆうびんきょく",
       "bengali": "B: ডাকঘর (পোস্ট অফিস)",
-      "startTime": "00:07"
+      "startTime": "00:08"
     },
     {
       "speaker": "ঘোষক",
       "japanese": "C 不動産屋",
       "hiragana": "C ふどうさんや",
       "bengali": "C: রিয়েল এস্টেট এজেন্সি",
-      "startTime": "00:11"
+      "startTime": "00:12"
     },
     {
       "speaker": "ঘোষক",
       "japanese": "D 理髪店・床屋",
       "hiragana": "D りはつてん・とこや",
       "bengali": "D: নাপিতের দোকান (বারবার শপ)",
-      "startTime": "00:15"
+      "startTime": "00:17"
     },
     {
       "speaker": "ঘোষক",
       "japanese": "E 美容院",
       "hiragana": "E びよういん",
       "bengali": "E: বিউটি পার্লার / হেয়ার সেলুন",
-      "startTime": "00:21"
+      "startTime": "00:23"
     },
     {
       "speaker": "ঘোষক",
       "japanese": "F クリーニング店",
       "hiragana": "F クリーニングてん",
       "bengali": "F: ড্রাই ক্লিনিং ও লন্ড্রি দোকান",
-      "startTime": "00:24"
+      "startTime": "00:27"
     },
     {
       "speaker": "ঘোষক",
       "japanese": "G コインランドリー",
       "hiragana": "G コインランドリー",
       "bengali": "G: কয়েন লন্ড্রি",
-      "startTime": "00:28"
+      "startTime": "00:31"
     },
     {
       "speaker": "ঘোষক",
       "japanese": "H 中古車店",
       "hiragana": "H ちゅうこしゃてん",
       "bengali": "H: ব্যবহৃত গাড়ির দোকান",
-      "startTime": "00:32"
+      "startTime": "00:36"
     },
     {
       "speaker": "ঘোষক",
       "japanese": "I 自転車店",
       "hiragana": "I じてんしゃてん",
       "bengali": "I: সাইকেলের দোকান",
-      "startTime": "00:37"
+      "startTime": "00:40"
     },
     {
       "speaker": "ঘোষক",
       "japanese": "J 携帯ショップ",
       "hiragana": "J けいたいショップ",
       "bengali": "J: মোবাইল ফোনের দোকান",
-      "startTime": "00:41"
+      "startTime": "00:44"
     },
     {
       "speaker": "ঘোষক",
       "japanese": "K スマホ修理店",
       "hiragana": "K スマホしゅうりてん",
       "bengali": "K: স্মার্টফোন মেরামতের দোকান",
-      "startTime": "00:46"
+      "startTime": "00:49"
     },
     {
       "speaker": "ঘোষক",
       "japanese": "L リサイクルショップ",
       "hiragana": "L リサイクルショップ",
       "bengali": "L: সেকেন্ডহ্যান্ড / রিসাইকেল শপ",
-      "startTime": "00:50"
+      "startTime": "00:53"
     }
   ],
   "mcqs": [],

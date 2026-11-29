@@ -22,21 +22,21 @@
       "japanese": "お寿司がおすすめです。",
       "hiragana": "おすしがおすすめです。",
       "bengali": "সুশি আমার পছন্দের।",
-      "startTime": "00:04"
+      "startTime": "00:03"
     },
     {
       "speaker": "男性 (পুরুষ)",
       "japanese": "そうですか。",
       "hiragana": "そうですか。",
       "bengali": "তাই নাকি।",
-      "startTime": "00:08"
+      "startTime": "00:06"
     },
     {
       "speaker": "女性 (নারী)",
       "japanese": "でも、日曜日は行かないほうがいいですよ。",
       "hiragana": "でも、にちようびはいかないほうがいいですよ。",
       "bengali": "তবে রবিবার না যাওয়াই ভালো।",
-      "startTime": "00:10"
+      "startTime": "00:08"
     }
   ],
   "mcqs": [],

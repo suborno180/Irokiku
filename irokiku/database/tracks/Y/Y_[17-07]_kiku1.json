@@ -22,42 +22,42 @@
       "japanese": "これ、お土産です。",
       "hiragana": "これ、おみやげです。",
       "bengali": "এটা উপহার।",
-      "startTime": "00:01"
+      "startTime": "00:03"
     },
     {
       "speaker": "বক্তা ২",
       "japanese": "ああ、ありがとうございます。",
       "hiragana": "ああ、ありがとうございます。",
       "bengali": "আহ, ধন্যবাদ।",
-      "startTime": "00:03"
+      "startTime": "00:05"
     },
     {
       "speaker": "বক্তা ১",
       "japanese": "ネパールから持ってきた飾りです。",
       "hiragana": "ねぱーるからもってきたかざりです。",
       "bengali": "এটা নেপাল থেকে আনা একটি সাজসজ্জার জিনিস।",
-      "startTime": "00:05"
+      "startTime": "00:08"
     },
     {
       "speaker": "বক্তা ২",
       "japanese": "へえ。",
       "hiragana": "へえ。",
       "bengali": "তাই নাকি!",
-      "startTime": "00:08"
+      "startTime": "00:11"
     },
     {
       "speaker": "বক্তা ১",
       "japanese": "これは魔よけです。壁にかけると悪いものが入ってきません。",
       "hiragana": "これはまよけです。かべにかけるとわるいものがはいってきません。",
       "bengali": "এটা অশুভ শক্তি তাড়ানোর জিনিস। দেয়ালে ঝুলিয়ে রাখলে খারাপ কিছু ভেতরে ঢুকতে পারে না।",
-      "startTime": "00:10"
+      "startTime": "00:12"
     },
     {
       "speaker": "বক্তা ২",
       "japanese": "そうなんですか。",
       "hiragana": "そうなんですか。",
       "bengali": "আচ্ছা, তাই নাকি।",
-      "startTime": "00:15"
+      "startTime": "00:18"
     }
   ],
   "mcqs": [

@@ -15,7 +15,7 @@
       "japanese": "日本語できますか？",
       "hiragana": "にほんご できますか？",
       "bengali": "আপনি কি জাপানি ভাষা পারেন?",
-      "startTime": "00:02"
+      "startTime": "00:03"
     },
     {
       "speaker": "বক্তা ২ (নারী)",
@@ -29,21 +29,21 @@
       "japanese": "どこで勉強しましたか？",
       "hiragana": "どこで べんきょう しましたか？",
       "bengali": "কোথায় শিখেছেন?",
-      "startTime": "00:07"
+      "startTime": "00:06"
     },
     {
       "speaker": "বক্তা ২ (নারী)",
       "japanese": "高校で２年間勉強しました。",
       "hiragana": "こうこうで にねんかん べんきょう しました。",
       "bengali": "হাই স্কুলে ২ বছর পড়েছি।",
-      "startTime": "00:10"
+      "startTime": "00:08"
     },
     {
       "speaker": "বক্তা ১ (পুরুষ)",
       "japanese": "そうですか。",
       "hiragana": "そうですか。",
       "bengali": "তাই নাকি।",
-      "startTime": "00:15"
+      "startTime": "00:14"
     }
   ],
   "mcqs": [

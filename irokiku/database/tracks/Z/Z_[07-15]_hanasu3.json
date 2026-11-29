@@ -22,35 +22,35 @@
       "japanese": "何時にどこに行ったらいいですか？",
       "hiragana": "なんじにどこにいったらいいですか？",
       "bengali": "কয়টায় কোথায় গেলে ভালো হবে?",
-      "startTime": "00:01"
+      "startTime": "00:02"
     },
     {
       "speaker": "地域の女性 (স্থানীয় নারী)",
       "japanese": "じゃあ、うちに5時に来てください。",
       "hiragana": "じゃあ、うちにごじにきてください。",
       "bengali": "তাহলে আমার বাসায় ৫টায় আসবেন।",
-      "startTime": "00:05"
+      "startTime": "00:06"
     },
     {
       "speaker": "外国人 (বিদেশি)",
       "japanese": "分かりました。",
       "hiragana": "わかりました。",
       "bengali": "বুঝতে পেরেছি।",
-      "startTime": "00:09"
+      "startTime": "00:10"
     },
     {
       "speaker": "地域の女性 (স্থানীয় নারী)",
       "japanese": "終わったら一緒に居酒屋に行きましょう。",
       "hiragana": "おわったらいっしょにいざかやにいきましょう。",
       "bengali": "শেষ হলে একসাথে ইজাকায়ায় যাব।",
-      "startTime": "00:11"
+      "startTime": "00:12"
     },
     {
       "speaker": "外国人 (বিদেশি)",
       "japanese": "いいですね。",
       "hiragana": "いいですね。",
       "bengali": "দারুণ।",
-      "startTime": "00:15"
+      "startTime": "00:17"
     }
   ],
   "mcqs": [],

@@ -22,63 +22,63 @@
       "japanese": "ご結婚おめでとうございます。",
       "hiragana": "ごけっこんおめでとうございます。",
       "bengali": "আপনার বিয়ের জন্য অভিনন্দন।",
-      "startTime": "00:01"
+      "startTime": "00:03"
     },
     {
       "speaker": "বক্তা ২",
       "japanese": "えっ、ああ、ありがとう。",
       "hiragana": "えっ、ああ、ありがとう。",
       "bengali": "অ্যাঁ, আহ, ধন্যবাদ।",
-      "startTime": "00:04"
+      "startTime": "00:06"
     },
     {
       "speaker": "বক্তা ১",
       "japanese": "これ、私たちからのプレゼントです。",
       "hiragana": "これ、わたしたちからのぷれぜんとです。",
       "bengali": "এটা আমাদের পক্ষ থেকে উপহার।",
-      "startTime": "00:07"
+      "startTime": "00:09"
     },
     {
       "speaker": "বক্তা ২",
       "japanese": "ええっ、ありがとう。うれしい！",
       "hiragana": "ええっ、ありがとう。うれしい！",
       "bengali": "ওহ! ধন্যবাদ। খুব খুশি হলাম!",
-      "startTime": "00:11"
+      "startTime": "00:13"
     },
     {
       "speaker": "বক্তা ১",
       "japanese": "相手はどんな人ですか。",
       "hiragana": "あいてはどんなひとですか。",
       "bengali": "জীবনসঙ্গী কেমন মানুষ?",
-      "startTime": "00:14"
+      "startTime": "00:16"
     },
     {
       "speaker": "বক্তা ২",
       "japanese": "うーんと、まあ、普通の人？",
       "hiragana": "うーんと、まあ、ふつうのひと？",
       "bengali": "হুমম, মোটামুটি সাধারণ একজন মানুষ?",
-      "startTime": "00:17"
+      "startTime": "00:20"
     },
     {
       "speaker": "বক্তা ১",
       "japanese": "かっこいいですか。",
       "hiragana": "かっこいいですか。",
       "bengali": "তিনি কি সুদর্শন?",
-      "startTime": "00:22"
+      "startTime": "00:24"
     },
     {
       "speaker": "বক্তা ২",
       "japanese": "うーん、全然。でもすごく面白い人。",
       "hiragana": "うーん、ぜんぜん。でもすごくおもしろいひと。",
       "bengali": "উহু, একদমই না। তবে খুব মজার মানুষ।",
-      "startTime": "00:24"
+      "startTime": "00:27"
     },
     {
       "speaker": "বক্তা ১",
       "japanese": "いいなあ。お幸せに。",
       "hiragana": "いいなあ。おしあわせに。",
       "bengali": "দারুণ তো! সুখী হোন।",
-      "startTime": "00:29"
+      "startTime": "00:31"
     }
   ],
   "mcqs": [

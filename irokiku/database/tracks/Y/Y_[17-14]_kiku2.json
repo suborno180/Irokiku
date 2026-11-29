@@ -22,35 +22,35 @@
       "japanese": "そのかばん、いいね。",
       "hiragana": "そのかばん、いいね。",
       "bengali": "তোমার ব্যাগটা তো বেশ দারুণ।",
-      "startTime": "00:01"
+      "startTime": "00:03"
     },
     {
       "speaker": "বক্তা ২",
       "japanese": "そうですか。ありがとうございます。",
       "hiragana": "そうですか。ありがとうございます。",
       "bengali": "তাই নাকি? ধন্যবাদ।",
-      "startTime": "00:04"
+      "startTime": "00:05"
     },
     {
       "speaker": "বক্তা ১",
       "japanese": "日本で買ったの？",
       "hiragana": "にほんでかったの？",
       "bengali": "জাপান থেকে কিনেছ?",
-      "startTime": "00:07"
+      "startTime": "00:09"
     },
     {
       "speaker": "বক্তা ২",
       "japanese": "これはミャンマーの母が作ったんです。",
       "hiragana": "これはみゃんまーのははがつくったんです。",
       "bengali": "এটা মিয়ানমারে আমার মা তৈরি করেছেন।",
-      "startTime": "00:09"
+      "startTime": "00:11"
     },
     {
       "speaker": "বক্তা ১",
       "japanese": "お母さんが作ったの？すごいね。",
       "hiragana": "おかあさんがつくったの？すごいね。",
       "bengali": "তোমার মা বানিয়েছেন? দারুণ তো!",
-      "startTime": "00:13"
+      "startTime": "00:16"
     }
   ],
   "mcqs": [

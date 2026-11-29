@@ -22,49 +22,49 @@
       "japanese": "お子さんが生まれたそうですね。",
       "hiragana": "おこさんがうまれたそうですね。",
       "bengali": "শুনলাম আপনার সন্তান হয়েছে।",
-      "startTime": "00:01"
+      "startTime": "00:03"
     },
     {
       "speaker": "সহকর্মী ২",
       "japanese": "うん、ありがとう。昨日生まれたんだ。",
       "hiragana": "うん、ありがとう。きのううまれたんだ。",
       "bengali": "হ্যাঁ, ধন্যবাদ। গতকাল জন্ম হয়েছে।",
-      "startTime": "00:04"
+      "startTime": "00:06"
     },
     {
       "speaker": "সহকর্মী ১",
       "japanese": "おめでとうございます。男の子ですか、女の子ですか。",
       "hiragana": "おめでとうございます。おとこのこですか、おんなのこですか。",
       "bengali": "অভিনন্দন। ছেলে নাকি মেয়ে?",
-      "startTime": "00:07"
+      "startTime": "00:10"
     },
     {
       "speaker": "সহকর্মী ২",
       "japanese": "女の子。",
       "hiragana": "おんなのこ。",
       "bengali": "মেয়ে।",
-      "startTime": "00:11"
+      "startTime": "00:15"
     },
     {
       "speaker": "সহকর্মী ১",
       "japanese": "そうですか。名前は決めましたか。",
       "hiragana": "そうですか。なまえはきめましたか。",
       "bengali": "তাই নাকি! নাম ঠিক করেছেন?",
-      "startTime": "00:13"
+      "startTime": "00:17"
     },
     {
       "speaker": "সহকর্মী ২",
       "japanese": "ううん、まだ。これから考える。",
       "hiragana": "ううん、まだ。これからかんがえる。",
       "bengali": "নাহ, এখনো না। এখন থেকে ভাবব।",
-      "startTime": "00:16"
+      "startTime": "00:21"
     },
     {
       "speaker": "সহকর্মী ১",
       "japanese": "楽しみですね。",
       "hiragana": "たのしみですね。",
       "bengali": "খুব আনন্দের ব্যাপার, তাই না!",
-      "startTime": "00:20"
+      "startTime": "00:24"
     }
   ],
   "mcqs": [

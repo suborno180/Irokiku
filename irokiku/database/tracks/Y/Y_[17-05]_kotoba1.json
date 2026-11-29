@@ -22,105 +22,105 @@
       "japanese": "A コーヒー",
       "hiragana": "えー こーひー",
       "bengali": "A কফি",
-      "startTime": "00:02"
+      "startTime": "00:03"
     },
     {
       "speaker": "বক্তা",
       "japanese": "B お茶",
       "hiragana": "びー おちゃ",
       "bengali": "B চা",
-      "startTime": "00:05"
+      "startTime": "00:07"
     },
     {
       "speaker": "বক্তা",
       "japanese": "C お酒",
       "hiragana": "しー おさけ",
       "bengali": "C মদ / অ্যালকোহল",
-      "startTime": "00:09"
+      "startTime": "00:11"
     },
     {
       "speaker": "বক্তা",
       "japanese": "D 調味料",
       "hiragana": "でぃー ちょうみりょう",
       "bengali": "D মসলা / সিজনিং",
-      "startTime": "00:12"
+      "startTime": "00:15"
     },
     {
       "speaker": "বক্তা",
       "japanese": "E お菓子",
       "hiragana": "いー おかし",
       "bengali": "E মিষ্টি / নাস্তা",
-      "startTime": "00:16"
+      "startTime": "00:19"
     },
     {
       "speaker": "বক্তা",
       "japanese": "F カップ",
       "hiragana": "えふ かっぷ",
       "bengali": "F কাপ",
-      "startTime": "00:19"
+      "startTime": "00:23"
     },
     {
       "speaker": "বক্তা",
       "japanese": "G キーホルダー",
       "hiragana": "じー きーほるだー",
       "bengali": "G চাবির রিং (কি-হোল্ডার)",
-      "startTime": "00:22"
+      "startTime": "00:27"
     },
     {
       "speaker": "বক্তা",
       "japanese": "H ペン",
       "hiragana": "えいち ぺん",
       "bengali": "H কলম",
-      "startTime": "00:26"
+      "startTime": "00:31"
     },
     {
       "speaker": "বক্তা",
       "japanese": "I お守り",
       "hiragana": "あい おまもり",
       "bengali": "I তাবিজ / শুভকামনার কবচ",
-      "startTime": "00:30"
+      "startTime": "00:35"
     },
     {
       "speaker": "বক্তা",
       "japanese": "J 絵はがき",
       "hiragana": "じぇー えはがき",
       "bengali": "J ছবিসহ পোস্টকার্ড",
-      "startTime": "00:34"
+      "startTime": "00:39"
     },
     {
       "speaker": "বক্তা",
       "japanese": "K 写真集",
       "hiragana": "けー しゃしんしゅう",
       "bengali": "K ফটোবুক / ছবির অ্যালবাম",
-      "startTime": "00:37"
+      "startTime": "00:43"
     },
     {
       "speaker": "বক্তা",
       "japanese": "L 飾り",
       "hiragana": "える かざり",
       "bengali": "L সাজসজ্জার জিনিস / অলংকার",
-      "startTime": "00:41"
+      "startTime": "00:48"
     },
     {
       "speaker": "বক্তা",
       "japanese": "M 人形",
       "hiragana": "えむ にんぎょう",
       "bengali": "M পুতুল",
-      "startTime": "00:45"
+      "startTime": "00:52"
     },
     {
       "speaker": "বক্তা",
       "japanese": "N Tシャツ",
       "hiragana": "えぬ てぃーしゃつ",
       "bengali": "N টি-শার্ট",
-      "startTime": "00:49"
+      "startTime": "00:56"
     },
     {
       "speaker": "বক্তা",
       "japanese": "O かばん / バッグ",
       "hiragana": "おー かばん / ばっぐ",
       "bengali": "O ব্যাগ",
-      "startTime": "00:52"
+      "startTime": "01:00"
     }
   ],
   "mcqs": [],

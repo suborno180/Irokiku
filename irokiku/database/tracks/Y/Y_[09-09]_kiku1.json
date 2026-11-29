@@ -15,42 +15,42 @@
       "japanese": "日本語の勉強はどうですか？",
       "hiragana": "にほんごの べんきょうは どうですか？",
       "bengali": "জাপানি ভাষা শেখা কেমন লাগছে?",
-      "startTime": "00:02"
+      "startTime": "00:03"
     },
     {
       "speaker": "বক্তা ২ (পুরুষ)",
       "japanese": "大変です。",
       "hiragana": "たいへんです。",
       "bengali": "বেশ কষ্টসাধ্য।",
-      "startTime": "00:05"
+      "startTime": "00:06"
     },
     {
       "speaker": "বক্তা ১ (নারী)",
       "japanese": "ああ。",
       "hiragana": "ああ。",
       "bengali": "ওহ।",
-      "startTime": "00:08"
+      "startTime": "00:07"
     },
     {
       "speaker": "বক্তা ২ (পুরুষ)",
       "japanese": "日本語は文字が難しいです。",
       "hiragana": "にほんごは もじが むずかしいです。",
       "bengali": "জাপানি ভাষার অক্ষর বেশ কঠিন।",
-      "startTime": "00:10"
+      "startTime": "00:09"
     },
     {
       "speaker": "বক্তা ১ (নারী)",
       "japanese": "そうですか。",
       "hiragana": "そうですか。",
       "bengali": "তাই নাকি।",
-      "startTime": "00:13"
+      "startTime": "00:12"
     },
     {
       "speaker": "বক্তা ২ (পুরুষ)",
       "japanese": "でも、ひらがなは好きです。可愛いですから。",
       "hiragana": "でも、ひらがなは すきです。かわいいですから。",
       "bengali": "তবে হিরাগানা আমার পছন্দ। কারণ দেখতে খুব মিষ্টি।",
-      "startTime": "00:15"
+      "startTime": "00:14"
     }
   ],
   "mcqs": [

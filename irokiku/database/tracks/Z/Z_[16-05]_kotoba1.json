@@ -22,84 +22,84 @@
       "japanese": "A: 防災ずきんをかぶる。ヘルメットをかぶる。",
       "hiragana": "えー: ぼうさいずきんをかぶる。へるめっとをかぶる。",
       "bengali": "A: দুর্যোগ প্রতিরোধী হুড পরা। হেলমেট পরা।",
-      "startTime": "00:05"
+      "startTime": "00:06"
     },
     {
       "speaker": "বর্ণনাকারী",
       "japanese": "B: ドアを開ける。",
       "hiragana": "びー: どあをあける。",
       "bengali": "B: দরজা খোলা।",
-      "startTime": "00:13"
+      "startTime": "00:14"
     },
     {
       "speaker": "বর্ণনাকারী",
       "japanese": "C: 火を消す。消火する。",
       "hiragana": "しー: ひをけす。しょうかする。",
       "bengali": "C: আগুন নেভানো। অগ্নিনির্বাপণ করা।",
-      "startTime": "00:18"
+      "startTime": "00:19"
     },
     {
       "speaker": "বর্ণনাকারী",
       "japanese": "D: 消防署に連絡する。119番に連絡する。",
       "hiragana": "でぃー: しょうぼうしょにれんらくする。ひゃくじゅうきゅうばんにれんらくする。",
       "bengali": "D: ফায়ার সার্ভিসে যোগাযোগ করা। ১১৯ নম্বরে যোগাযোগ করা।",
-      "startTime": "00:25"
+      "startTime": "00:26"
     },
     {
       "speaker": "বর্ণনাকারী",
       "japanese": "E: 集まる。",
       "hiragana": "いー: あつまる。",
       "bengali": "E: জড়ো হওয়া।",
-      "startTime": "00:34"
+      "startTime": "00:35"
     },
     {
       "speaker": "বর্ণনাকারী",
       "japanese": "F: 並ぶ。",
       "hiragana": "えふ: ならぶ。",
       "bengali": "F: লাইনে দাঁড়ানো।",
-      "startTime": "00:38"
+      "startTime": "00:39"
     },
     {
       "speaker": "বর্ণনাকারী",
       "japanese": "G: 点呼する。",
       "hiragana": "じー: てんこする。",
       "bengali": "G: রোল কল / উপস্থিতি গণনা করা।",
-      "startTime": "00:43"
+      "startTime": "00:42"
     },
     {
       "speaker": "বর্ণনাকারী",
       "japanese": "H: 報告する。",
       "hiragana": "えいち: ほうこくする。",
       "bengali": "H: রিপোর্ট / প্রতিবেদন দেওয়া।",
-      "startTime": "00:48"
+      "startTime": "00:47"
     },
     {
       "speaker": "বর্ণনাকারী",
       "japanese": "I: 他の人に知らせる。",
       "hiragana": "あい: ほかのひとにしらせる。",
       "bengali": "I: অন্যদের জানানো।",
-      "startTime": "00:53"
+      "startTime": "00:51"
     },
     {
       "speaker": "বর্ণনাকারী",
       "japanese": "J: 姿勢を低くする。しゃがむ。",
       "hiragana": "じぇー: しせいをひくくする。しゃがむ。",
       "bengali": "J: শরীর নিচু করা। উবু হয়ে বসা।",
-      "startTime": "00:59"
+      "startTime": "00:56"
     },
     {
       "speaker": "বর্ণনাকারী",
       "japanese": "K: ハンカチを口に当てる。",
       "hiragana": "けー: はんかちをくちにあてる。",
       "bengali": "K: মুখে রুমাল ধরা।",
-      "startTime": "01:07"
+      "startTime": "01:03"
     },
     {
       "speaker": "বর্ণনাকারী",
       "japanese": "L: 火災報知器が鳴る。",
       "hiragana": "える: かさいほうちきがなる。",
       "bengali": "L: ফায়ার অ্যালার্ম বেজে ওঠা।",
-      "startTime": "01:14"
+      "startTime": "01:08"
     }
   ],
   "mcqs": [],

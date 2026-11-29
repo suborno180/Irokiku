@@ -22,35 +22,35 @@
       "japanese": "A: 断水する。水が止まる。",
       "hiragana": "えー: だんすいする。みずがとまる。",
       "bengali": "A: পানি সরবরাহ বন্ধ হওয়া। পানি বন্ধ হওয়া।",
-      "startTime": "00:03"
+      "startTime": "00:04"
     },
     {
       "speaker": "বর্ণনাকারী",
       "japanese": "B: 停電する。電気が止まる。",
       "hiragana": "びー: ていでんする。でんきがとまる。",
       "bengali": "B: বিদ্যুৎ চলে যাওয়া। বিদ্যুৎ বন্ধ হওয়া।",
-      "startTime": "00:09"
+      "startTime": "00:11"
     },
     {
       "speaker": "বর্ণনাকারী",
       "japanese": "C: ガスが止まる。",
       "hiragana": "しー: がすがとまる。",
       "bengali": "C: গ্যাস বন্ধ হওয়া।",
-      "startTime": "00:16"
+      "startTime": "00:19"
     },
     {
       "speaker": "বর্ণনাকারী",
       "japanese": "D: 通行止めになる。",
       "hiragana": "でぃー: つうこうどめになる。",
       "bengali": "D: রাস্তা চলাচল বন্ধ হয়ে যাওয়া।",
-      "startTime": "00:21"
+      "startTime": "00:23"
     },
     {
       "speaker": "বর্ণনাকারী",
       "japanese": "E: 避難所に行く。",
       "hiragana": "いー: ひなんじょにいく。",
       "bengali": "E: আশ্রয়কেন্দ্রে যাওয়া।",
-      "startTime": "00:26"
+      "startTime": "00:28"
     },
     {
       "speaker": "বর্ণনাকারী",
@@ -64,7 +64,7 @@
       "japanese": "G: 炊き出しがある。",
       "hiragana": "じー: たきだしがある。",
       "bengali": "G: জরুরি রান্না করা খাবার বিতরণ হওয়া।",
-      "startTime": "00:37"
+      "startTime": "00:36"
     }
   ],
   "mcqs": [],
