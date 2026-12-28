@@ -117,5 +117,7 @@
     }
   ],
   "mcqs": [],
-  "analyzedAt": "2026-11-27T08:05:00+06:00"
+  "analyzedAt": "2026-11-27T08:05:00+06:00",
+  "completed": true,
+  "flagged": true
 }
